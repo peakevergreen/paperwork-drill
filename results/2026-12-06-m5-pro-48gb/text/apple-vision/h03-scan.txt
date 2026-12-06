@@ -1,0 +1,33 @@
+PET HEALTH RECORD
+Keep this card with your pet's papers
+PET'S NAME Nala
+BREED Border Collie mix
+COLOR
+Black / white
+VACCINE
+Distemper / Parvo (DHPP)
+Bordetella
+Rabies
+DATE GIVEN
+Jan 9 2026
+Jul 10 2026
+Jan 9 2026
+OWNER
+Denise Walker
+BORN/AGE 4 yrS
+SEx F spayed
+NEXT DUE
+Jan 9 2029
+Jan 10 2027
+Jan 9 2027
+VET / CLINIC
+INITIALS
+JA
+JA
+JA
+Leptospirosis
+Other
+MANGROVE KEY ANIMAL HOSPITAL
+(239) 555-0114
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+Made-up record for software testing. Not a real veterinary document.

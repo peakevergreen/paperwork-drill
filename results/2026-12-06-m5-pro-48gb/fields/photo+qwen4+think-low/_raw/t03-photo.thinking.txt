@@ -1,0 +1,1 @@
+I need to extract vaccination details from the document image. Pet name is Zoey. Rabies given 10/03/24 -> 2024-10-03, due 10/03/27 -> 2027-10-03. Bordetella given 04/11/26 -> 2026-04-11, due 10/11/26 -> 2026-10-11. Format as YYYY-MM-DD. Return JSON only.

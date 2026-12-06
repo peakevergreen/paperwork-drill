@@ -1,0 +1,23 @@
+# PET HEALTH RECORD
+
+Keep this card with your pet's papers
+
+**PET'S NAME** Penny
+
+**OWNER** Marco Delgado
+
+**BREED** Dachshund
+
+**BORN / AGE** 6 yrs
+
+**COLOR** Red
+
+**SEX** F spayed
+<table><tr><th>VACCINE</th><th>DATE GIVEN</th><th>NEXT DUE</th><th>VET / CLINIC INITIALS</th></tr><tr><td>Distemper / Parvo (DHPP)</td><td>4/18/25</td><td>4/18/28</td><td>MW</td></tr><tr><td>Rabies</td><td>4/18/25</td><td>4/18/28</td><td>MW</td></tr><tr><td>Bordetella</td><td>10/2/26</td><td>10/2/27</td><td>MW</td></tr><tr><td>Leptospirosis</td><td>10/2/26</td><td>10/2/27</td><td>MW</td></tr><tr><td>Other</td><td></td><td></td><td></td></tr></table>
+
+**THREE PALMS PET CLINIC**
+**(239) 555-0139**
+
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+Made-up record for software testing. Not a real veterinary document.

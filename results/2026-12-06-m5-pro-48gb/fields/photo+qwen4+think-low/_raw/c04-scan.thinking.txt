@@ -1,0 +1,1 @@
+The document is a Rabies Vaccination Certificate. I need to extract pet name, rabies dates, and Bordetella dates. Pet name is COOPER. Rabies date given: 09-Feb-2026 → 2026-02-09. Next due: 09-Feb-2027 → 2027-02-09. There is no Bordetella information on this document, so those keys are null. Return only JSON.

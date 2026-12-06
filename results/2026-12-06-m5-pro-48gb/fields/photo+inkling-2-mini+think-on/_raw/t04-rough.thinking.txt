@@ -1,0 +1,68 @@
+The user wants me to extract specific data from a veterinary vaccination history document. Let me examine the image carefully.
+
+The document is titled "Mangrove Key Animal Hospital" with "Vaccination History".
+
+Patient info:
+- PATIENT: Rocky
+- SPECIES: Canine
+- BREED: American Staffordshire mix
+- SEX: Male, neutered
+- CLIENT: Alexei Petrov
+- PHONE: (239) 555-0133
+- BORN: 11/2025
+- WEIGHT: 58 lb
+
+Table columns: VACCINE | DATE GIVEN | NEXT DUE | LOT | BY
+
+Rows:
+1. Canine influenza (H3N2) | 05/02/2026 | 05/23/2026 | F10442 | JA
+2. Rabies (3 year) | 05/02/2026 | 05/02/2029 | R53310C | JA
+3. Bordetella (injectable) | 05/02/2026 | 05/02/2027 | K8105D | JA
+4. DA2PP | 05/02/2026 | 05/02/2027 | D45530 | JA
+
+Wait, let me re-read the rows. Looking at the image more carefully:
+
+Row 1: Canine influenza (H3N2) — 05/02/2026 — 05/23/2026 — F10442 — JA
+Row 2: Rabies (3 year) — 05/02/2026 — 05/02/2029 — R53310C — JA
+Row 3: Bordetella (injectable) — 05/02/2026 — 05/02/2027 — K8105D — JA
+Row 4: DA2PP — 05/02/2026 — 05/02/2027 — D45530 — JA
+
+Hmm, the alignment is a bit tricky. Let me look again.
+
+The text shows:
+"Canine influenza (H3N2)" then "05/02/2026" then "05/23/2026" then "F10442" then "JA"
+"Rabies (3 year)" then "05/02/2026" then "05/02/2029" then "R53310C" then "JA"
+"Bordetella (injectable)" then "05/02/2026" then "05/02/2027" then "K8105D" then "JA"
+"DA2PP" then "05/02/2026" then "05/02/2027" then "D45530" then "JA"
+
+Actually looking at the image positions:
+- "Canine influenza (H3N2)" is at left, with "05/02/2026" in date given column, "05/23/2026" in next due, "F10442" in lot, "JA" in by.
+- "Rabies (3 year)" with "05/02/2026", "05/02/2029", "R53310C", "JA"
+- "Bordetella (injectable)" with "05/02/2026", "05/02/2027", "K8105D", "JA"
+- "DA2PP" with "05/02/2026", "05/02/2027", "D45530", "JA"
+
+Wait, the rows in the image: I see "Rabies (3 year)" on one line, then "Bordetella (injectable)" on next line, then "DA2PP". The dates on the right: "05/02/2026" appears multiple times.
+
+Let me trace vertical positions:
+- "Canine influenza (H3N2)" at y≈0.327, "05/02/2026" at y≈0.338, "05/23/2026" at y≈0.342, "F10442" at y≈0.352, "JA" at y≈0.355
+- "Rabies (3 year)" at y≈0.347, "05/02/2026" at y≈0.362, "05/02/2029" at y≈0.368, "R53310C" at y≈0.378, "JA" at y≈0.382
+- "Bordetella (injectable)" at y≈0.372, "05/02/2026" at y≈0.385, "05/02/2027" at y≈0.392, "K8105D" at y≈0.397, "JA" at y≈0.402
+- "DA2PP" at y≈0.395, "05/02/2026" at y≈0.405, "05/02/2027" at y≈0.415, "D45530" at y≈0.423, "JA" at y≈0.428
+
+So:
+- Rabies (3 year): date given 05/02/2026, next due 05/02/2029
+- Bordetella (injectable): date given 05/02/2026, next due 05/02/2027
+
+Pet name: Rocky
+
+Dates in YYYY-MM-DD:
+- rabies_date_given: 2026-05-02
+- rabies_next_due: 2029-05-02
+- bordetella_date_given: 2026-05-02
+- bordetella_next_due: 2027-05-02
+
+The document says "Made-up record for software testing. Not a real veterinary document." but that doesn't matter for extraction.
+
+Let me double check the rabies next due. The image shows "05/02/2029" next to rabies. Yes. And bordetella next due "05/02/2027". Yes.
+
+Final JSON.

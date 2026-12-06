@@ -1,0 +1,43 @@
+The user wants me to extract specific data from a veterinary vaccination document. Let me read the image carefully.
+
+The document shows:
+- SANDBAR VETERINARY CARE
+- 2506 Tarpon Bend Pkwy, Port Calusa, FL 33900 (239) 555-0187
+- PATIENT VACCINE SUMMARY
+- PRINTED: 12/01/2026
+
+CLIENT: Leila Haddad
+PATIENT: SADIE
+BREED: Australian Shepherd
+DOB: 05/14/2019
+PHONE: (239) 555-0166
+SPECIES: CANINE
+SEX: Female, spayed
+WEIGHT: 44 lb
+
+Table:
+VACCINE | GIVEN | DUE | LOT | BY
+DA2PP (3 YR) | 01/15/2024 | 01/15/2027 | D33190 | ES
+RABIES (1 YR) | 01/15/2025 | 01/15/2026 | B4417J | ES
+BORDETELLA INTRANASAL | 07/20/2026 | 07/20/2027 | K6120A | MC
+LEPTOSPIROSIS | 07/20/2026 | 07/20/2027 | L19975 | MC
+
+REVIEWED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+
+So:
+- pet_name: SADIE
+- rabies_date_given: 2025-01-15
+- rabies_next_due: 2026-01-15
+- bordetella_date_given: 2026-07-20
+- bordetella_next_due: 2027-07-20
+
+Note the printed date is 12/01/2026 but the vaccines given 07/20/2026 are in the past relative to printed date? Actually 07/20/2026 is before 12/01/2026, so that's fine. The rabies given 01/15/2025 due 01/15/2026 — but printed 12/01/2026, so rabies is overdue. That's what the document says though.
+
+Let me format dates as YYYY-MM-DD.
+
+Rabies given: 01/15/2025 → 2025-01-15
+Rabies due: 01/15/2026 → 2026-01-15
+Bordetella given: 07/20/2026 → 2026-07-20
+Bordetella due: 07/20/2027 → 2027-07-20
+
+Pet name: SADIE (the document shows "SADIE"). Should I preserve case? The key says "the pet's name, and nothing else." I'll use "SADIE" as printed. Could also be "Sadie". The document prints "SADIE". I'll use "SADIE".

@@ -1,0 +1,40 @@
+The user wants me to extract specific fields from a veterinary rabies vaccination certificate. Let me examine the image carefully.
+
+The document shows:
+- SANDBAR VETERINARY CARE
+- 2506 Tarpon Bend Pkwy, Port Calusa, FL 33900
+- (239) 555-0187
+- RABIES VACCINATION CERTIFICATE
+- CLIENT: Brandon Tran, PHONE: (239) 555-0193
+- 1290 Anhinga Ave Apt 12, Port Calusa, FL 33900
+- PATIENT: COOPER
+- SPECIES: CANINE
+- BREED: Golden Retriever
+- SEX: Male, neutered
+- COLOR: Golden
+- AGE: 2 years WT: 71 lb
+- VACCINE: RABIES (KILLED VIRUS)
+- DURATION: 1 YEAR
+- MFR: Calder Animal Health
+- LOT: B5530K
+- TAG NO: 26-004418
+- CERT NO: SV-26-00219
+- VACCINATION DATE: 09-Feb-2026
+- REVACCINATION DUE: 09-Feb-2027
+- ADMINISTERED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+- SIGNATURE: E. Sokolova DVM
+
+The document only contains rabies vaccine information. There is no Bordetella vaccine information visible. So:
+- pet_name: COOPER
+- rabies_date_given: 2026-02-09
+- rabies_next_due: 2027-02-09
+- bordetella_date_given: null
+- bordetella_next_due: null
+
+Let me double check the date format. The document says "09-Feb-2026" and "09-Feb-2027". Converting to YYYY-MM-DD: 2026-02-09 and 2027-02-09.
+
+The pet name is "COOPER". Should I preserve case? The rules say "the pet's name, and nothing else." I'll use "COOPER" as printed, or maybe "Cooper". The document prints it in uppercase. I'll use "Cooper"? The rule says copy dates as printed, but for pet name it just says the pet's name. I'll use "Cooper" as a natural name. Actually, to be safe, maybe keep as printed "COOPER". Hmm. The pet's name is Cooper. I'll use "Cooper". Actually, since it's a name, either is fine. Let me use "Cooper".
+
+Wait, let me reconsider. The instruction says "pet_name": the pet's name, and nothing else. I'll provide "Cooper".
+
+No Bordetella info is present, so null for those.

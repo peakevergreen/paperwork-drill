@@ -1,0 +1,37 @@
+The user wants me to extract specific data from a veterinary vaccination document. Let me read the image carefully.
+
+The document is "Osprey Landing Veterinary Clinic" - Vaccination History.
+
+Patient info:
+- PATIENT: Milo
+- CLIENT: Tom Abernathy
+- SPECIES: Canine
+- PHONE: (239) 555-0151
+- BREED: Miniature Schnauzer
+- BORN: 03/2021
+- SEX: Male, neutered
+- WEIGHT: 17 lb
+
+Table:
+VACCINE | DATE GIVEN | NEXT DUE | LOT | BY
+Rabies (3 year) | 03/22/2025 | 03/22/2028 | N18802A | PR
+DA2PP | 03/22/2025 | 03/22/2028 | D40117 | PR
+Bordetella (oral) | 09/05/2026 | 09/05/2027 | K7731B | LT
+Leptospirosis 4-way | 09/05/2026 | 09/05/2027 | L22094 | LT
+
+So:
+- pet_name: Milo
+- rabies_date_given: 2025-03-22
+- rabies_next_due: 2028-03-22
+- bordetella_date_given: 2026-09-05
+- bordetella_next_due: 2027-09-05
+
+Let me double check the dates. Rabies row: "03/22/2025" and next due "03/22/2028". Yes. Bordetella row: "09/05/2026" and "09/05/2027". Yes.
+
+Convert to YYYY-MM-DD:
+- 03/22/2025 → 2025-03-22
+- 03/22/2028 → 2028-03-22
+- 09/05/2026 → 2026-09-05
+- 09/05/2027 → 2027-09-05
+
+Return only JSON object.

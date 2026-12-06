@@ -1,0 +1,36 @@
+The user wants me to extract specific fields from a rabies vaccination certificate. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Mangrove Key Animal Hospital.
+
+Key fields:
+- Owner: Dana Reyes
+- Animal Name: Bella
+- Breed: Labrador Retriever mix
+- Species: Canine
+- Sex: Female, spayed
+- Age: 4 years
+- Weight: 62 lb
+- Color: Yellow
+- Rabies tag no.: 24-018842
+- Vaccine Product: Rabies vaccine, killed virus
+- Manufacturer: Northfield Biologics
+- Serial/lot no.: R48213A
+- Duration: 3 year (checked)
+- DATE VACCINATED: 06/14/2024
+- NEXT VACCINATION DUE BY: 06/14/2027
+- Signature: J. Alvarez DVM
+- Dr. Jordan Alvarez, DVM Lic. VM-TEST-0417
+- Certificate no. MK-2024-03391
+
+The pet name is Bella.
+Rabies date given: 06/14/2024 → 2024-06-14
+Rabies next due: 06/14/2027 → 2027-06-14
+
+Bordetella date given: Not on the document. The document only covers rabies. So null.
+Bordetella next due: Not on the document. So null.
+
+Let me double check the dates. The image shows "06/14/2024" and "06/14/2027". Yes.
+
+The pet name "Bella" is bold in the Animal section.
+
+Return only JSON object.

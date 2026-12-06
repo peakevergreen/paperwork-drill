@@ -1,0 +1,31 @@
+
+--- Page 1 ---
+    PET HEALTH RECORD                            Keep this card with your pet's papers
+    PETS NAME Gus                           owEen Hana Sato
+    BREED Pug                               BORN/AGE 9 yrs
+    COLOR Fawh                              sEx M neutered
+    VACCINE        DATE GIVEN               NEXT DUE        VET / CLINIC
+                                                 INITIALS
+    Rabies                       12/1/25     12/1/26      ES
+    Distemper / Parvo (DHPP)     12/3/24         12/3/27    ES
+    Bordetella        6/15/26                    6/15/27    MC
+    Leptospirosis
+
+    Other
+
+
+
+
+
+SANDBAR VETERINARY CARE
+    (239) 555-0187
+
+    Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+
+
+
+
+
+
+    Made-up record for software testing. Not a real veterinary document.

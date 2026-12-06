@@ -1,0 +1,41 @@
+
+--- Page 1 ---
+                                                                      Three Palms Pet Clinic
+RABIES VACCINATION CERTIFICATE                                           910 Old Cistern Way
+                                                        Sable Point, FL 33900 (239) 555-0139
+
+OWNER
+
+LAST, FIRST NAME                                       TELEPHONE
+Lindqvist, Maja                                         (239) 555-0108
+STREET ADDRESS                                         CITY, STATE, ZIP
+45 Buttonwood Loop                                      Sable Point, FL 33900
+
+ANIMAL
+
+NAME                        SPECIES                    SEX
+LUNA                        DOG                        FEMALE, SPAYED
+PREDOMINANT BREED           COLORS                     AGE / SIZE
+SIBERIAN HUSKY              GRAY / WHITE               5 YEARS / 48 LB
+
+VACCINATION
+DATE VACCINATED             NEXT VACCINATION DUE BY     RABIES TAG NUMBER
+12/23/2023                  12/23/2026                  23-907115
+PRODUCT NAME                MANUFACTURER                VACCINE SERIAL (LOT) NO.
+RABIES KILLED VIRUS         NORTHFIELD BIOLOGICS        H7719Q2
+LICENSED DURATION           VETERINARIAN'S NAME         LICENSE NUMBER
+☐ 1 YR         ☒ 3 YR       DR. MARCUS WHITLOW,         VM-TEST-0931
+                            DVM
+VETERINARIAN'S SIGNATURE                                CERTIFICATE NUMBER
+Whitlow DUM                                             TP-0048213
+
+
+
+
+
+
+
+
+
+
+Made-up record for software testing. Not a real veterinary document.

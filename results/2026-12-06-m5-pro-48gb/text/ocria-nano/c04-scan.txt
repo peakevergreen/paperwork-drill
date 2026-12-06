@@ -1,0 +1,41 @@
+
+--- Page 1 ---
+    SANDBAR VETERINARY CARE
+    2506 Tarpon Bend Pkwy, Port Calusa, FL 33900
+    (239) 555-0187
+
+=E=========================================================E========EE
+                    RABIES VACCINATION CERTIFICATE
+
+
+    CLIENT: Brandon Tran           PHONE: (239) 555-0193
+            1290 Anhinga Ave Apt 12
+            Port Calusa, FL 33900
+
+    PATIENT: COOPER        SPECIES: CANINE
+    BREED:   Golden Retriever      SEX: Male, neutered
+    COLOR:   Golden                AGE: 2 years WT: 71 lb
+
+
+    VACCINE: RABIES (KILLED VIRUS)   DURATION: 1 YEAR
+    MER:    Calder Animal Health     LOT: B5530K
+    TAG NO:    26-004418             CERT NO: SV-26-00219
+
+    VACCINATION DATE:       09-Feb-2026
+    REVACCINATION DUE:      09-Feb-2027
+
+
+
+    ADMINISTERED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+    SIGNATURE: E. Sokolova DIM
+
+
+
+
+
+
+
+
+
+
+             Made-up record for software testing. Not a real veterinary document.

@@ -1,0 +1,1 @@
+Extract pet name and rabies/bordetella dates from the vaccine summary. Pet is SADIE. Rabies given 01/15/2025, due 01/15/2026. Bordetella intranasal given 07/20/2026, due 07/20/2027. Convert to YYYY-MM-DD format. Return JSON only.

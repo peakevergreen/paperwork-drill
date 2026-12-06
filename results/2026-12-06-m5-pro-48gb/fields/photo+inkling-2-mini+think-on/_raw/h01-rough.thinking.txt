@@ -1,0 +1,191 @@
+The user wants me to extract specific fields from a pet health record document. Let me examine the image carefully.
+
+The document is a "PET HEALTH RECORD". I can read:
+- PET'S NAME: Penny
+- BREED: Dachshund
+- COLOR: Red
+- OWNER: Marco Delgado
+- BORN/AGE: 6 yrs
+- SEX: F spayed
+
+Table columns: VACCINE | DATE GIVEN | NEXT DUE | VET/CLINIC INITIALS
+
+Rows:
+- Distemper / Parvo (DHPP): 4/18/25 | 4/18/28 | MW
+- (same row?) 4/18/25 | 4/18/28 | MW
+- Rabies: 10/2/26 | 10/2/27 | MW
+- Bordetella: 10/2/26 | 10/2/27 | MW
+- Leptospirosis: (blank)
+- Other: (blank)
+
+Let me look more carefully at the table structure.
+
+The table has rows. Looking at the image:
+- Header row: VACCINE | DATE GIVEN | NEXT DUE | VET/CLINIC INITIALS
+- Row 1: Distemper / Parvo (DHPP) | 4/18/25 | 4/18/28 | MW
+- Row 2: (blank vaccine?) | 4/18/25 | 4/18/28 | MW
+- Row 3: Rabies | 10/2/26 | 10/2/27 | MW
+- Row 4: Bordetella | 10/2/26 | 10/2/27 | MW
+- Row 5: Leptospirosis | (blank) | (blank) | (blank)
+- Row 6: Other | (blank) | (blank) | (blank)
+
+Wait, let me re-examine. The vaccine column shows:
+- "Distemper / Parvo (DHPP)" spanning maybe two rows
+- "Rabies"
+- "Bordetella"
+- "Leptospirosis"
+- "Other"
+
+The date given column shows:
+- 4/18/25
+- 4/18/25
+- 10/2/26
+- 10/2/26
+
+The next due column shows:
+- 4/18/28
+- 4/18/28
+- 10/2/27
+- 10/2/27
+
+The vet initials column shows:
+- MW
+- MW
+- MW
+- MW
+
+So the alignment:
+- Distemper/Parvo (DHPP): 4/18/25, next due 4/18/28, MW
+- (second row, still DHPP?): 4/18/25, next due 4/18/28, MW
+- Rabies: 10/2/26, next due 10/2/27, MW
+- Bordetella: 10/2/26, next due 10/2/27, MW
+
+Hmm, but the vaccine labels are positioned:
+- "Distemper / Parvo (DHPP)" is at the first row
+- "Rabies" is at the third row area
+- "Bordetella" is at the fourth row area
+- "Leptospirosis" is at the fifth row area
+- "Other" is at the sixth row area
+
+Looking at the horizontal lines in the table:
+- Header bottom line
+- Line after first data row (around y=1010 in image coords)
+- Line after second data row (around y=1130)
+- Line after third data row (around y=1260)
+- Line after fourth data row (around y=1330)
+- Line after fifth data row (around y=1430)
+- Bottom line
+
+The text "Distemper / Parvo (DHPP)" appears around y=1015. "4/18/25" appears around y=985. "4/18/28" around y=920. "MW" around y=890.
+
+Then "4/18/25" around y=1070, "4/18/28" around y=1015, "MW" around y=1010.
+
+Then "Rabies" around y=1130, "10/2/26" around y=1170, "10/2/27" around y=1130, "MW" around y=1090.
+
+Then "Bordetella" around y=1245, "10/2/26" around y=1280, "10/2/27" around y=1230, "MW" around y=1195.
+
+Then "Leptospirosis" around y=1335.
+
+Then "Other" around y=1445.
+
+So the rows are:
+Row 1 (Distemper/Parvo): date given 4/18/25, next due 4/18/28, MW
+Row 2 (still Distemper/Parvo? or maybe it's a separate row): date given 4/18/25, next due 4/18/28, MW
+
+Actually, looking at the table, the "Distemper / Parvo (DHPP)" cell might span two rows (two doses). The vaccine column has "Distemper / Parvo (DHPP)" written once but there are two date entries 4/18/25.
+
+Then "Rabies" row: 10/2/26, 10/2/27, MW
+Then "Bordetella" row: 10/2/26, 10/2/27, MW
+
+So:
+- rabies_date_given: 10/2/26 → 2026-10-02
+- rabies_next_due: 10/2/27 → 2027-10-02
+- bordetella_date_given: 10/2/26 → 2026-10-02
+- bordetella_next_due: 10/2/27 → 2027-10-02
+
+Wait, I need to double check the alignment of Rabies and Bordetella with the dates.
+
+Looking at the image again:
+- "Rabies" text is on the left, roughly aligned with "10/2/26" and "10/2/27" and "MW".
+- "Bordetella" text is on the left, roughly aligned with "10/2/26" and "10/2/27" and "MW".
+
+Yes. The rabies row: date given 10/2/26, next due 10/2/27. The bordetella row: date given 10/2/26, next due 10/2/27.
+
+Actually, let me reconsider. The rows in the table:
+
+The vaccine column entries from top to bottom:
+1. "Distemper / Parvo (DHPP)" — this is a long text that spans across. It's positioned in the first row.
+2. "Rabies" — positioned in the third row (after the second 4/18/25 row)
+3. "Bordetella" — positioned in the fourth row
+4. "Leptospirosis" — positioned in the fifth row
+5. "Other" — positioned in the sixth row
+
+The date given column entries from top to bottom:
+1. "4/18/25" (first)
+2. "4/18/25" (second)
+3. "10/2/26" (third)
+4. "10/2/26" (fourth)
+
+The next due column entries:
+1. "4/18/28"
+2. "4/18/28"
+3. "10/2/27"
+4. "10/2/27"
+
+The initials column:
+1. "MW"
+2. "MW"
+3. "MW"
+4. "MW"
+
+So there are 4 data rows with entries, and the vaccine column has 5 labels (Distemper/Parvo spanning 2 rows, Rabies, Bordetella, Leptospirosis, Other). That's 2 + 1 + 1 + 1 + 1 = 6 rows? But there are only 4 data rows.
+
+Hmm, let me count the horizontal grid lines more carefully.
+
+From the image, the table has:
+- Top border (green header)
+- Header row with VACCINE | DATE GIVEN | NEXT DUE | VET/CLINIC INITIALS
+- Then a line
+- Row with "Distemper / Parvo (DHPP)" | 4/18/25 | 4/18/28 | MW
+- Line
+- Row with (empty vaccine) | 4/18/25 | 4/18/28 | MW
+- Line
+- Row with "Rabies" | 10/2/26 | 10/2/27 | MW
+- Line
+- Row with "Bordetella" | 10/2/26 | 10/2/27 | MW
+- Line
+- Row with "Leptospirosis" | (empty) | (empty) | (empty)
+- Line
+- Row with "Other" | (empty) | (empty) | (empty)
+- Bottom border
+
+Yes, that matches. So:
+- Rabies: date given 10/2/26, next due 10/2/27
+- Bordetella: date given 10/2/26, next due 10/2/27
+
+Now convert to YYYY-MM-DD:
+- 10/2/26 → 2026-10-02
+- 10/2/27 → 2027-10-02
+
+Pet name: Penny
+
+Let me verify the pet name. It says "Penny" in blue handwriting. Yes.
+
+Final answer:
+{
+  "pet_name": "Penny",
+  "rabies_date_given": "2026-10-02",
+  "rabies_next_due": "2027-10-02",
+  "bordetella_date_given": "2026-10-02",
+  "bordetella_next_due": "2027-10-02"
+}
+
+Wait, I should double-check whether the rabies date given is 10/2/26 or 10/2/27. Looking at the image, the third date given entry reads "10/2/26" and the third next due reads "10/2/27". The fourth date given reads "10/2/26" and fourth next due reads "10/2/27". Yes.
+
+Actually, let me reconsider the alignment once more. In the image, I see:
+- "Rabies" is at left around the same vertical level as "10/2/26" (the first 10/2/26) and "10/2/27" (the first 10/2/27) and "MW" (the third MW).
+- "Bordetella" is at left around the same vertical level as "10/2/26" (the second 10/2/26) and "10/2/27" (the second 10/2/27) and "MW" (the fourth MW).
+
+Yes, that's consistent.
+
+So the answer is as above.

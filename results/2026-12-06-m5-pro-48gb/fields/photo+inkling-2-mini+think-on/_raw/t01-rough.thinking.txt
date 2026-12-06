@@ -1,0 +1,132 @@
+The user wants me to extract specific data from a veterinary vaccination history document. Let me examine the image carefully.
+
+The document is titled "Osprey Landing Veterinary Clinic". It has a "Vaccination History" section.
+
+Patient info:
+- PATIENT: Milo
+- CLIENT: Tom Abernathy
+- SPECIES: Canine
+- PHONE: (239) 555-0151
+- BREED: Miniature Schnauzer
+- BORN: 03/2021
+- SEX: Male, neutered
+- WEIGHT: 17 lb
+
+Table columns: VACCINE | DATE GIVEN | NEXT DUE | LOT | BY
+
+Rows:
+- Rabies (3 year): 03/22/2025 | 03/22/2028 | N18802A | PR
+- DA2pp: 03/22/2025 | 03/22/2028 | D40117 | PR
+- Bordetella (oral): 09/05/2026 | 09/05/2027 | K7731B | LT
+- Leptospirosis 4-way: 09/05/2026 | 09/05/2027 | L22094 | LT
+
+Wait, let me re-read. The rows in the image:
+Row 1: Rabies (3 year) | 03/22/2025 | 03/22/2028 | N18802A | PR
+Row 2: DA2pp | 03/22/2025 | 03/22/2028 | D40117 | PR
+Row 3: Bordetella (oral) | 09/05/2026 | 09/05/2027 | K7731B | LT
+Row 4: Leptospirosis 4-way | 09/05/2026 | 09/05/2027 | L22094 | LT
+
+Hmm, looking at the image more carefully. The text shows:
+"Rabies (3 year)" then "03/22/2025" "03/22/2028" "N18802A" "PR"
+"DA2pp" then "03/22/2025" "03/22/2028" "D40117" "PR"
+"Bordetella (oral)" then "09/05/2026" "09/05/2027" "K7731B" "LT"
+"Leptospirosis 4-way" then "09/05/2026" "09/05/2027" "L22094" "LT"
+
+Wait, the alignment in the image is a bit tricky due to rotation. Let me look again.
+
+The table header row: VACCINE | DATE GIVEN | NEXT DUE | LOT | BY
+
+First data row: "Rabies (3 year)" ... "03/22/2025" ... "03/22/2028" ... "N18802A" ... "PR"
+Second data row: "DA2pp" ... "03/22/2025" ... "03/22/2028" ... "D40117" ... "PR"
+Third data row: "Bordetella (oral)" ... "09/05/2026" ... "09/05/2027" ... "K7731B" ... "LT"
+Fourth data row: "Leptospirosis 4-way" ... "09/05/2026" ... "09/05/2027" ... "L22094" ... "LT"
+
+Actually looking at the image text positions:
+- "Rabies (3 year)" is at left, and to the right "03/22/2025", "03/22/2028", "N18802A", "PR"
+- "DA2pp" with "03/22/2025", "03/22/2028", "D40117", "PR"
+- "Bordetella (oral)" with "09/05/2026", "09/05/2027", "K7731B", "LT"
+- "Leptospirosis 4-way" with "09/05/2026", "09/05/2027", "L22094", "LT"
+
+Hmm, but the image shows:
+"03/22/2025" appears twice (rows 1 and 2), "03/22/2028" appears twice, "N18802A", "D40117", "PR", "PR"
+"09/05/2026" appears twice, "09/05/2027" appears twice, "K7731B", "L22094", "LT", "LT"
+
+The left column:
+"Rabies (3 year)"
+"DA2pp"
+"Bordetella (oral)"
+"Leptospirosis 4-way"
+
+So:
+- Rabies (3 year): date given 03/22/2025, next due 03/22/2028
+- DA2pp: date given 03/22/2025, next due 03/22/2028
+- Bordetella (oral): date given 09/05/2026, next due 09/05/2027
+- Leptospirosis 4-way: date given 09/05/2026, next due 09/05/2027
+
+Wait, but the image shows "09/05/2026" and "09/05/2027" — let me check. The image text shows:
+"09/05/2026" and "09/05/2027" — yes.
+
+Actually, looking at the image again, I see:
+Row with "Bordetella (oral)": "09/05/2026" ... "09/05/2027" ... "K7731B" ... "LT"
+Row with "Leptospirosis 4-way": "09/05/2026" ... "09/05/2027" ... "L22094" ... "LT"
+
+Hmm, but the image shows "09/05/2026" aligned with "Bordetella" and "09/05/2026" aligned with "Leptospirosis". Let me check the exact text in the image:
+
+"Rabies (3 year)" ... "03/22/2025" ... "03/22/2028" ... "N18802A" ... "PR"
+"DA2pp" ... "03/22/2025" ... "03/22/2028" ... "D40117" ... "PR"
+"Bordetella (oral)" ... "09/05/2026" ... "09/05/2027" ... "K7731B" ... "LT"
+"Leptospirosis 4-way" ... "09/05/2026" ... "09/05/2027" ... "L22094" ... "LT"
+
+Actually the image shows:
+"03/22/2025" (next to Rabies)
+"03/22/2025" (next to DA2pp)
+"09/05/2026" (next to Bordetella)
+"09/05/2026" (next to Leptospirosis)
+
+And next due:
+"03/22/2028"
+"03/22/2028"
+"09/05/2027"
+"09/05/2027"
+
+Yes, that matches.
+
+So:
+- pet_name: Milo
+- rabies_date_given: 2025-03-22
+- rabies_next_due: 2028-03-22
+- bordetella_date_given: 2026-09-05
+- bordetella_next_due: 2027-09-05
+
+Wait, I need to double check the Bordetella date. The image shows "09/05/2026" — but the printed date on the document is "12/02/2026". So a vaccine given 09/05/2026 is in the past relative to print date 12/02/2026. That's fine.
+
+Actually, looking very carefully at the image, the date given for Bordetella might be "09/05/2026" and next due "09/05/2027". Yes.
+
+Let me reconsider the rabies row. The image shows:
+"Rabies (3 year)" then to the right "03/22/2025" then "03/22/2028" then "N18802A" then "PR".
+
+Hmm, but actually the alignment could be:
+"Rabies (3 year)" | "03/22/2025" | "03/22/2028" | "N18802A" | "PR"
+"DA2pp" | "03/22/2025" | "03/22/2028" | "D40117" | "PR"
+
+Yes.
+
+So final answer:
+{
+  "pet_name": "Milo",
+  "rabies_date_given": "2025-03-22",
+  "rabies_next_due": "2028-03-22",
+  "bordetella_date_given": "2026-09-05",
+  "bordetella_next_due": "2027-09-05"
+}
+
+Let me double-check the date format. The document uses MM/DD/YYYY. 03/22/2025 = March 22, 2025 = 2025-03-22. 03/22/2028 = 2028-03-22. 09/05/2026 = 2026-09-05. 09/05/2027 = 2027-09-05.
+
+The pet name is "Milo". Good.
+
+One thing to verify: is the Bordetella date "09/05/2026" or "09/05/2026"? The image shows "09/05/2026" for both Bordetella and Leptospirosis. And next due "09/05/2027". Yes.
+
+Actually, wait. Looking at the image text again:
+"09/05/2026" appears, and "09/05/2027". But the image also shows "09/05/2026" and "09/05/2027" — yes.
+
+I'm confident. Return only JSON.

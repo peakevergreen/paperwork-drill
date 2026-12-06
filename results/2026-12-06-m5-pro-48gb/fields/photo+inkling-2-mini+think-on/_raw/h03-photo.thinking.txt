@@ -1,0 +1,28 @@
+The user wants me to extract specific fields from the pet health record image. Let me read the document carefully.
+
+Pet's name: Nala
+Owner: Denise Walker
+Breed: Border Collie mix
+Born/Age: 4 yrs
+Color: Black / white
+Sex: F spayed
+
+Vaccine table:
+- Distemper / Parvo (DHPP): Jan 9 2026 | Jan 9 2029 | JA
+- Bordetella: Jul 10 2026 | Jan 10 2027 | JA
+- Rabies: Jan 9 2026 | Jan 9 2027 | JA
+- Leptospirosis: (blank)
+- Other: (blank)
+
+So:
+pet_name: Nala
+rabies_date_given: 2026-01-09
+rabies_next_due: 2027-01-09
+bordetella_date_given: 2026-07-10
+bordetella_next_due: 2027-01-10
+
+Let me double check the Bordetella row. It says "Jul 10 2026" and "Jan 10 2027". Yes.
+
+Rabies row: "Jan 9 2026" and "Jan 9 2027". Yes.
+
+Dates in YYYY-MM-DD format.

@@ -12,7 +12,7 @@ from . import __version__, extract, ollama, readers
 from .grade import grade_run, load_records, summary
 
 ROOT = Path(__file__).resolve().parent.parent
-READERS = ("tesseract", "ocria-nano", "ocria-1")
+READERS = ("tesseract", "ocria-nano", "ocria-1", "apple-vision")
 
 
 def slug(model):
@@ -53,6 +53,22 @@ def _save_numbers(folder, numbers):
     path.write_text(json.dumps(kept, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def _memory(args, measured):
+    """Note how much memory Ollama says the model holds, and unload the model when that passes --unload-above.
+
+    Some runners keep more memory with every request. Unloading now and then keeps a long batch inside the machine's memory.
+    """
+    wanted = {args.model, args.model + ":latest"}
+    try:
+        held = next((item["memory_bytes"] for item in ollama.loaded(args.host) if item["name"] in wanted), None)
+    except ollama.OllamaError:
+        held = None
+    measured["in_memory_bytes"] = held
+    if args.unload_above and held and held > args.unload_above * 1e9:
+        ollama.unload(args.host, args.model)
+        measured["unloaded_after"] = True
+
+
 def _progress(done, total, image, note):
     print(f"[{done}/{total}] {image}: {note}", file=sys.stderr, flush=True)
 
@@ -63,6 +79,7 @@ def command_read(args):
     folder.mkdir(parents=True, exist_ok=True)
     cases, numbers, failed = _chosen(args), {}, {}
     started = time.strftime("%Y-%m-%dT%H:%M:%S%z")
+    program = readers.build_apple_vision() if args.reader == "apple-vision" else None
     for count, case in enumerate(cases, 1):
         target, image = folder / f"{case['image']}.txt", Path(args.records) / case["file"]
         if target.exists() and not args.redo:
@@ -70,6 +87,8 @@ def command_read(args):
         try:
             if args.reader == "ocria-1":
                 text, measured = readers.read_with_ocria(args.host, args.model, image, args.timeout)
+            elif args.reader == "apple-vision":
+                text, measured = readers.read_with_apple_vision(program, image, args.timeout)
             else:
                 text, measured = readers.read_with_lit(args.lit, image, args.reader, args.tessdata, args.dpi, args.timeout)
         except readers.ReaderError as error:
@@ -77,15 +96,19 @@ def command_read(args):
             _progress(count, len(cases), case["image"], f"failed: {error}")
             continue
         target.write_text(text, encoding="utf-8")
+        if args.reader == "ocria-1":
+            _memory(args, measured)
         numbers[case["image"]] = measured
+        _save_numbers(folder, {case["image"]: measured})  # after every image, so a stopped step keeps its timings
         _progress(count, len(cases), case["image"], f"{measured['seconds']} s, {len(text)} characters")
     _save_numbers(folder, numbers)
     step = {"step": "read", "reader": args.reader, "started": started, "images_done": len(numbers), "failed": failed}
     if args.reader == "ocria-1":
-        step.update(model=ollama.model_card(args.host, args.model), ollama=ollama.version(args.host), in_memory=ollama.loaded(args.host))
+        step.update(model=ollama.model_card(args.host, args.model), ollama=ollama.version(args.host), in_memory=ollama.loaded(args.host),
+                    unload_above_gb=args.unload_above)
         if not args.keep_loaded:
             ollama.unload(args.host, args.model)
-    else:
+    elif args.reader != "apple-vision":
         step.update(liteparse=readers.lit_version(args.lit), dpi=args.dpi or "LiteParse default")
     _log_step(args.run, step)
     return {"reader": args.reader, "read": len(numbers), "failed": len(failed), "folder": str(folder)}
@@ -93,6 +116,8 @@ def command_read(args):
 
 def command_ask(args, source):
     """Text to fields (source is a reader's name) or photo to fields (source is None)."""
+    if source and not (args.run / "text" / source).is_dir():
+        raise ValueError(f"no text folder for {source!r} in this run; run `read` first or put your own .txt files in text/{source}/")
     name = args.name or f"{source or 'photo'}+{slug(args.model)}" + ("" if args.think == "off" else f"+think-{args.think}")
     folder = args.run / "fields" / name
     (folder / "_raw").mkdir(parents=True, exist_ok=True)
@@ -122,7 +147,9 @@ def command_ask(args, source):
         if thinking:
             (folder / "_raw" / f"{image_id}.thinking.txt").write_text(thinking, encoding="utf-8")
         measured["usable_answer"] = fields is not None
+        _memory(args, measured)
         numbers[image_id] = measured
+        _save_numbers(folder, {image_id: measured})
         # An answer with no usable JSON is saved as null: the grader counts it as five empty fields.
         target.write_text(json.dumps(fields, indent=1) + "\n", encoding="utf-8")
         _progress(count, len(cases), image_id, f"{measured['seconds']} s" + ("" if fields else ", no usable JSON"))
@@ -130,7 +157,8 @@ def command_ask(args, source):
     _log_step(args.run, {"step": "extract" if source else "look", "pipeline": name, "source": source or "photo", "started": started,
                          "model": ollama.model_card(args.host, args.model), "ollama": ollama.version(args.host), "think": args.think,
                          "answer_format": args.answer_format, "options": {"temperature": 0, "seed": 0, "num_ctx": num_ctx, "num_predict": num_predict},
-                         "images_done": len(numbers), "failed": failed, "in_memory": ollama.loaded(args.host)})
+                         "images_done": len(numbers), "failed": failed, "in_memory": ollama.loaded(args.host),
+                         "unload_above_gb": args.unload_above})
     if not args.keep_loaded:
         ollama.unload(args.host, args.model)
     return {"pipeline": name, "answered": len(numbers), "failed": len(failed), "folder": str(folder)}
@@ -145,6 +173,8 @@ def _shared(parser, model=None):
     parser.add_argument("--timeout", type=float, default=600.0, help="Seconds allowed per image")
     parser.add_argument("--host", default="http://127.0.0.1:11434", help="Ollama address")
     parser.add_argument("--keep-loaded", action="store_true", help="Leave the model in memory when the step ends")
+    parser.add_argument("--unload-above", type=float, metavar="GB",
+                        help="Unload the model whenever Ollama reports it holding more than this many GB (it reloads on the next image)")
     if model is not False:
         parser.add_argument("--model", required=model is None, default=model, help="Ollama model name")
 
@@ -170,7 +200,7 @@ def main(argv=None):
     read.add_argument("--tessdata", help="Tesseract language data folder, when LiteParse should not fetch its own")
     read.add_argument("--dpi", type=int, help="Rendering DPI for LiteParse (its default differs by engine)")
     pull = commands.add_parser("extract", help="Reader text to the five fields with a local model")
-    pull.add_argument("source", choices=READERS, help="Which reader's text to use")
+    pull.add_argument("source", help="Which reader's text to use: a folder under <run>/text/, your own included")
     _shared(pull)
     _asking(pull)
     look = commands.add_parser("look", help="Photo straight to the five fields with a local vision model")
@@ -206,7 +236,7 @@ def main(argv=None):
             result = command_ask(args, args.source if args.command == "extract" else None)
     except BrokenPipeError:
         return 0
-    except (OSError, ValueError, ollama.OllamaError) as error:
+    except (OSError, ValueError, ollama.OllamaError, readers.ReaderError) as error:
         print(f"paperworkdrill: {error}", file=sys.stderr)
         return 2
     print(json.dumps(result, indent=1))

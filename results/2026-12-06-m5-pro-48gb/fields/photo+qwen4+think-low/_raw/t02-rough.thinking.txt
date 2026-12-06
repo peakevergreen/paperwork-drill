@@ -1,0 +1,1 @@
+The document is rotated 90 degrees. Reading the vaccine summary: PATIENT: SADIE. Rabies (1 YR) given 01/15/2025, due 01/15/2026. BORDETELLA INTRANASAL given 07/20/2026, due 07/20/2027. Convert to YYYY-MM-DD format. Pet name is SADIE. Return JSON only.

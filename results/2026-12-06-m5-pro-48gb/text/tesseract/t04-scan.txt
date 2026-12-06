@@ -1,0 +1,45 @@
+
+--- Page 1 ---
+    Mangrove Key Animal Hospital    Printed 12/03/2026
+    4180 Heron Landing Rd        Page 10of1
+    Port Calusa, FL 33900
+    (239) 555-0114
+
+
+    Vaccination History
+
+
+    PATIENT           SPECIES            BREED                      SEX
+    Rocky             Canine             American Staffordshire     Male, neutered
+                                         mix
+
+    CLIENT            PHONE              BORN                       WEIGHT
+    Alexei Petrov     (239) 555-0133     11/2025                    58 Ib
+
+
+
+
+    VACCINE                     DATE GIVEN     NEXT DUE       LOT         BY
+
+    Canine influenza (H3N2)     05/02/2026     05/23/2026     F10442      JA
+
+    Rabies 3 year)              05/02/2026     05/02/2029     R53310C     JA
+
+    Bordetella (injectable)     05/02/2026     05/02/2027     K8105D      JA
+
+    DA2PP                       05/02/2026     05/02/2027     D45530      JA
+
+
+This summary lists vaccines given at Mangrove Key Animal Hospital. Records from other clinics are not shown.
+T. Alvarez DIM
+
+
+
+
+
+
+
+
+
+
+                      Made-up record for software testing. Not a real veterinary document.

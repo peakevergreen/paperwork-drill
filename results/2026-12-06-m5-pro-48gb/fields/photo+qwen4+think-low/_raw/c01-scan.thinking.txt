@@ -1,0 +1,1 @@
+The document is a Rabies Vaccination Certificate only. It contains the pet name "Bella", rabies date given 06/14/2024, and next due 06/14/2027. There is no Bordetella information on this document. So bordetella keys should be null. Convert dates to YYYY-MM-DD: 2024-06-14 and 2027-06-14. Return only JSON.

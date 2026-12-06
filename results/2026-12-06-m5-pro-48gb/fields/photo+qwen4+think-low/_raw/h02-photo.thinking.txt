@@ -1,0 +1,1 @@
+Reading the document: pet name Gus. Rabies date given 12/1/25, next due 12/1/26. Bordetella date given 6/15/26, next due 6/15/27. Convert to YYYY-MM-DD: 2025-12-01, 2026-12-01, 2026-06-15, 2027-06-15. Return JSON only.

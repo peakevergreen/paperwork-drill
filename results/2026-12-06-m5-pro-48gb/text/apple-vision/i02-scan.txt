@@ -1,0 +1,57 @@
+Osprey Landing Veterinary Clinic
+77 Sawgrass Commons Blvd, Suite 3
+Coral Hammock, FL 33900
+(239) 555-0162
+BILL TO
+Grace Bishop
+930 Sandhill Crane Rd
+Coral Hammock, FL 33900
+(239) 555-0171
+INVOICE
+Invoice no. 093317
+Date: 11/30/2026
+DATE
+11/30/2026
+11/30/2026
+11/30/2026
+11/30/2026
+PATIENT
+Ollie
+Canine, Goldendoodle
+Male, neutered, 2 years
+54 lb
+DESCRIPTION
+Office visit, ear recheck
+Ear cytology
+Ear cleaning solution, 4 oz
+Nail trim
+STAFF
+PR
+LT
+LT
+LT
+QTY
+1
+1
+1
+1
+Subtotal
+Tax
+Paid, card ending 0000
+Balance due
+AMOUNT
+54.00
+36.00
+21.75
+18.00
+129.75
+8.43
+138.18
+0.00
+UPCOMING FOR OLLIE
+Ear recheck appointment
+Annual wellness exam
+01/14/2027
+04/20/2027
+Thank you for trusting us with Ollie.
+Made-up record for software testing. Not a real veterinary document.

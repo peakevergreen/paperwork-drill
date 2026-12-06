@@ -1,0 +1,45 @@
+# Osprey Landing Veterinary Clinic
+
+77 Sawgrass Commons Blvd, Suite 3, Coral Hammock, FL 33900 | (239) 555-0162
+
+# Certificate of Rabies Vaccination
+
+## PATIENT
+
+**Name:** Max
+**Species:** Dog
+**Breed:** Beagle
+**Sex:** Male, neutered
+**Age:** 6 years
+**Color:** Tricolor
+
+## CLIENT
+
+**Name:** Chidi Okafor
+**Address:** 6021 Spoonbill Terrace
+**City:** Coral Hammock, FL 33900
+**Phone:** (239) 555-0175
+
+## VACCINE
+
+**Type:** Rabies, killed virus, 1-year
+**Made by:** Calder Animal Health
+**Lot:** N20771C
+**Tag number:** 25-331207
+
+## ADMINISTERED BY
+
+**Veterinarian:** Dr. Priya Raman, DVM
+**License:** VM-TEST-0288
+**Route:** Subcutaneous, right hind
+**Certificate:** OL-25-11877
+
+## EXPIRES
+
+**Nov 18, 2026**
+
+![signature: Dr. Priya Raman DVM]
+
+Signed electronically by Dr. Priya Raman, DVM
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>

@@ -1,0 +1,1 @@
+The user wants a JSON extraction from a rabies vaccination certificate. I need to read the document carefully. Pet name is LUNA. Rabies date given is 12/23/2023, next due 12/23/2026. There is no Bordetella section on this document, so those two keys are null. Convert dates to YYYY-MM-DD: 2023-12-23 and 2026-12-23. Return only JSON.

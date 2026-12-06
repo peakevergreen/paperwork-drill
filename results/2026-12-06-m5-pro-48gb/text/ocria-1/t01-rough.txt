@@ -1,0 +1,41 @@
+# Osprey Landing Veterinary Clinic
+
+77 Sawgrass Commons Blvd, Suite 3
+Coral Hammock, FL 33900
+(239) 555-0162
+
+Printed 12/02/2026
+Page 1 of 1
+
+## Vaccination History
+
+**PATIENT**
+**Milo**
+
+**CLIENT**
+Tom Abernathy
+
+**SPECIES**
+Canine
+
+**PHONE**
+(239) 555-0151
+
+**BREED**
+Miniature Schnauzer
+
+**BORN**
+03/2021
+
+**SEX**
+Male, neutered
+
+**WEIGHT**
+17 lb
+<table><tr><th>VACCINE</th><th>DATE GIVEN</th><th>NEXT DUE</th><th>LOT</th><th>BY</th></tr><tr><td>Rabies (3 year)</td><td>03/22/2025</td><td>03/22/2028</td><td>N18802A</td><td>PR</td></tr><tr><td>DA2PP</td><td>03/22/2025</td><td>03/22/2028</td><td>D40117</td><td>PR</td></tr><tr><td>Bordetella (oral)</td><td>09/05/2026</td><td>09/05/2027</td><td>K7731B</td><td>LT</td></tr><tr><td>Leptospirosis 4-way</td><td>09/05/2026</td><td>09/05/2027</td><td>L22094</td><td>LT</td></tr></table>
+
+This summary lists vaccines given at Osprey Landing Veterinary Clinic. Records from other clinics are not shown.
+
+P. Raman DVM
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>

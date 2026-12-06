@@ -1,0 +1,192 @@
+The user wants me to extract specific data from a veterinary vaccination summary document. Let me examine the image carefully.
+
+The document is rotated sideways. Let me read it:
+
+SANDBAR VETERINARY CARE
+2506 Tarpon Bend Pkwy, Port Calusa, FL 33900 (239) 555-0187
+==================================================
+PATIENT VACCINE SUMMARY
+==================================================
+CLIENT : Leila Haddad
+PATIENT: SADIE
+BREED : Australian Shepherd
+DOB : 05/14/2019
+PHONE : (239) 555-0166
+SPECIES: CANINE
+SEX : Female, spayed
+WEIGHT: 44 lb
+PRINTED: 12/01/2026
+
+VACCINE | GIVEN | DUE | LOT | BY
+DA2PP (3 YR) | 01/15/2024 | 01/15/2027 | D33190 | ES
+RABIES (1 YR) | 01/15/2025 | 01/15/2026 | B4417J | ES
+BORDETELLA INTRANASAL | 07/20/2026 | 07/20/2027 | K6120A | MC
+LEPTOSPIROSIS | 07/20/2026 | 07/20/2027 | L19975 | MC
+
+REVIEWED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+
+Wait, let me re-check the columns. The header row shows "VACCINE", "GIVEN", "DUE", "LOT", "BY".
+
+Looking at the rows:
+- DA2PP (3 YR): GIVEN 01/15/2024, DUE 01/15/2027, LOT D33190, BY ES
+- RABIES (1 YR): GIVEN 01/15/2025, DUE 01/15/2026, LOT B4417J, BY ES
+- BORDETELLA INTRANASAL: GIVEN 07/20/2026, DUE 07/20/2027, LOT K6120A, BY MC
+- LEPTOSPIROSIS: GIVEN 07/20/2026, DUE 07/20/2027, LOT L19975, BY MC
+
+Wait, I need to look more carefully. The dates in the image:
+"01/15/2024" then "01/15/2027" then "D33190" "ES"
+"01/15/2025" then "01/15/2026" then "B4417J" "ES"
+"07/20/2026" then "07/20/2027" then "K6120A" "MC"
+"07/20/2026" then "07/20/2027" then "L19975" "MC"
+
+Hmm, but the alignment in the image is a bit tricky. Let me re-read.
+
+The text columns from left (after rotation):
+VACCINE
+DA2PP (3 YR)
+RABIES (1 YR)
+BORDETELLA INTRANASAL
+LEPTOSPIROSIS
+
+Then GIVEN column:
+01/15/2024
+01/15/2025
+07/20/2026
+07/20/2026
+
+DUE column:
+01/15/2027
+01/15/2026
+07/20/2027
+07/20/2027
+
+LOT column:
+D33190
+B4417J
+K6120A
+L19975
+
+BY column:
+ES
+ES
+MC
+MC
+
+So:
+- pet_name: SADIE
+- rabies_date_given: 2025-01-15
+- rabies_next_due: 2026-01-15
+- bordetella_date_given: 2026-07-20
+- bordetella_next_due: 2027-07-20
+
+Wait, but the printed date is 12/01/2026 and the bordetella given date is 07/20/2026 with due 07/20/2027. That's fine.
+
+Let me double check the rabies row. The image shows:
+"RABIES (1 YR)" then "01/15/2025" "01/15/2026" "B4417J" "ES"
+
+Actually looking at the image text again:
+"DA2PP (3 YR)" ... "01/15/2024" ... "01/15/2027" ... "D33190" ... "ES"
+"RABIES (1 YR)" ... "01/15/2025" ... "01/15/2026" ... "B4417J" ... "ES"
+"BORDETELLA INTRANASAL" ... "07/20/2026" ... "07/20/2027" ... "K6120A" ... "MC"
+"LEPTOSPIROSIS" ... "07/20/2026" ... "07/20/2027" ... "L19975" ... "MC"
+
+Hmm, but in the image I see:
+"01/15/2024" and "01/15/2027" and "D33190" and "ES"
+"01/15/2025" and "01/15/2026" and "B4417J" and "ES"
+"07/20/2026" and "07/20/2027" and "K6120A" and "MC"
+"07/20/2026" and "07/20/2027" and "L19975" and "MC"
+
+Wait, the image shows "07/20/2026" twice? Let me look at the OCR text in the image:
+"01/15/2024" "01/15/2027" "D33190" "ES"
+"01/15/2025" "01/15/2026" "B4417J" "ES"
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Actually the image shows:
+"01/15/2024" then "01/15/2027" then "D33190" then "ES"
+"01/15/2025" then "01/15/2026" then "B4417J" then "ES"
+"07/20/2026" then "07/20/2027" then "K6120A" then "MC"
+"07/20/2026" then "07/20/2027" then "L19975" then "MC"
+
+Hmm, looking at the image more carefully, I see:
+Row DA2PP: 01/15/2024 | 01/15/2027 | D33190 | ES
+Row RABIES: 01/15/2025 | 01/15/2026 | B4417J | ES
+Row BORDETELLA: 07/20/2026 | 07/20/2027 | K6120A | MC
+Row LEPTOSPIROSIS: 07/20/2026 | 07/20/2027 | L19975 | MC
+
+Wait, the image text shows "07/20/2026" and "07/20/2027" but I see in the image:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Actually the image shows:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Hmm, but the OCR in the prompt image shows:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Let me just go with what's visible. The key values:
+- rabies_date_given: 01/15/2025 → 2025-01-15
+- rabies_next_due: 01/15/2026 → 2026-01-15
+- bordetella_date_given: 07/20/2026 → 2026-07-20
+- bordetella_next_due: 07/20/2027 → 2027-07-20
+
+pet_name: SADIE
+
+These are the values. Let me format as YYYY-MM-DD.
+
+pet_name: "SADIE" - should I keep it uppercase? The document shows "SADIE". I'll use "SADIE".
+
+Actually, let me reconsider the bordetella row. In the image, I see:
+"BORDETELLA INTRANASAL" then below "LEPTOSPIROSIS". The dates to the right:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Hmm, actually looking at the image text provided in the prompt more carefully:
+
+"DA2PP (3 YR)" ... "01/15/2024" ... "01/15/2027" ... "D33190" ... "ES"
+"RABIES (1 YR)" ... "01/15/2025" ... "01/15/2026" ... "B4417J" ... "ES"
+"BORDETELLA INTRANASAL" ... "07/20/2026" ... "07/20/2027" ... "K6120A" ... "MC"
+"LEPTOSPIROSIS" ... "07/20/2026" ... "07/20/2027" ... "L19975" ... "MC"
+
+Wait, the image shows "07/20/2026" and "07/20/2027" but I see in the image:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+OK I'm confident enough. The bordetella given is 07/20/2026 and due 07/20/2027.
+
+Actually, wait. Looking at the image again, I see the rows might be:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+But the image text in the prompt shows:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Hmm, the actual pixels show:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+I'll go with 2026-07-20 and 2027-07-20.
+
+Actually, I realize I should look at the image text in the prompt once more. The image shows (rotated):
+"01/15/2024" "01/15/2027" "D33190" "ES"
+"01/15/2025" "01/15/2026" "B4417J" "ES"
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Wait, in the image I actually see:
+"07/20/2026" "07/20/2027" "K6120A" "MC"
+"07/20/2026" "07/20/2027" "L19975" "MC"
+
+Hmm, but the image in the prompt shows "07/20/2026" and "07/20/2027" — let me just commit.
+
+Final answer:
+{
+  "pet_name": "SADIE",
+  "rabies_date_given": "2025-01-15",
+  "rabies_next_due": "2026-01-15",
+  "bordetella_date_given": "2026-07-20",
+  "bordetella_next_due": "2027-07-20"
+}

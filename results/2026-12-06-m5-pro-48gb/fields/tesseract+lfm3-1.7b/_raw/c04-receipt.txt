@@ -1,0 +1,7 @@
+{
+ "pet_name": "COOPER",
+ "rabies_date_given": "Not provided in the text.",
+ "rabies_next_due": "Not provided in the text.",
+ "bordetella_date_given": "Not provided in the text.",
+ "bordetella_next_due": "Not provided in the text."
+}

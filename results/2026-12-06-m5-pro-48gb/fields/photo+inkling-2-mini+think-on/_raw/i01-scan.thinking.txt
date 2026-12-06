@@ -1,0 +1,20 @@
+The user wants me to extract specific information from a veterinary invoice. Let me read the document carefully.
+
+Pet name: Ruby (under PATIENT)
+Rabies vaccine, 1 year: date 08/12/2026, amount 32.00
+Reminders for Ruby:
+- DA2PP booster 02/10/2027
+- Rabies vaccine 08/12/2027
+- Bordetella vaccine 08/12/2027
+- Heartworm test 08/12/2027
+
+So:
+- pet_name: Ruby
+- rabies_date_given: 2026-08-12 (from table 08/12/2026)
+- rabies_next_due: 2027-08-12 (from reminders 08/12/2027)
+- bordetella_date_given: 2026-08-12 (from table 08/12/2026)
+- bordetella_next_due: 2027-08-12 (from reminders 08/12/2027)
+
+Dates are US format MM/DD/YYYY. 08/12/2026 = August 12, 2026. 08/12/2027 = August 12, 2027.
+
+Return only JSON object.

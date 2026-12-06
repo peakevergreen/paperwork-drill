@@ -1,0 +1,22 @@
+The user wants me to extract specific fields from the document. Let me read the image carefully.
+
+The document is from Three Palms Pet Clinic. It says:
+"This letter confirms the vaccination status of our patient Zoey, a 3 year old female, spayed French Bulldog owned by Kim Nguyen."
+
+Table:
+Vaccine | Most recent date | Due again
+Rabies | 10/03/24 | 10/03/27
+Distemper / parvo (DA2PP) | 10/09/25 | 10/09/26
+Bordetella (kennel cough) | 04/11/26 | 10/11/26
+Canine influenza | — | —
+
+So:
+pet_name: Zoey
+rabies_date_given: 10/03/24 → 2024-10-03
+rabies_next_due: 10/03/27 → 2027-10-03
+bordetella_date_given: 04/11/26 → 2026-04-11
+bordetella_next_due: 10/11/26 → 2026-10-11
+
+Note: US date format MM/DD/YY. 04/11/26 = April 11, 2026. 10/11/26 = October 11, 2026. Yes.
+
+Return only JSON object.

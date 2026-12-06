@@ -1,0 +1,32 @@
+PET HEALTH RECORD
+PET'S NAME GUS
+BREED Pug
+COLOR Fawn
+VACCINE
+Rabies
+Distemper / Parvo (DHPP)
+Bordetella
+Leptospirosis
+Other
+DATE GIVEN
+12/1/2šŚ
+12/3/24
+6/15/26
+Keep this card with your pet's papers
+OWNER Hana Sato
+BORN /AGE 9 yrS
+SEX
+M neutered
+NEXT DUE
+VET / CLINIC
+INITIALS
+ES
+12/1/2ęŚ
+12/3/2łęł
+6/15/27
+ES
+MC
+SANDBAR VETERINARY CARE
+(239) 555-0187
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+Made-up record for software testing. Not a real veterinary document.

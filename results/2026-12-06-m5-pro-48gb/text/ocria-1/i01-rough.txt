@@ -1,0 +1,32 @@
+# INVOICE
+
+**Sandbar Veterinary Care**
+
+2506 Tarpon Bend Pkwy
+Port Charlotte, FL 33950
+(239) 555-0187
+
+**PATIENT**
+**Ruby**
+Cassie, Cavalier King Charles Spaniel
+Female, spayed, 8 years
+13 lb
+
+**BILL TO**
+Sofia Morales
+64 Coquina Shell Ct
+Port Charlotte, FL 33950
+(239) 555-0148
+
+<table><tr><th>DATE</th><th>DESCRIPTION</th><th>STAFF</th><th>QTY</th><th>AMOUNT</th></tr><tr><td>08/12/2026</td><td>Annual wellness exam</td><td>ES</td><td>1</td><td>62.00</td></tr><tr><td></td><td></td><td>ES</td><td>1</td><td>32.00</td></tr><tr><td>08/12/2026</td><td>Rabies vaccine, 1 year</td><td>MC</td><td>1</td><td>29.50</td></tr><tr><td>08/12/2026</td><td>Bordetella vaccine, oral</td><td>MC</td><td>1</td><td>48.00</td></tr><tr><td>08/12/2026</td><td>Heartworm test</td><td>MC</td><td>1</td><td>18.00</td></tr><tr><td>08/12/2026</td><td>Nail trim</td><td></td><td></td><td>195.50</td></tr><tr><td></td><td></td><td></td><td>Subtotal</td><td>0.00</td></tr><tr><td></td><td></td><td></td><td>Tax</td><td>195.50</td></tr><tr><td></td><td></td><td></td><td>Paid, card ending 0000</td><td>0.00</td></tr><tr><td></td><td></td><td></td><td><strong>Balance due</strong></td><td><strong>0.00</strong></td></tr></table>
+
+### REMINDERS FOR RUBY
+
+* 02/10/2027 DA2PP booster
+* 08/12/2027 Rabies vaccine
+* 08/12/2027 Bordetella vaccine
+* 08/12/2027 Heartworm test
+
+Thank you for trusting us with Ruby.
+
+<page_footer>Make-up record for software testing. Not a real veterinary document.</page_footer>

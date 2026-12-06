@@ -1,0 +1,33 @@
+The user wants me to extract specific fields from the pet health record image. Let me examine the image carefully.
+
+Pet's name: Penny
+Owner: Marco Delgado
+Breed: Dachshund
+Born/Age: 6 yrs
+Color: Red
+Sex: F spayed
+
+Table:
+VACCINE | DATE GIVEN | NEXT DUE | VET/CLINIC INITIALS
+Distemper / Parvo (DHPP) | 4/18/25 | 4/18/28 | MW
+Rabies | 4/18/25 | 4/18/28 | MW
+Bordetella | 10/2/26 | 10/2/27 | MW
+Leptospirosis | 10/2/26 | 10/2/27 | MW
+Other | | |
+
+So:
+pet_name: Penny
+rabies_date_given: 4/18/25 → 2025-04-18
+rabies_next_due: 4/18/28 → 2028-04-18
+bordetella_date_given: 10/2/26 → 2026-10-02
+bordetella_next_due: 10/2/27 → 2027-10-02
+
+Let me double check the dates. The rabies row shows "4/18/25" and "4/18/28". Bordetella row shows "10/2/26" and "10/2/27". Yes.
+
+Format YYYY-MM-DD:
+2025-04-18
+2028-04-18
+2026-10-02
+2027-10-02
+
+Return only JSON object.

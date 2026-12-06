@@ -1,0 +1,1 @@
+Reading the document: pet name Nala. Rabies date given Jan 9 2026, next due Jan 9 2027. Bordetella date given Jul 10 2026, next due Jan 10 2027. Convert to YYYY-MM-DD format.

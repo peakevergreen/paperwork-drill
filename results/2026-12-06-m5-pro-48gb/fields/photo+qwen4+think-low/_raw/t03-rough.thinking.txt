@@ -1,0 +1,1 @@
+The user wants vaccination data extracted from a vet letter image into a specific JSON format. I need to read the table carefully. Pet name is Zoey. Rabies row: most recent 10/03/24, due again 10/03/27. Bordetella row: most recent 04/11/26, due again 10/11/26. Convert to YYYY-MM-DD: 2024-10-03, 2027-10-03, 2026-04-11, 2026-10-11. Return only JSON.

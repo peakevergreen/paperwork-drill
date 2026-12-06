@@ -1,0 +1,46 @@
+The user wants me to extract specific fields from a veterinary certificate image. Let me examine the image carefully.
+
+The document is a "Certificate of Rabies Vaccination" from Osprey Landing Veterinary Clinic.
+
+Visible fields:
+- PATIENT: Name Max, Species Dog, Breed Beagle, Sex Male neutered, Age 6 years, Color Tricolor
+- CLIENT: Name Chidi Okafor, Address 6021 Spoonbill Terrace, City Coral Hammock, FL 33900, Phone (239) 555-0175
+- VACCINE: Type Rabies, killed virus, 1-year, Made by Calder Animal Health, Lot N20771C, Tag number 25-331207
+- ADMINISTERED BY: Veterinarian Dr. Priya Raman, DVM, License VM-TEST-0288, Route Subcutaneous, right hind, Certificate OL-25-11877
+- EXPIRES: Nov 18, 2026
+- Signed electronically by Dr. Priya Raman, DVM
+
+The image has a bright glare/light flare on the left side covering part of the document. There's a section that appears to be covered by the glare - likely the "given" date and possibly Bordetella info.
+
+I can see "EXPIRES Nov 18, 2026" on the right. On the left, there's a covered box (glare) that likely contains the date given. The glare covers the left-lower area where a date given would be.
+
+The visible text shows "EXPIRES" and "Nov 18, 2026". The left box is obscured by bright light flare. I cannot read the rabies date given.
+
+Bordetella: I don't see any Bordetella information on the document. It's a rabies certificate. So bordetella_date_given and bordetella_next_due should be null.
+
+For rabies_date_given: The left box is covered by glare. It might contain "GIVEN" date but it's not readable. So null.
+
+For rabies_next_due: "Nov 18, 2026" is visible. Convert to YYYY-MM-DD: 2026-11-18.
+
+Wait, let me reconsider. The document says "Rabies, killed virus, 1-year" and expires Nov 18, 2026. The left box is obscured by the bright flare. It likely says "GIVEN" with a date. But it's too unclear/covered, so null.
+
+Actually, looking more carefully, the left box appears to be a light green/gray box similar to the EXPIRES box, but it's washed out by the glare. I cannot read any text in it. So rabies_date_given = null.
+
+The signature area shows "Dr. Priya Raman DVM" and "Signed electronically by Dr. Priya Raman, DVM".
+
+So my answer:
+{
+  "pet_name": "Max",
+  "rabies_date_given": null,
+  "rabies_next_due": "2026-11-18",
+  "bordetella_date_given": null,
+  "bordetella_next_due": null
+}
+
+Let me double check the pet name. It says "Max" in the patient section. Yes.
+
+The expires date: "Nov 18, 2026" → 2026-11-18. Correct.
+
+The rabies date given is covered by the glare. Even though it's a 1-year vaccine and expires Nov 18 2026, I should not work it out. Rule 2 says do not work a date out from other information. So null.
+
+Final answer.

@@ -1,0 +1,146 @@
+{
+ "c01-glare": {
+  "seconds": 0.3
+ },
+ "c01-photo": {
+  "seconds": 0.309
+ },
+ "c01-rough": {
+  "seconds": 0.3
+ },
+ "c01-scan": {
+  "seconds": 0.338
+ },
+ "c02-glare": {
+  "seconds": 0.309
+ },
+ "c02-photo": {
+  "seconds": 0.322
+ },
+ "c02-rough": {
+  "seconds": 0.323
+ },
+ "c02-scan": {
+  "seconds": 0.281
+ },
+ "c03-photo": {
+  "seconds": 0.328
+ },
+ "c03-rough": {
+  "seconds": 0.307
+ },
+ "c03-scan": {
+  "seconds": 0.301
+ },
+ "c04-photo": {
+  "seconds": 0.523
+ },
+ "c04-receipt": {
+  "seconds": 0.444
+ },
+ "c04-rough": {
+  "seconds": 0.328
+ },
+ "c04-scan": {
+  "seconds": 0.279
+ },
+ "c05-photo": {
+  "seconds": 0.312
+ },
+ "c05-rough": {
+  "seconds": 0.304
+ },
+ "c05-scan": {
+  "seconds": 0.281
+ },
+ "h01-note": {
+  "seconds": 0.306
+ },
+ "h01-photo": {
+  "seconds": 0.43
+ },
+ "h01-rough": {
+  "seconds": 0.364
+ },
+ "h01-scan": {
+  "seconds": 0.274
+ },
+ "h02-photo": {
+  "seconds": 0.301
+ },
+ "h02-rough": {
+  "seconds": 0.369
+ },
+ "h02-scan": {
+  "seconds": 0.27
+ },
+ "h03-photo": {
+  "seconds": 0.297
+ },
+ "h03-rough": {
+  "seconds": 0.288
+ },
+ "h03-scan": {
+  "seconds": 0.276
+ },
+ "i01-cut": {
+  "seconds": 0.32
+ },
+ "i01-photo": {
+  "seconds": 0.324
+ },
+ "i01-rough": {
+  "seconds": 0.535
+ },
+ "i01-scan": {
+  "seconds": 0.299
+ },
+ "i02-photo": {
+  "seconds": 0.315
+ },
+ "i02-rough": {
+  "seconds": 0.314
+ },
+ "i02-scan": {
+  "seconds": 0.279
+ },
+ "t01-photo": {
+  "seconds": 0.327
+ },
+ "t01-rough": {
+  "seconds": 0.402
+ },
+ "t01-scan": {
+  "seconds": 0.28
+ },
+ "t01-thumb": {
+  "seconds": 0.306
+ },
+ "t02-photo": {
+  "seconds": 0.327
+ },
+ "t02-rough": {
+  "seconds": 0.585
+ },
+ "t02-scan": {
+  "seconds": 0.306
+ },
+ "t03-photo": {
+  "seconds": 0.412
+ },
+ "t03-rough": {
+  "seconds": 0.28
+ },
+ "t03-scan": {
+  "seconds": 0.266
+ },
+ "t04-photo": {
+  "seconds": 0.322
+ },
+ "t04-rough": {
+  "seconds": 0.308
+ },
+ "t04-scan": {
+  "seconds": 0.279
+ }
+}

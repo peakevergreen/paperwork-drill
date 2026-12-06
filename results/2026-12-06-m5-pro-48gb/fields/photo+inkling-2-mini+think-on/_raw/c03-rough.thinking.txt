@@ -1,0 +1,52 @@
+The user wants me to extract information from a vaccination certificate document. The image appears to be upside down. Let me analyze it carefully.
+
+The document is rotated/upside down. Reading it (mentally rotating 180 degrees):
+
+Title: RABIES VACCINATION CERTIFICATE
+Three Palms Pet Clinic
+610 Old Chicken Way
+Sable Point, FL 33900
+(239) 555-0139
+
+OWNER section:
+Last First Name: Lindqvist, Maja
+Street Address: 45 Buttonwood Loop
+Telephone: (239) 555-0108
+City, State, Zip: Sable Point, FL 33900
+
+ANIMAL section:
+Name: LUNA
+Predominant Breed: SIBERIAN HUSKY
+Species: DOG
+Colors: GRAY / WHITE
+Sex: FEMALE, SPAYED
+Age / Size: 5 YEARS / 48 LB
+
+VACCINATION section:
+Product Name: RABIES KILLED VIRUS
+Date Vaccinated: 12/23/2023
+Next Vaccination Due By: 12/23/2026
+Manufacturer: NORTHFIELD BIOLOGICS
+Licensed Duration: ☐ 1 YR ☒ 3 YR
+Veterinarian's Name: DR. MARCUS WHITLOW, DVM
+License Number: VM-TEST-0931
+Vaccine Serial (Lot) No: H771902
+Rabies Tag Number: 23-907115
+Certificate Number: TP-0048213
+Veterinarian's Signature: M. Whitlow DVM
+
+I need to find Bordetella information. Looking at the document, I only see rabies vaccination. There's no Bordetella section visible. The document appears to be a rabies vaccination certificate only.
+
+So:
+- pet_name: LUNA
+- rabies_date_given: 2023-12-23
+- rabies_next_due: 2026-12-23
+- bordetella_date_given: null (not on document)
+- bordetella_next_due: null (not on document)
+
+Let me double check the dates. The image is upside down. "12/23/2023" appears as "ƐƐ0Z/ƐZ/ZI" roughly. And "12/23/2026". Yes.
+
+The rabies date given is 12/23/2023 → 2023-12-23.
+Next due 12/23/2026 → 2026-12-23.
+
+Bordetella is not present on this document. Return null.

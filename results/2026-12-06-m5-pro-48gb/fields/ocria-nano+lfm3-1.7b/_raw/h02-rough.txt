@@ -1,0 +1,7 @@
+{
+ "pet_name": "Ounosp At PreN Cossat Nehues",
+ "rabies_date_given": "195-05-2011" ,
+ "rabies_next_due": "196-01-2021",
+ "bordetella_date_given": "192/1/2021",
+ "bordetella_next_due": "202/1/2022"
+}

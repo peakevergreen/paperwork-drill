@@ -1,0 +1,1 @@
+The pet name is covered by a finger on the document. The visible text shows "Vaccination History" partially obscured, and the name field area is hidden behind the finger. So pet_name must be null. The rabies dates are visible: given 03/22/2025, next due 03/22/2028. Bordetella given 09/05/2026, next due 09/05/2027. Convert to YYYY-MM-DD format. Return JSON only.

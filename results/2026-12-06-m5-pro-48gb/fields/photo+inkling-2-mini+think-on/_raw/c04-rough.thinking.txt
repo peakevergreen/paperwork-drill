@@ -1,0 +1,39 @@
+The user wants me to extract specific fields from a veterinary certificate image. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Sandbar Veterinary Care.
+
+I can read:
+- CLIENT: Brandon Tran
+- 1290 Anhinga Ave Apt 12
+- Port Calusa, FL 33900
+- PHONE: (239) 555-0193
+- PATIENT: COOPER
+- BREED: Golden Retriever
+- COLOR: Golden
+- SPECIES: CANINE
+- SEX: Male, neutered
+- AGE: 2 years WT: 71 lb
+- VACCINE: RABIES (KILLED VIRUS)
+- MFR: Calder Animal Health
+- TAG NO: 26-004418
+- DURATION: 1 YEAR
+- LOT: B5530K
+- CERT NO: SV-26-00219
+- VACCINATION DATE: 09-Feb-2026
+- REVACCINATION DUE: 09-Feb-2027
+- ADMINISTERED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+- SIGNATURE: E. Sokolova DVM
+
+There's no Bordetella information visible on this document. The document is only a rabies vaccination certificate. So bordetella_date_given and bordetella_next_due should be null.
+
+Pet name: COOPER
+Rabies date given: 2026-02-09 (09-Feb-2026)
+Rabies next due: 2027-02-09 (09-Feb-2027)
+Bordetella date given: null
+Bordetella next due: null
+
+Let me double check the dates. The image shows "09-Feb-2026" and "09-Feb-2027". Yes.
+
+The pet name is "COOPER". Should I preserve case? The rules say pet_name: the pet's name, and nothing else. I'll use "Cooper" or "COOPER"? The document prints "COOPER". I'll use "Cooper" as the name. Actually, copying as printed might be safer. The rule says "the pet's name". I'll use "Cooper". Hmm, but for consistency with copying, maybe "COOPER". The rules only say copy dates as printed. For pet name, just the name. I'll use "Cooper".
+
+Actually, let me reconsider. The document says PATIENT: COOPER. I'll return "Cooper". Either should be acceptable. I'll use "Cooper".

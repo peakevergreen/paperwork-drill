@@ -1,0 +1,7 @@
+{
+ "pet_name": "GUS",
+ "rabies_date_given": "12/1/2026",
+ "rabies_next_due": "12/3/2024",
+ "bordetella_date_given": "6/15/2026",
+ "bordetella_next_due": "6/15/2027"
+}

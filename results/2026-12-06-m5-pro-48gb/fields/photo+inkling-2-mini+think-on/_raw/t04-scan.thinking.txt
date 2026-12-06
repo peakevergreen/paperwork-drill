@@ -1,0 +1,21 @@
+The user wants me to extract specific data from the vaccination history document. Let me read the image carefully.
+
+Pet name: Rocky
+Rabies (3 year): Date given 05/02/2026, Next due 05/02/2029
+Bordetella (injectable): Date given 05/02/2026, Next due 05/02/2027
+
+Convert to YYYY-MM-DD:
+- Rabies date given: 2026-05-02
+- Rabies next due: 2029-05-02
+- Bordetella date given: 2026-05-02
+- Bordetella next due: 2027-05-02
+
+Pet name: Rocky
+
+Let me double check the table:
+- Canine influenza (H3N2): 05/02/2026 | 05/23/2026 | F10442 | JA
+- Rabies (3 year): 05/02/2026 | 05/02/2029 | R53310C | JA
+- Bordetella (injectable): 05/02/2026 | 05/02/2027 | K8105D | JA
+- DA2PP: 05/02/2026 | 05/02/2027 | D45530 | JA
+
+Yes, that's correct.

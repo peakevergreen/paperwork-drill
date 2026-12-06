@@ -1,0 +1,482 @@
+{
+ "c01-glare": {
+  "done_reason": "stop",
+  "eval_count": 323,
+  "eval_duration": 6058626000,
+  "load_duration": 6949584,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29863497000,
+  "seconds": 36.059,
+  "total_duration": 36050919042
+ },
+ "c01-photo": {
+  "done_reason": "stop",
+  "eval_count": 349,
+  "eval_duration": 6550880000,
+  "load_duration": 5813750,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29895013000,
+  "seconds": 36.55,
+  "total_duration": 36543753083
+ },
+ "c01-rough": {
+  "done_reason": "stop",
+  "eval_count": 379,
+  "eval_duration": 7139780000,
+  "load_duration": 8073334,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29938313000,
+  "seconds": 37.207,
+  "total_duration": 37198721042
+ },
+ "c01-scan": {
+  "done_reason": "stop",
+  "eval_count": 352,
+  "eval_duration": 6443621000,
+  "load_duration": 2058827542,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7828826000,
+  "seconds": 16.406,
+  "total_duration": 16389380334
+ },
+ "c02-glare": {
+  "done_reason": "stop",
+  "eval_count": 332,
+  "eval_duration": 6226776000,
+  "load_duration": 6412250,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29870475000,
+  "seconds": 36.205,
+  "total_duration": 36198735500
+ },
+ "c02-photo": {
+  "done_reason": "stop",
+  "eval_count": 343,
+  "eval_duration": 6446968000,
+  "load_duration": 7187208,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 30021476000,
+  "seconds": 36.576,
+  "total_duration": 36569141292
+ },
+ "c02-rough": {
+  "done_reason": "stop",
+  "eval_count": 598,
+  "eval_duration": 11250258000,
+  "load_duration": 7232834,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29846100000,
+  "seconds": 41.214,
+  "total_duration": 41207471709
+ },
+ "c02-scan": {
+  "done_reason": "stop",
+  "eval_count": 343,
+  "eval_duration": 6260772000,
+  "load_duration": 3214166,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7305463000,
+  "seconds": 13.631,
+  "total_duration": 13627604333
+ },
+ "c03-photo": {
+  "done_reason": "stop",
+  "eval_count": 417,
+  "eval_duration": 7983051000,
+  "load_duration": 5131250,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 30381906000,
+  "seconds": 38.461,
+  "total_duration": 38457687166
+ },
+ "c03-rough": {
+  "done_reason": "stop",
+  "eval_count": 382,
+  "eval_duration": 7303715000,
+  "load_duration": 6145292,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 30184066000,
+  "seconds": 37.609,
+  "total_duration": 37602645167
+ },
+ "c03-scan": {
+  "done_reason": "stop",
+  "eval_count": 420,
+  "eval_duration": 7761635000,
+  "load_duration": 2586791,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7356617000,
+  "seconds": 15.184,
+  "total_duration": 15182353000
+ },
+ "c04-photo": {
+  "done_reason": "stop",
+  "eval_count": 338,
+  "eval_duration": 6458217000,
+  "load_duration": 5808250,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 30255070000,
+  "seconds": 36.815,
+  "total_duration": 36808412292
+ },
+ "c04-receipt": {
+  "done_reason": "stop",
+  "eval_count": 345,
+  "eval_duration": 6495291000,
+  "load_duration": 5931459,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29901963000,
+  "seconds": 36.506,
+  "total_duration": 36499480500
+ },
+ "c04-rough": {
+  "done_reason": "stop",
+  "eval_count": 336,
+  "eval_duration": 6312562000,
+  "load_duration": 9358709,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 30076158000,
+  "seconds": 36.526,
+  "total_duration": 36518090292
+ },
+ "c04-scan": {
+  "done_reason": "stop",
+  "eval_count": 340,
+  "eval_duration": 6320392000,
+  "load_duration": 2285958,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7370413000,
+  "seconds": 13.756,
+  "total_duration": 13753176333
+ },
+ "c05-photo": {
+  "done_reason": "stop",
+  "eval_count": 335,
+  "eval_duration": 6307043000,
+  "load_duration": 5327250,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29919726000,
+  "seconds": 36.324,
+  "total_duration": 36318879500
+ },
+ "c05-rough": {
+  "done_reason": "stop",
+  "eval_count": 343,
+  "eval_duration": 6467745000,
+  "load_duration": 6646291,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29904420000,
+  "seconds": 36.495,
+  "total_duration": 36488078708
+ },
+ "c05-scan": {
+  "done_reason": "stop",
+  "eval_count": 394,
+  "eval_duration": 7210324000,
+  "load_duration": 2111375,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7313356000,
+  "seconds": 14.581,
+  "total_duration": 14578654250
+ },
+ "h01-note": {
+  "done_reason": "stop",
+  "eval_count": 359,
+  "eval_duration": 6733513000,
+  "load_duration": 5387208,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29863992000,
+  "seconds": 36.711,
+  "total_duration": 36704306333
+ },
+ "h01-photo": {
+  "done_reason": "stop",
+  "eval_count": 375,
+  "eval_duration": 7076606000,
+  "load_duration": 6607917,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29864271000,
+  "seconds": 37.056,
+  "total_duration": 37049588708
+ },
+ "h01-rough": {
+  "done_reason": "stop",
+  "eval_count": 368,
+  "eval_duration": 6906324000,
+  "load_duration": 7769334,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29903549000,
+  "seconds": 36.954,
+  "total_duration": 36946489292
+ },
+ "h01-scan": {
+  "done_reason": "stop",
+  "eval_count": 375,
+  "eval_duration": 6852689000,
+  "load_duration": 2679417,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7298162000,
+  "seconds": 14.233,
+  "total_duration": 14229229167
+ },
+ "h02-photo": {
+  "done_reason": "stop",
+  "eval_count": 357,
+  "eval_duration": 6707957000,
+  "load_duration": 6398209,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29957213000,
+  "seconds": 36.782,
+  "total_duration": 36775063959
+ },
+ "h02-rough": {
+  "done_reason": "stop",
+  "eval_count": 351,
+  "eval_duration": 6599815000,
+  "load_duration": 5947708,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29876602000,
+  "seconds": 36.601,
+  "total_duration": 36593551125
+ },
+ "h02-scan": {
+  "done_reason": "stop",
+  "eval_count": 357,
+  "eval_duration": 6522147000,
+  "load_duration": 2445583,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7305666000,
+  "seconds": 13.895,
+  "total_duration": 13890625125
+ },
+ "h03-photo": {
+  "done_reason": "stop",
+  "eval_count": 370,
+  "eval_duration": 6940537000,
+  "load_duration": 7770250,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29876279000,
+  "seconds": 36.943,
+  "total_duration": 36935481333
+ },
+ "h03-rough": {
+  "done_reason": "stop",
+  "eval_count": 363,
+  "eval_duration": 6808913000,
+  "load_duration": 6729083,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29886780000,
+  "seconds": 36.835,
+  "total_duration": 36827389000
+ },
+ "h03-scan": {
+  "done_reason": "stop",
+  "eval_count": 371,
+  "eval_duration": 6773869000,
+  "load_duration": 2774625,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7310534000,
+  "seconds": 14.168,
+  "total_duration": 14163846500
+ },
+ "i01-cut": {
+  "done_reason": "stop",
+  "eval_count": 448,
+  "eval_duration": 8417346000,
+  "load_duration": 8065583,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29866389000,
+  "seconds": 38.417,
+  "total_duration": 38408010541
+ },
+ "i01-photo": {
+  "done_reason": "stop",
+  "eval_count": 665,
+  "eval_duration": 12518503000,
+  "load_duration": 7430875,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29942549000,
+  "seconds": 42.588,
+  "total_duration": 42580533792
+ },
+ "i01-rough": {
+  "done_reason": "stop",
+  "eval_count": 700,
+  "eval_duration": 13201278000,
+  "load_duration": 7256000,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29889150000,
+  "seconds": 43.194,
+  "total_duration": 43186515334
+ },
+ "i01-scan": {
+  "done_reason": "stop",
+  "eval_count": 701,
+  "eval_duration": 12870513000,
+  "load_duration": 2192042,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7320928000,
+  "seconds": 20.458,
+  "total_duration": 20453982542
+ },
+ "i02-photo": {
+  "done_reason": "stop",
+  "eval_count": 586,
+  "eval_duration": 11119226000,
+  "load_duration": 4897708,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29874107000,
+  "seconds": 41.105,
+  "total_duration": 41098798250
+ },
+ "i02-rough": {
+  "done_reason": "stop",
+  "eval_count": 579,
+  "eval_duration": 10889203000,
+  "load_duration": 7581041,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29852998000,
+  "seconds": 40.86,
+  "total_duration": 40853337750
+ },
+ "i02-scan": {
+  "done_reason": "stop",
+  "eval_count": 624,
+  "eval_duration": 11427719000,
+  "load_duration": 2845583,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7308499000,
+  "seconds": 18.816,
+  "total_duration": 18813104625
+ },
+ "t01-photo": {
+  "done_reason": "stop",
+  "eval_count": 503,
+  "eval_duration": 9454603000,
+  "load_duration": 6896417,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29910415000,
+  "seconds": 39.473,
+  "total_duration": 39465922542
+ },
+ "t01-rough": {
+  "done_reason": "stop",
+  "eval_count": 499,
+  "eval_duration": 9408129000,
+  "load_duration": 8735875,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29907606000,
+  "seconds": 39.446,
+  "total_duration": 39437350250
+ },
+ "t01-scan": {
+  "done_reason": "stop",
+  "eval_count": 516,
+  "eval_duration": 9439351000,
+  "load_duration": 2637333,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7302310000,
+  "seconds": 16.807,
+  "total_duration": 16803422250
+ },
+ "t01-thumb": {
+  "done_reason": "stop",
+  "eval_count": 480,
+  "eval_duration": 9045047000,
+  "load_duration": 5801542,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29861074000,
+  "seconds": 39.037,
+  "total_duration": 39030287875
+ },
+ "t02-photo": {
+  "done_reason": "stop",
+  "eval_count": 495,
+  "eval_duration": 9306043000,
+  "load_duration": 6666666,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29908263000,
+  "seconds": 39.323,
+  "total_duration": 39316340625
+ },
+ "t02-rough": {
+  "done_reason": "stop",
+  "eval_count": 486,
+  "eval_duration": 9234097000,
+  "load_duration": 5731792,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29935805000,
+  "seconds": 39.273,
+  "total_duration": 39266148459
+ },
+ "t02-scan": {
+  "done_reason": "stop",
+  "eval_count": 495,
+  "eval_duration": 9056247000,
+  "load_duration": 2270125,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7308681000,
+  "seconds": 16.429,
+  "total_duration": 16425020916
+ },
+ "t03-photo": {
+  "done_reason": "stop",
+  "eval_count": 358,
+  "eval_duration": 6720691000,
+  "load_duration": 5659792,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29881564000,
+  "seconds": 36.697,
+  "total_duration": 36690870375
+ },
+ "t03-rough": {
+  "done_reason": "stop",
+  "eval_count": 358,
+  "eval_duration": 6721585000,
+  "load_duration": 8438084,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29870492000,
+  "seconds": 36.711,
+  "total_duration": 36702739084
+ },
+ "t03-scan": {
+  "done_reason": "stop",
+  "eval_count": 358,
+  "eval_duration": 6538428000,
+  "load_duration": 2620791,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7307563000,
+  "seconds": 13.906,
+  "total_duration": 13903032750
+ },
+ "t04-photo": {
+  "done_reason": "stop",
+  "eval_count": 513,
+  "eval_duration": 9640667000,
+  "load_duration": 5181417,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29880460000,
+  "seconds": 39.615,
+  "total_duration": 39609171458
+ },
+ "t04-rough": {
+  "done_reason": "stop",
+  "eval_count": 494,
+  "eval_duration": 9300350000,
+  "load_duration": 7765375,
+  "prompt_eval_count": 8828,
+  "prompt_eval_duration": 29881631000,
+  "seconds": 39.294,
+  "total_duration": 39287144584
+ },
+ "t04-scan": {
+  "done_reason": "stop",
+  "eval_count": 506,
+  "eval_duration": 9248442000,
+  "load_duration": 2966584,
+  "prompt_eval_count": 4733,
+  "prompt_eval_duration": 7319843000,
+  "seconds": 16.631,
+  "total_duration": 16627390792
+ }
+}

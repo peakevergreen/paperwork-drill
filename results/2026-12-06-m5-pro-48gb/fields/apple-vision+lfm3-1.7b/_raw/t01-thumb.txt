@@ -1,0 +1,7 @@
+{
+ "pet_name": "Miniature Schnauzer",
+ "rabies_date_given": "03/22/202łł",
+ "rabies_next_due": "03/22/202łął",
+ "bordetella_date_given": "03/22/202łł",
+ "bordetella_next_due": "03/22/202ęŚę"
+}

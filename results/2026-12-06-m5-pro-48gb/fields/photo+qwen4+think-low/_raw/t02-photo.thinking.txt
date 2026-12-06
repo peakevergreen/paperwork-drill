@@ -1,0 +1,9 @@
+I need to extract specific fields from the veterinary vaccine summary document. Let me read each value carefully.
+
+Pet name: PATIENT: SADIE. So "SADIE".
+
+Rabies given: 01/15/2025 -> 2025-01-15. Rabies next due: 01/15/2026 -> 2026-01-15.
+
+Bordetella (BORDETELLA INTRANASAL) given: 07/20/2026 -> 2026-07-20. Next due: 07/20/2027 -> 2027-07-20.
+
+Convert MM/DD/YYYY to YYYY-MM-DD. All clear. Return JSON only.

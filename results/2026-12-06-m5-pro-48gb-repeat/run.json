@@ -1,0 +1,210 @@
+{
+ "kit_version": "0.1.0",
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.8",
+  "chip": "Apple M5 Pro",
+  "memory_bytes": 51539607552
+ },
+ "steps": [
+  {
+   "step": "read",
+   "reader": "tesseract",
+   "started": "2026-12-05T23:31:53-0500",
+   "images_done": 12,
+   "failed": {},
+   "liteparse": "lit 2.22.0",
+   "dpi": "LiteParse default"
+  },
+  {
+   "step": "read",
+   "reader": "ocria-1",
+   "started": "2026-12-05T23:31:59-0500",
+   "images_done": 12,
+   "failed": {},
+   "model": {
+    "name": "llamaindex/ocria-1:latest",
+    "digest": "ca4b646e33e3",
+    "disk_bytes": 5830276491,
+    "parameters": "4.8B",
+    "quantization": "Q8_0"
+   },
+   "ollama": "0.40.21",
+   "in_memory": [
+    {
+     "name": "llamaindex/ocria-1:latest",
+     "memory_bytes": 5485142997,
+     "gpu_bytes": 5485142997,
+     "context": 32768
+    }
+   ],
+   "unload_above_gb": null
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+lfm3-1.7b",
+   "source": "tesseract",
+   "started": "2026-12-05T23:38:52-0500",
+   "model": {
+    "name": "lfm3:1.7b",
+    "digest": "f609fc0ab12a",
+    "disk_bytes": 1681354921,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 12,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "lfm3:1.7b",
+     "memory_bytes": 1791493496,
+     "gpu_bytes": 1791493496,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": null
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+inkling-2-mini",
+   "source": "tesseract",
+   "started": "2026-12-05T23:38:58-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 12,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 24903536788,
+     "gpu_bytes": 24903536788,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+inkling-2-mini",
+   "source": "photo",
+   "started": "2026-12-05T23:39:22-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 1024
+   },
+   "images_done": 12,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 25880535684,
+     "gpu_bytes": 25880535684,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+qwen4",
+   "source": "tesseract",
+   "started": "2026-12-06T00:50:05-0500",
+   "model": {
+    "name": "qwen4:latest",
+    "digest": "8669a5d169d3",
+    "disk_bytes": 35891786705,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 12,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "qwen4:latest",
+     "memory_bytes": 26153909916,
+     "gpu_bytes": 26153909916,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+qwen4",
+   "source": "photo",
+   "started": "2026-12-06T00:50:28-0500",
+   "model": {
+    "name": "qwen4:latest",
+    "digest": "8669a5d169d3",
+    "disk_bytes": 35891786705,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 1024
+   },
+   "images_done": 12,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "qwen4:latest",
+     "memory_bytes": 25445341976,
+     "gpu_bytes": 25445341976,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": 27.0
+  }
+ ]
+}
