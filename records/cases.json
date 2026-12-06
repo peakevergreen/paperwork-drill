@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "note": "Every clinic, person, pet, address, phone number and lot number here is invented. The photos are simulated, not taken with a camera.",
+ "cases": [
+  {
+   "image": "c01-scan",
+   "file": "photos/c01-scan.jpg",
+   "booking": {
+    "pet_name": "Bella",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c01-photo",
+   "file": "photos/c01-photo.jpg",
+   "booking": {
+    "pet_name": "Bella",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c01-rough",
+   "file": "photos/c01-rough.jpg",
+   "booking": {
+    "pet_name": "Bella",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c02-scan",
+   "file": "photos/c02-scan.jpg",
+   "booking": {
+    "pet_name": "Max",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "c02-photo",
+   "file": "photos/c02-photo.jpg",
+   "booking": {
+    "pet_name": "Max",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "c02-rough",
+   "file": "photos/c02-rough.jpg",
+   "booking": {
+    "pet_name": "Max",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "c03-scan",
+   "file": "photos/c03-scan.jpg",
+   "booking": {
+    "pet_name": "Luna",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c03-photo",
+   "file": "photos/c03-photo.jpg",
+   "booking": {
+    "pet_name": "Luna",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c03-rough",
+   "file": "photos/c03-rough.jpg",
+   "booking": {
+    "pet_name": "Luna",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c04-scan",
+   "file": "photos/c04-scan.jpg",
+   "booking": {
+    "pet_name": "Cooper",
+    "checkout": "2027-01-02"
+   }
+  },
+  {
+   "image": "c04-photo",
+   "file": "photos/c04-photo.jpg",
+   "booking": {
+    "pet_name": "Cooper",
+    "checkout": "2027-01-02"
+   }
+  },
+  {
+   "image": "c04-rough",
+   "file": "photos/c04-rough.jpg",
+   "booking": {
+    "pet_name": "Cooper",
+    "checkout": "2027-01-02"
+   }
+  },
+  {
+   "image": "c05-scan",
+   "file": "photos/c05-scan.jpg",
+   "booking": {
+    "pet_name": "Daisy",
+    "checkout": "2026-12-29"
+   }
+  },
+  {
+   "image": "c05-photo",
+   "file": "photos/c05-photo.jpg",
+   "booking": {
+    "pet_name": "Daisy",
+    "checkout": "2026-12-29"
+   }
+  },
+  {
+   "image": "c05-rough",
+   "file": "photos/c05-rough.jpg",
+   "booking": {
+    "pet_name": "Daisy",
+    "checkout": "2026-12-29"
+   }
+  },
+  {
+   "image": "t01-scan",
+   "file": "photos/t01-scan.jpg",
+   "booking": {
+    "pet_name": "Milo",
+    "checkout": "2026-12-26"
+   }
+  },
+  {
+   "image": "t01-photo",
+   "file": "photos/t01-photo.jpg",
+   "booking": {
+    "pet_name": "Milo",
+    "checkout": "2026-12-26"
+   }
+  },
+  {
+   "image": "t01-rough",
+   "file": "photos/t01-rough.jpg",
+   "booking": {
+    "pet_name": "Milo",
+    "checkout": "2026-12-26"
+   }
+  },
+  {
+   "image": "t02-scan",
+   "file": "photos/t02-scan.jpg",
+   "booking": {
+    "pet_name": "Sadie",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "t02-photo",
+   "file": "photos/t02-photo.jpg",
+   "booking": {
+    "pet_name": "Sadie",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "t02-rough",
+   "file": "photos/t02-rough.jpg",
+   "booking": {
+    "pet_name": "Sadie",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "t03-scan",
+   "file": "photos/t03-scan.jpg",
+   "booking": {
+    "pet_name": "Zoey",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "t03-photo",
+   "file": "photos/t03-photo.jpg",
+   "booking": {
+    "pet_name": "Zoey",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "t03-rough",
+   "file": "photos/t03-rough.jpg",
+   "booking": {
+    "pet_name": "Zoey",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "t04-scan",
+   "file": "photos/t04-scan.jpg",
+   "booking": {
+    "pet_name": "Rocky",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "t04-photo",
+   "file": "photos/t04-photo.jpg",
+   "booking": {
+    "pet_name": "Rocky",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "t04-rough",
+   "file": "photos/t04-rough.jpg",
+   "booking": {
+    "pet_name": "Rocky",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "i01-scan",
+   "file": "photos/i01-scan.jpg",
+   "booking": {
+    "pet_name": "Ruby",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "i01-photo",
+   "file": "photos/i01-photo.jpg",
+   "booking": {
+    "pet_name": "Ruby",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "i01-rough",
+   "file": "photos/i01-rough.jpg",
+   "booking": {
+    "pet_name": "Ruby",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "i02-scan",
+   "file": "photos/i02-scan.jpg",
+   "booking": {
+    "pet_name": "Ollie",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "i02-photo",
+   "file": "photos/i02-photo.jpg",
+   "booking": {
+    "pet_name": "Ollie",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "i02-rough",
+   "file": "photos/i02-rough.jpg",
+   "booking": {
+    "pet_name": "Ollie",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "h01-scan",
+   "file": "photos/h01-scan.jpg",
+   "booking": {
+    "pet_name": "Penny",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "h01-photo",
+   "file": "photos/h01-photo.jpg",
+   "booking": {
+    "pet_name": "Penny",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "h01-rough",
+   "file": "photos/h01-rough.jpg",
+   "booking": {
+    "pet_name": "Penny",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "h02-scan",
+   "file": "photos/h02-scan.jpg",
+   "booking": {
+    "pet_name": "Gus",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "h02-photo",
+   "file": "photos/h02-photo.jpg",
+   "booking": {
+    "pet_name": "Gus",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "h02-rough",
+   "file": "photos/h02-rough.jpg",
+   "booking": {
+    "pet_name": "Gus",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "h03-scan",
+   "file": "photos/h03-scan.jpg",
+   "booking": {
+    "pet_name": "Nala",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "h03-photo",
+   "file": "photos/h03-photo.jpg",
+   "booking": {
+    "pet_name": "Nala",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "h03-rough",
+   "file": "photos/h03-rough.jpg",
+   "booking": {
+    "pet_name": "Nala",
+    "checkout": "2026-12-30"
+   }
+  },
+  {
+   "image": "c01-glare",
+   "file": "photos/c01-glare.jpg",
+   "booking": {
+    "pet_name": "Bella",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "image": "c02-glare",
+   "file": "photos/c02-glare.jpg",
+   "booking": {
+    "pet_name": "Max",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "t01-thumb",
+   "file": "photos/t01-thumb.jpg",
+   "booking": {
+    "pet_name": "Milo",
+    "checkout": "2026-12-26"
+   }
+  },
+  {
+   "image": "h01-note",
+   "file": "photos/h01-note.jpg",
+   "booking": {
+    "pet_name": "Penny",
+    "checkout": "2026-12-28"
+   }
+  },
+  {
+   "image": "c04-receipt",
+   "file": "photos/c04-receipt.jpg",
+   "booking": {
+    "pet_name": "Cooper",
+    "checkout": "2027-01-02"
+   }
+  },
+  {
+   "image": "i01-cut",
+   "file": "photos/i01-cut.jpg",
+   "booking": {
+    "pet_name": "Ruby",
+    "checkout": "2026-12-27"
+   }
+  }
+ ]
+}
