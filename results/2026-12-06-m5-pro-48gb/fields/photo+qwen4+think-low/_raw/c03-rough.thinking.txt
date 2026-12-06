@@ -1,0 +1,1 @@
+The document is upside down. Let me read it carefully. It's a "RABIES VACCINATION CERTIFICATE". Pet name: LUNA. Date vaccinated: 12/23/2023. Next vaccination due by: 12/23/2026. There's no Bordetella info on this document. So bordetella keys are null. Convert dates to YYYY-MM-DD: 2023-12-23 and 2026-12-23. Pet name "LUNA". Return JSON only.

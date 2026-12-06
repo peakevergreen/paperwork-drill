@@ -1,0 +1,1 @@
+Reading the document. Patient name: Milo. Rabies row: date given 03/22/2025, next due 03/22/2028. Bordetella (oral): date given 09/05/2026, next due 09/05/2027. Convert to YYYY-MM-DD format. Return JSON only.

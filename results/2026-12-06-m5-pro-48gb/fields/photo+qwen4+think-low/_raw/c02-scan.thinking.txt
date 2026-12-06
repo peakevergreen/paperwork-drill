@@ -1,0 +1,1 @@
+The document is a Rabies Vaccination Certificate only. It contains pet name "Max", rabies date given "Nov 18, 2025", expires "Nov 18, 2026". No Bordetella info present. So bordetella keys are null. Convert dates to YYYY-MM-DD: 2025-11-18 and 2026-11-18. Return JSON only.

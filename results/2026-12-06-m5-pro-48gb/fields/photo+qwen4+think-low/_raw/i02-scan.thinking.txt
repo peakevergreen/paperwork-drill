@@ -1,0 +1,5 @@
+The user wants vaccination dates (rabies, bordetella) from this document. Looking at the invoice, it's a veterinary invoice for Ollie with services like office visit, ear cytology, ear cleaning, nail trim. There's an "UPCOMING FOR OLLIE" section with ear recheck appointment 01/14/2027 and annual wellness exam 04/20/2027. No rabies or bordetella vaccine dates are mentioned anywhere. So those four keys should be null. Pet name is Ollie.
+
+Let me double check: no vaccine records at all. So rabies_date_given, rabies_next_due, bordetella_date_given, bordetella_next_due all null. Pet name "Ollie".
+
+Return JSON only.

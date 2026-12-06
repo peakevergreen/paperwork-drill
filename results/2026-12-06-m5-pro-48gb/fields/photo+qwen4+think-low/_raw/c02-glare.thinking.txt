@@ -1,0 +1,18 @@
+The user wants a JSON object with five keys extracted from the veterinary document. Let me look carefully at the image.
+
+Pet name: "Max" under PATIENT.
+
+Rabies vaccine: This is a Certificate of Rabies Vaccination. The "EXPIRES" date is "Nov 18, 2026". There's no explicit "date given" field visible. The document shows vaccine type, made by, lot, tag number, but no administration date. So rabies_date_given is not present → null. rabies_next_due = expires = 2026-11-18.
+
+Bordetella: not mentioned anywhere → both null.
+
+Let me double check there's no date given hidden. The left middle box (vaccine) has no date. The bottom left is covered by glare (signature area). No administration date printed. So rabies_date_given null.
+
+Thus JSON:
+pet_name: "Max"
+rabies_date_given: null
+rabies_next_due: "2026-11-18"
+bordetella_date_given: null
+bordetella_next_due: null
+
+Return only JSON.

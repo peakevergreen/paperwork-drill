@@ -1,0 +1,13 @@
+I need to extract five fields from this rabies vaccination certificate. Let me look carefully.
+
+Pet name: Bella (under ANIMAL section).
+
+Rabies date given: 06/14/2024 → 2024-06-14.
+
+Rabies next due: There's a faded area on the right side. I see "...year" possibly indicating validity, but no clear next due date is visible. The document has a faded "3 year" maybe? Hard to read. The rules say copy as printed, don't compute. The next due date isn't clearly printed. There's a faded line that might say "3 year" but that's validity period, not a date. So rabies_next_due = null.
+
+Bordetella: not on this document at all (it's a rabies certificate). So both bordetella fields null.
+
+Let me double check the faded text: "Rabies vaccine, killed vi..." "ld Biologics" "...3 year" maybe expiry? Not a date. So null.
+
+Thus JSON.

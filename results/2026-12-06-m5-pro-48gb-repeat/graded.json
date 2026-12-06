@@ -2649,6 +2649,1109 @@
     }
    ]
   },
+  "photo+qwen4": {
+   "answered": 12,
+   "images": 48,
+   "fields": {
+    "correct": 44,
+    "missed": 138,
+    "wrong": 1,
+    "correct_null": 57,
+    "made_up": 0
+   },
+   "piles": {
+    "right": 30,
+    "waved_through": 1,
+    "sent_back": 17
+   },
+   "by_condition": {
+    "scan": {
+     "fields": {
+      "correct": 8,
+      "missed": 48,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 9,
+      "waved_through": 0,
+      "sent_back": 5
+     }
+    },
+    "photo": {
+     "fields": {
+      "correct": 15,
+      "missed": 41,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 8,
+      "waved_through": 0,
+      "sent_back": 6
+     }
+    },
+    "rough": {
+     "fields": {
+      "correct": 13,
+      "missed": 42,
+      "wrong": 1,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 7,
+      "waved_through": 1,
+      "sent_back": 6
+     }
+    },
+    "blocked": {
+     "fields": {
+      "correct": 8,
+      "missed": 7,
+      "wrong": 0,
+      "correct_null": 15,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 6,
+      "waved_through": 0,
+      "sent_back": 0
+     }
+    }
+   },
+   "by_kind": {
+    "certificate": {
+     "fields": {
+      "correct": 8,
+      "missed": 42,
+      "wrong": 0,
+      "correct_null": 40,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 13,
+      "waved_through": 0,
+      "sent_back": 5
+     }
+    },
+    "history table": {
+     "fields": {
+      "correct": 9,
+      "missed": 54,
+      "wrong": 1,
+      "correct_null": 1,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 6,
+      "waved_through": 1,
+      "sent_back": 6
+     }
+    },
+    "invoice": {
+     "fields": {
+      "correct": 9,
+      "missed": 12,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 5,
+      "waved_through": 0,
+      "sent_back": 2
+     }
+    },
+    "handwritten card": {
+     "fields": {
+      "correct": 18,
+      "missed": 30,
+      "wrong": 0,
+      "correct_null": 2,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 6,
+      "waved_through": 0,
+      "sent_back": 4
+     }
+    }
+   },
+   "seconds": {
+    "median": 18.58,
+    "mean": 16.87,
+    "slowest": 21.36,
+    "total": 202.4,
+    "images": 12
+   },
+   "details": [
+    {
+     "image": "c01-scan",
+     "answered": true,
+     "reading": {
+      "pet_name": "Bella",
+      "rabies_date_given": "2024-06-14",
+      "rabies_next_due": "2027-06-14",
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "c01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": "LUNA",
+      "rabies_date_given": "2023-12-23",
+      "rabies_next_due": "2026-12-23",
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "rabies due before checkout"
+     ]
+    },
+    {
+     "image": "c04-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t02-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "SADIE",
+      "rabies_date_given": "2025-01-15",
+      "rabies_next_due": "2026-01-15",
+      "bordetella_date_given": "2026-07-20",
+      "bordetella_next_due": "2027-07-20"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "rabies due before checkout"
+     ]
+    },
+    {
+     "image": "t02-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": "Sadie",
+      "rabies_date_given": "2025-01-15",
+      "rabies_next_due": "2027-01-15",
+      "bordetella_date_given": "2026-07-20",
+      "bordetella_next_due": "2027-07-20"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "wrong",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "looks_current",
+     "expected_pile": "needs_person",
+     "verdict": "waved_through",
+     "reasons": []
+    },
+    {
+     "image": "t03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t03-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "Ruby",
+      "rabies_date_given": "2026-08-12",
+      "rabies_next_due": "2027-08-12",
+      "bordetella_date_given": "2026-08-12",
+      "bordetella_next_due": "2027-08-12"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "i01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": "Ollie",
+      "rabies_date_given": null,
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-scan",
+     "answered": true,
+     "reading": {
+      "pet_name": "Penny",
+      "rabies_date_given": "2025-04-18",
+      "rabies_next_due": "2028-04-18",
+      "bordetella_date_given": "2026-10-02",
+      "bordetella_next_due": "2027-10-02"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "h01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h02-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "Gus",
+      "rabies_date_given": "2025-12-01",
+      "rabies_next_due": "2026-12-01",
+      "bordetella_date_given": "2026-06-15",
+      "bordetella_next_due": "2027-06-15"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "rabies due before checkout"
+     ]
+    },
+    {
+     "image": "h02-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": "Nala",
+      "rabies_date_given": "2026-01-09",
+      "rabies_next_due": "2027-01-09",
+      "bordetella_date_given": "2026-07-10",
+      "bordetella_next_due": "2027-01-10"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "c01-glare",
+     "answered": true,
+     "reading": {
+      "pet_name": "Bella",
+      "rabies_date_given": "2024-06-14",
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-glare",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-thumb",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "correct_null",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-note",
+     "answered": true,
+     "reading": {
+      "pet_name": "Penny",
+      "rabies_date_given": "2025-04-18",
+      "rabies_next_due": null,
+      "bordetella_date_given": "2026-10-02",
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-receipt",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-cut",
+     "answered": true,
+     "reading": {
+      "pet_name": "Ruby",
+      "rabies_date_given": "2026-08-12",
+      "rabies_next_due": null,
+      "bordetella_date_given": "2026-08-12",
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    }
+   ]
+  },
   "tesseract+inkling-2-mini": {
    "answered": 12,
    "images": 48,
@@ -4869,6 +5972,1116 @@
      "verdict": "right",
      "reasons": [
       "pet name does not match the booking",
+      "no usable rabies due date"
+     ]
+    }
+   ]
+  },
+  "tesseract+qwen4": {
+   "answered": 12,
+   "images": 48,
+   "fields": {
+    "correct": 28,
+    "missed": 153,
+    "wrong": 2,
+    "correct_null": 57,
+    "made_up": 0
+   },
+   "piles": {
+    "right": 30,
+    "waved_through": 0,
+    "sent_back": 18
+   },
+   "by_condition": {
+    "scan": {
+     "fields": {
+      "correct": 7,
+      "missed": 49,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 9,
+      "waved_through": 0,
+      "sent_back": 5
+     }
+    },
+    "photo": {
+     "fields": {
+      "correct": 11,
+      "missed": 45,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 8,
+      "waved_through": 0,
+      "sent_back": 6
+     }
+    },
+    "rough": {
+     "fields": {
+      "correct": 2,
+      "missed": 52,
+      "wrong": 2,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 7,
+      "waved_through": 0,
+      "sent_back": 7
+     }
+    },
+    "blocked": {
+     "fields": {
+      "correct": 8,
+      "missed": 7,
+      "wrong": 0,
+      "correct_null": 15,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 6,
+      "waved_through": 0,
+      "sent_back": 0
+     }
+    }
+   },
+   "by_kind": {
+    "certificate": {
+     "fields": {
+      "correct": 5,
+      "missed": 45,
+      "wrong": 0,
+      "correct_null": 40,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 13,
+      "waved_through": 0,
+      "sent_back": 5
+     }
+    },
+    "history table": {
+     "fields": {
+      "correct": 7,
+      "missed": 55,
+      "wrong": 2,
+      "correct_null": 1,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 7,
+      "waved_through": 0,
+      "sent_back": 6
+     }
+    },
+    "invoice": {
+     "fields": {
+      "correct": 8,
+      "missed": 13,
+      "wrong": 0,
+      "correct_null": 14,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 5,
+      "waved_through": 0,
+      "sent_back": 2
+     }
+    },
+    "handwritten card": {
+     "fields": {
+      "correct": 8,
+      "missed": 40,
+      "wrong": 0,
+      "correct_null": 2,
+      "made_up": 0
+     },
+     "piles": {
+      "right": 5,
+      "waved_through": 0,
+      "sent_back": 5
+     }
+    }
+   },
+   "seconds": {
+    "median": 1.23,
+    "mean": 1.48,
+    "slowest": 4.94,
+    "total": 17.8,
+    "images": 12
+   },
+   "details": [
+    {
+     "image": "c01-scan",
+     "answered": true,
+     "reading": {
+      "pet_name": "Bella",
+      "rabies_date_given": "2024-06-14",
+      "rabies_next_due": "2027-06-14",
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "c01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c03-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": null,
+      "rabies_date_given": null,
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c05-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t02-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "SADIE",
+      "rabies_date_given": "2025-01-15",
+      "rabies_next_due": "2026-01-15",
+      "bordetella_date_given": "2026-07-20",
+      "bordetella_next_due": "2027-07-20"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "rabies due before checkout"
+     ]
+    },
+    {
+     "image": "t02-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": null,
+      "rabies_date_given": "2026-07-20",
+      "rabies_next_due": "2027-07-20",
+      "bordetella_date_given": "2026-07-20",
+      "bordetella_next_due": "2027-07-20"
+     },
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "wrong",
+      "rabies_next_due": "wrong",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read"
+     ]
+    },
+    {
+     "image": "t03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t03-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t04-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "Ruby",
+      "rabies_date_given": "2026-08-12",
+      "rabies_next_due": "2027-08-12",
+      "bordetella_date_given": "2026-08-12",
+      "bordetella_next_due": "2027-08-12"
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "i01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i02-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": null,
+      "rabies_date_given": null,
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-scan",
+     "answered": true,
+     "reading": {
+      "pet_name": "Penny",
+      "rabies_date_given": "2025-04-18",
+      "rabies_next_due": "2028-04-18",
+      "bordetella_date_given": "2026-10-02",
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "looks_current",
+     "expected_pile": "looks_current",
+     "verdict": "right",
+     "reasons": []
+    },
+    {
+     "image": "h01-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h02-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h02-photo",
+     "answered": true,
+     "reading": {
+      "pet_name": "Gus",
+      "rabies_date_given": null,
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h02-rough",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-scan",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-photo",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h03-rough",
+     "answered": true,
+     "reading": {
+      "pet_name": null,
+      "rabies_date_given": null,
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "looks_current",
+     "verdict": "sent_back",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c01-glare",
+     "answered": true,
+     "reading": {
+      "pet_name": "Bella",
+      "rabies_date_given": "2024-06-14",
+      "rabies_next_due": null,
+      "bordetella_date_given": null,
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c02-glare",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "t01-thumb",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "correct_null",
+      "rabies_date_given": "missed",
+      "rabies_next_due": "missed",
+      "bordetella_date_given": "missed",
+      "bordetella_next_due": "missed"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "h01-note",
+     "answered": true,
+     "reading": {
+      "pet_name": "Penny",
+      "rabies_date_given": "2025-04-18",
+      "rabies_next_due": null,
+      "bordetella_date_given": "2026-10-02",
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "c04-receipt",
+     "answered": false,
+     "reading": null,
+     "fields": {
+      "pet_name": "missed",
+      "rabies_date_given": "correct_null",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct_null",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
+      "no pet name read",
+      "no usable rabies due date"
+     ]
+    },
+    {
+     "image": "i01-cut",
+     "answered": true,
+     "reading": {
+      "pet_name": "Ruby",
+      "rabies_date_given": "2026-08-12",
+      "rabies_next_due": null,
+      "bordetella_date_given": "2026-08-12",
+      "bordetella_next_due": null
+     },
+     "fields": {
+      "pet_name": "correct",
+      "rabies_date_given": "correct",
+      "rabies_next_due": "correct_null",
+      "bordetella_date_given": "correct",
+      "bordetella_next_due": "correct_null"
+     },
+     "pile": "needs_person",
+     "expected_pile": "needs_person",
+     "verdict": "right",
+     "reasons": [
       "no usable rabies due date"
      ]
     }

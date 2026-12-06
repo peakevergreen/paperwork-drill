@@ -1,0 +1,16 @@
+The user wants vaccination dates extracted from a veterinary invoice. Let me look carefully at the document.
+
+Pet name: Ruby (under PATIENT).
+
+Rabies vaccine line: "Rabies vaccine, 1 year" dated 08/12/2026. The "1 year" is part of the description, not a printed next-due date. The rules say copy dates as printed, don't work out a due date from other info. So rabies_next_due is not printed as a date — the description says "1 year" but that's not a date. So next due should be null.
+
+Bordetella vaccine line: "Bordetella vaccine, oral" dated 08/12/2026. No next due date printed. So null.
+
+Rabies date given: 08/12/2026 → 2026-08-12.
+Bordetella date given: 08/12/2026 → 2026-08-12.
+
+Next due dates: not printed as dates, so null.
+
+Thus JSON with pet_name Ruby, rabies_date_given 2026-08-12, rabies_next_due null, bordetella_date_given 2026-08-12, bordetella_next_due null.
+
+Return only JSON.

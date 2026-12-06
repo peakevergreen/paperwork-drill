@@ -1,0 +1,18 @@
+The user wants five keys extracted from a pet health record image. Let me look carefully.
+
+Pet name: Penny.
+
+Rabies row: date given 4/18/25. Next due column is covered by a yellow sticky note for the rabies row? Let's check the table layout. Rows: Distemper/Parvo, Rabies, Bordetella, Leptospirosis, Other. The NEXT DUE column has a sticky note covering the middle rows. For Distemper row, next due shows "4/18/28" partially visible at top. For Rabies row, the next due is covered by the sticky note (the note spans rows 1-4 roughly). Actually the note covers the next due for Distemper? The top of note shows "4/18/28" partially above it? Let's look: The header row, then first data row Distemper with date given 4/18/25 and next due "4/18/28" partially visible (the "4/18/28" text is at the top edge of the note, partly cut). Hmm the note's top edge is around the first row's next due. The text "4/18/28" appears just above the note? It shows "4/18/28" with the bottom cut by note. Hard.
+
+For Rabies next due: covered by note -> null.
+Bordetella date given: 10/2/26. Next due: covered by note -> null.
+
+So rabies_next_due null, bordetella_next_due null.
+
+Convert dates: 4/18/25 -> 2025-04-18. 10/2/26 -> 2026-10-02.
+
+Thus JSON.
+
+Check rule: copy as printed, don't compute. Good.
+
+Return only JSON.

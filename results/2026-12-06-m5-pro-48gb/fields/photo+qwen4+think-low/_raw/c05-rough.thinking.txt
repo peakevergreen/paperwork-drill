@@ -1,0 +1,1 @@
+The document is a Rabies Certificate. I need to extract pet name, rabies dates, and Bordetella dates. Pet name is "Duke". Vaccinated date 08/30/2025, due by 08/30/2028. No Bordetella info present, so those are null. Convert dates to YYYY-MM-DD: 2025-08-30 and 2028-08-30. Return only JSON.

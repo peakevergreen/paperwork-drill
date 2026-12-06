@@ -1,0 +1,1 @@
+Reading the rotated invoice. Pet name: Ruby. Rabies vaccine given 08/12/2026. Reminders: Rabies vaccine next due 08/12/2027. Bordetella vaccine given 08/12/2026, next due 08/12/2027. Convert to YYYY-MM-DD: 2026-08-12, 2027-08-12.
