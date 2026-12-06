@@ -93,6 +93,8 @@ def command_read(args):
 
 def command_ask(args, source):
     """Text to fields (source is a reader's name) or photo to fields (source is None)."""
+    if source and not (args.run / "text" / source).is_dir():
+        raise ValueError(f"no text folder for {source!r} in this run; run `read` first or put your own .txt files in text/{source}/")
     name = args.name or f"{source or 'photo'}+{slug(args.model)}" + ("" if args.think == "off" else f"+think-{args.think}")
     folder = args.run / "fields" / name
     (folder / "_raw").mkdir(parents=True, exist_ok=True)
@@ -170,7 +172,7 @@ def main(argv=None):
     read.add_argument("--tessdata", help="Tesseract language data folder, when LiteParse should not fetch its own")
     read.add_argument("--dpi", type=int, help="Rendering DPI for LiteParse (its default differs by engine)")
     pull = commands.add_parser("extract", help="Reader text to the five fields with a local model")
-    pull.add_argument("source", choices=READERS, help="Which reader's text to use")
+    pull.add_argument("source", help="Which reader's text to use: a folder under <run>/text/, your own included")
     _shared(pull)
     _asking(pull)
     look = commands.add_parser("look", help="Photo straight to the five fields with a local vision model")

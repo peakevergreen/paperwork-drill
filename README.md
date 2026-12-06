@@ -111,6 +111,9 @@ python3 -m paperworkdrill grade my-run
 The report is printed and saved as `my-run/graded.json`, with every answer and
 its grade under `details`.
 
+To test your own OCR with the kit's field extractor, put its text in
+`my-run/text/my-ocr/<image>.txt` and run `extract my-ocr --model <model> --run my-run`.
+
 ## Run the local readers
 
 The runners need [LiteParse](https://pypi.org/project/liteparse/)
