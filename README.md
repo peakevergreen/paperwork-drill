@@ -135,6 +135,9 @@ python3 -m paperworkdrill grade my-run
 
 Each step skips images it has already done, so a run can be stopped and
 resumed. `--only c01-scan h02-rough` and `--limit 3` run a few images.
+A model runner can hold more memory after every request. Each step records what
+Ollama says the model holds after each image, and `--unload-above 26` unloads
+the model whenever that passes 26 GB (it loads again on the next image).
 `run.json` records the machine, software versions, model digests and options,
 without a host name, user name or path. Models answer at temperature 0 with a
 fixed seed. Check each model's license before you use it in a business.

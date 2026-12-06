@@ -53,6 +53,22 @@ def _save_numbers(folder, numbers):
     path.write_text(json.dumps(kept, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def _memory(args, measured):
+    """Note how much memory Ollama says the model holds, and unload the model when that passes --unload-above.
+
+    Some runners keep more memory with every request. Unloading now and then keeps a long batch inside the machine's memory.
+    """
+    wanted = {args.model, args.model + ":latest"}
+    try:
+        held = next((item["memory_bytes"] for item in ollama.loaded(args.host) if item["name"] in wanted), None)
+    except ollama.OllamaError:
+        held = None
+    measured["in_memory_bytes"] = held
+    if args.unload_above and held and held > args.unload_above * 1e9:
+        ollama.unload(args.host, args.model)
+        measured["unloaded_after"] = True
+
+
 def _progress(done, total, image, note):
     print(f"[{done}/{total}] {image}: {note}", file=sys.stderr, flush=True)
 
@@ -80,13 +96,16 @@ def command_read(args):
             _progress(count, len(cases), case["image"], f"failed: {error}")
             continue
         target.write_text(text, encoding="utf-8")
+        if args.reader == "ocria-1":
+            _memory(args, measured)
         numbers[case["image"]] = measured
         _save_numbers(folder, {case["image"]: measured})  # after every image, so a stopped step keeps its timings
         _progress(count, len(cases), case["image"], f"{measured['seconds']} s, {len(text)} characters")
     _save_numbers(folder, numbers)
     step = {"step": "read", "reader": args.reader, "started": started, "images_done": len(numbers), "failed": failed}
     if args.reader == "ocria-1":
-        step.update(model=ollama.model_card(args.host, args.model), ollama=ollama.version(args.host), in_memory=ollama.loaded(args.host))
+        step.update(model=ollama.model_card(args.host, args.model), ollama=ollama.version(args.host), in_memory=ollama.loaded(args.host),
+                    unload_above_gb=args.unload_above)
         if not args.keep_loaded:
             ollama.unload(args.host, args.model)
     elif args.reader != "apple-vision":
@@ -128,6 +147,7 @@ def command_ask(args, source):
         if thinking:
             (folder / "_raw" / f"{image_id}.thinking.txt").write_text(thinking, encoding="utf-8")
         measured["usable_answer"] = fields is not None
+        _memory(args, measured)
         numbers[image_id] = measured
         _save_numbers(folder, {image_id: measured})
         # An answer with no usable JSON is saved as null: the grader counts it as five empty fields.
@@ -137,7 +157,8 @@ def command_ask(args, source):
     _log_step(args.run, {"step": "extract" if source else "look", "pipeline": name, "source": source or "photo", "started": started,
                          "model": ollama.model_card(args.host, args.model), "ollama": ollama.version(args.host), "think": args.think,
                          "answer_format": args.answer_format, "options": {"temperature": 0, "seed": 0, "num_ctx": num_ctx, "num_predict": num_predict},
-                         "images_done": len(numbers), "failed": failed, "in_memory": ollama.loaded(args.host)})
+                         "images_done": len(numbers), "failed": failed, "in_memory": ollama.loaded(args.host),
+                         "unload_above_gb": args.unload_above})
     if not args.keep_loaded:
         ollama.unload(args.host, args.model)
     return {"pipeline": name, "answered": len(numbers), "failed": len(failed), "folder": str(folder)}
@@ -152,6 +173,8 @@ def _shared(parser, model=None):
     parser.add_argument("--timeout", type=float, default=600.0, help="Seconds allowed per image")
     parser.add_argument("--host", default="http://127.0.0.1:11434", help="Ollama address")
     parser.add_argument("--keep-loaded", action="store_true", help="Leave the model in memory when the step ends")
+    parser.add_argument("--unload-above", type=float, metavar="GB",
+                        help="Unload the model whenever Ollama reports it holding more than this many GB (it reloads on the next image)")
     if model is not False:
         parser.add_argument("--model", required=model is None, default=model, help="Ollama model name")
 
