@@ -14,8 +14,8 @@ photo → reader → five fields → plain rule → "looks current" or "to a per
 
 It works with any reader: an OCR engine, a vision model, a cloud service, or a
 person typing. It also includes runners for readers that work on a laptop with
-no cloud account: Tesseract and OCRia-Nano-1 through LiteParse, and OCRia-1 and
-vision models through Ollama.
+no cloud account: Tesseract and OCRia-Nano-1 through LiteParse, OCRia-1 and
+vision models through Ollama, and the text recognizer built into macOS.
 
 A companion to [Reading kennel paperwork on a laptop](https://peakevergreen.com/blog/reading-kennel-paperwork-on-a-laptop/)
 by [Peak Evergreen](https://peakevergreen.com/). Substantially built with Claude.
@@ -118,12 +118,14 @@ To test your own OCR with the kit's field extractor, put its text in
 
 The runners need [LiteParse](https://pypi.org/project/liteparse/)
 (`pip install liteparse`, then `lit models pull ocria-nano`) and
-[Ollama](https://ollama.com/) with the models you want to try.
+[Ollama](https://ollama.com/) with the models you want to try. The `apple-vision`
+reader needs a Mac with the Swift compiler (`xcode-select --install`).
 
 ```sh
 python3 -m paperworkdrill read tesseract --run my-run     # photo → text
 python3 -m paperworkdrill read ocria-nano --run my-run
 python3 -m paperworkdrill read ocria-1 --run my-run       # ollama pull llamaindex/ocria-1
+python3 -m paperworkdrill read apple-vision --run my-run  # macOS only: the text recognizer built into the Mac
 
 python3 -m paperworkdrill extract ocria-1 --model qwen4 --run my-run   # text → five fields
 python3 -m paperworkdrill look --model qwen4 --run my-run              # photo → five fields

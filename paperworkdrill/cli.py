@@ -12,7 +12,7 @@ from . import __version__, extract, ollama, readers
 from .grade import grade_run, load_records, summary
 
 ROOT = Path(__file__).resolve().parent.parent
-READERS = ("tesseract", "ocria-nano", "ocria-1")
+READERS = ("tesseract", "ocria-nano", "ocria-1", "apple-vision")
 
 
 def slug(model):
@@ -63,6 +63,7 @@ def command_read(args):
     folder.mkdir(parents=True, exist_ok=True)
     cases, numbers, failed = _chosen(args), {}, {}
     started = time.strftime("%Y-%m-%dT%H:%M:%S%z")
+    program = readers.build_apple_vision() if args.reader == "apple-vision" else None
     for count, case in enumerate(cases, 1):
         target, image = folder / f"{case['image']}.txt", Path(args.records) / case["file"]
         if target.exists() and not args.redo:
@@ -70,6 +71,8 @@ def command_read(args):
         try:
             if args.reader == "ocria-1":
                 text, measured = readers.read_with_ocria(args.host, args.model, image, args.timeout)
+            elif args.reader == "apple-vision":
+                text, measured = readers.read_with_apple_vision(program, image, args.timeout)
             else:
                 text, measured = readers.read_with_lit(args.lit, image, args.reader, args.tessdata, args.dpi, args.timeout)
         except readers.ReaderError as error:
@@ -85,7 +88,7 @@ def command_read(args):
         step.update(model=ollama.model_card(args.host, args.model), ollama=ollama.version(args.host), in_memory=ollama.loaded(args.host))
         if not args.keep_loaded:
             ollama.unload(args.host, args.model)
-    else:
+    elif args.reader != "apple-vision":
         step.update(liteparse=readers.lit_version(args.lit), dpi=args.dpi or "LiteParse default")
     _log_step(args.run, step)
     return {"reader": args.reader, "read": len(numbers), "failed": len(failed), "folder": str(folder)}
@@ -208,7 +211,7 @@ def main(argv=None):
             result = command_ask(args, args.source if args.command == "extract" else None)
     except BrokenPipeError:
         return 0
-    except (OSError, ValueError, ollama.OllamaError) as error:
+    except (OSError, ValueError, ollama.OllamaError, readers.ReaderError) as error:
         print(f"paperworkdrill: {error}", file=sys.stderr)
         return 2
     print(json.dumps(result, indent=1))
