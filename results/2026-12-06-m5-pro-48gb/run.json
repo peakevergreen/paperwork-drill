@@ -279,6 +279,369 @@
      "context": 8192
     }
    ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-1+inkling-2-mini",
+   "source": "ocria-1",
+   "started": "2026-12-05T23:21:13-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 1,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 22510611972,
+     "gpu_bytes": 22510611972,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": null
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-1+inkling-2-mini",
+   "source": "ocria-1",
+   "started": "2026-12-05T23:21:18-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 30,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 26118233604,
+     "gpu_bytes": 26118233604,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+inkling-2-mini",
+   "source": "photo",
+   "started": "2026-12-05T23:22:09-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 1024
+   },
+   "images_done": 1,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 22806438420,
+     "gpu_bytes": 22806438420,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": null
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+inkling-2-mini",
+   "source": "photo",
+   "started": "2026-12-05T23:22:15-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 1024
+   },
+   "images_done": 47,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 25137034912,
+     "gpu_bytes": 25137034912,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+flint-1.1",
+   "source": "tesseract",
+   "started": "2026-12-05T23:27:11-0500",
+   "model": {
+    "name": "flint-1.1:latest",
+    "digest": "fd5e8b6be24e",
+    "disk_bytes": 23560499719,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 1,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "flint-1.1:latest",
+     "memory_bytes": 23647090396,
+     "gpu_bytes": 23647090396,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": null
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+flint-1.1",
+   "source": "tesseract",
+   "started": "2026-12-05T23:27:16-0500",
+   "model": {
+    "name": "flint-1.1:latest",
+    "digest": "fd5e8b6be24e",
+    "disk_bytes": 23560499719,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 47,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "flint-1.1:latest",
+     "memory_bytes": 27255519964,
+     "gpu_bytes": 27255519964,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 28.0
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-nano+flint-1.1",
+   "source": "ocria-nano",
+   "started": "2026-12-05T23:28:16-0500",
+   "model": {
+    "name": "flint-1.1:latest",
+    "digest": "fd5e8b6be24e",
+    "disk_bytes": 23560499719,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "flint-1.1:latest",
+     "memory_bytes": 27920111324,
+     "gpu_bytes": 27920111324,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 28.0
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-1+flint-1.1",
+   "source": "ocria-1",
+   "started": "2026-12-05T23:29:26-0500",
+   "model": {
+    "name": "flint-1.1:latest",
+    "digest": "fd5e8b6be24e",
+    "disk_bytes": 23560499719,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "flint-1.1:latest",
+     "memory_bytes": 27621193436,
+     "gpu_bytes": 27621193436,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 28.0
+  },
+  {
+   "step": "extract",
+   "pipeline": "apple-vision+flint-1.1",
+   "source": "apple-vision",
+   "started": "2026-12-05T23:30:34-0500",
+   "model": {
+    "name": "flint-1.1:latest",
+    "digest": "fd5e8b6be24e",
+    "disk_bytes": 23560499719,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "flint-1.1:latest",
+     "memory_bytes": 27704446684,
+     "gpu_bytes": 27704446684,
+     "context": 8192
+    }
+   ],
+   "unload_above_gb": 28.0
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+inkling-2-mini+think-on",
+   "source": "photo",
+   "started": "2026-12-05T23:40:47-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "on",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 8192
+   },
+   "images_done": 3,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 24540273148,
+     "gpu_bytes": 24540273148,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": 27.0
+  },
+  {
+   "step": "look",
+   "pipeline": "photo+inkling-2-mini+think-on",
+   "source": "photo",
+   "started": "2026-12-05T23:41:44-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "on",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 16384,
+    "num_predict": 8192
+   },
+   "images_done": 45,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 25437868768,
+     "gpu_bytes": 25437868768,
+     "context": 16384
+    }
+   ],
+   "unload_above_gb": 27.0
   }
  ]
 }

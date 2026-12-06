@@ -1,0 +1,48 @@
+The user wants me to extract specific fields from a rabies vaccination certificate. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Mangrove Key Animal Hospital.
+
+Visible text:
+- OWNER: Name Dana Reyes, Address 318 Limpkin Ct, Telephone (239) 555-0142, City/State Port Calusa, FL 33900
+- ANIMAL: Name Bella, Breed Labrador Retriever mix, Age 4 years, Color Yellow, Species Canine, Sex Female spayed, Weight 62 lb, Rabies tag no. 24-018842
+- VACCINE: Product Rabies vaccine, killed ... (covered), Serial/lot no. R48213A, ... (covered)
+- DATE VACCINATED: 06/14/2024
+- Signature: J. Alvarez DVM, Dr. Jordan Alvarez, DVM Lic. VM-TEST-0417... (covered)
+- There's a stamp/box on the right that's mostly covered by glare. It seems to say something like "...d Biologics", "... year", and a box, and "...no. MK-2024-03391".
+
+The glare covers a large portion of the right side. I can see:
+- "...d Biologics" (probably "...d Biologics" - maybe "Merial Biologics" or similar)
+- "... year" (maybe "1 year" or "3 year")
+- A rectangular box (stamp area)
+- "...no. MK-2024-03391"
+
+The date vaccinated is clearly 06/14/2024.
+
+The rabies next due date is NOT clearly visible - it's covered by glare. I see "... year" which might indicate the duration, but the actual next due date is not readable. So rabies_next_due should be null.
+
+Bordetella date given and next due: I don't see any Bordetella information on this document. It's a rabies vaccination certificate. There's no Bordetella section visible. So both should be null.
+
+Wait, let me reconsider. The document is a rabies certificate. It may not have Bordetella info at all. The right side has a stamp that's mostly obscured. I see "MK-2024-03391" which might be a certificate number. There's no clear Bordetella date.
+
+So:
+- pet_name: "Bella"
+- rabies_date_given: "2024-06-14"
+- rabies_next_due: null (covered/unclear)
+- bordetella_date_given: null
+- bordetella_next_due: null
+
+Let me double check the date format. The document shows "06/14/2024". US format: June 14, 2024. So YYYY-MM-DD = 2024-06-14.
+
+The pet name is "Bella".
+
+For rabies_next_due: The right side is heavily glare-covered. I can faintly see "... year" which might be "1 year" or "3 year" but I cannot read the actual next due date. The rule says if covered/unclear use null. So null.
+
+Actually, looking more carefully, I see on the right side:
+- "...d Biologics" (manufacturer)
+- "... year" (maybe "1 year" or "3 year")
+- a blank rectangular box
+- "...no. MK-2024-03391"
+
+There's no explicit "next due" date visible. So null.
+
+Final answer JSON only.

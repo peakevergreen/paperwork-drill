@@ -1,0 +1,27 @@
+The user wants me to extract specific fields from a rabies certificate document. Let me examine the image carefully.
+
+The document is a "RABIES CERTIFICATE — CLIENT COPY" from Mangrove Key Animal Hospital.
+
+I can read:
+- PET: Duke
+- VACCINE: Rabies, 3 yr. killed
+- VACCINATED: 08/30/2025
+- SPECIES / BREED: Dog / Boxer
+- LOT: R51907D
+- DUE BY: 08/30/2028
+- OWNER: Rosa Castellano
+- TAG #: 25-118604
+- VETERINARIAN: Dr. Jordan Alvarez, DVM
+- Signature: J. Alvarez DVM
+
+There is no Bordetella information visible on the document. The document only covers rabies. So bordetella_date_given and bordetella_next_due should be null.
+
+Dates:
+- rabies_date_given: 08/30/2025 → 2025-08-30
+- rabies_next_due: 08/30/2028 → 2028-08-30
+
+Pet name: Duke
+
+Let me double check the dates. The vaccinated date shows "08/30/2025". The due by shows "08/30/2028". Yes.
+
+Bordetella is not mentioned anywhere. So null.

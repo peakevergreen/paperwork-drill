@@ -1,0 +1,41 @@
+The user wants me to extract specific fields from a rabies vaccination certificate. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Three Palms Pet Clinic.
+
+Key fields:
+- Owner: Lindqvist, Maja
+- Animal:
+  - NAME: LUNA
+  - SPECIES: DOG
+  - SEX: FEMALE, SPAYED
+  - PREDOMINANT BREED: SIBERIAN HUSKY
+  - COLORS: GRAY / WHITE
+  - AGE / SIZE: 5 YEARS / 48 LB
+- Vaccination:
+  - DATE VACCINATED: 12/23/2023
+  - NEXT VACCINATION DUE BY: 12/23/2026
+  - RABIES TAG NUMBER: 23-907115
+  - PRODUCT NAME: RABIES KILLED VIRUS
+  - MANUFACTURER: NORTHFIELD BIOLOGICS
+  - VACCINE SERIAL (LOT) NO.: H7719Q2
+  - LICENSED DURATION: ☐ 1 YR ☒ 3 YR
+  - VETERINARIAN'S NAME: DR. MARCUS WHITLOW, DVM
+  - LICENSE NUMBER: VM-TEST-0931
+  - VETERINARIAN'S SIGNATURE: M. Whitlow DVM
+  - CERTIFICATE NUMBER: TP-0048213
+
+Now the requested keys:
+- pet_name: LUNA
+- rabies_date_given: 12/23/2023 → 2023-12-23
+- rabies_next_due: 12/23/2026 → 2026-12-23
+- bordetella_date_given: not on document → null
+- bordetella_next_due: not on document → null
+
+The document only covers rabies vaccination, no Bordetella info. So those should be null.
+
+Let me double check the date format. "12/23/2023" - US format MM/DD/YYYY = December 23, 2023. So 2023-12-23.
+"12/23/2026" = December 23, 2026 → 2026-12-23.
+
+Pet name: LUNA. Should I preserve case? The document shows "LUNA". I'll use "LUNA".
+
+Return only JSON object.

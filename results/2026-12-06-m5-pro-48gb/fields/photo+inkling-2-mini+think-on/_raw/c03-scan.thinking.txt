@@ -1,0 +1,45 @@
+The user wants me to extract specific fields from a rabies vaccination certificate. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Three Palms Pet Clinic.
+
+Owner section:
+- Last, First Name: Lindqvist, Maja
+- Telephone: (239) 555-0108
+- Street Address: 45 Buttonwood Loop
+- City, State, Zip: Sable Point, FL 33900
+
+Animal section:
+- Name: LUNA
+- Species: DOG
+- Sex: FEMALE, SPAYED
+- Predominant Breed: SIBERIAN HUSKY
+- Colors: GRAY / WHITE
+- Age/Size: 5 YEARS / 48 LB
+
+Vaccination section:
+- Date Vaccinated: 12/23/2023
+- Next Vaccination Due By: 12/23/2026
+- Rabies Tag Number: 23-907115
+- Product Name: RABIES KILLED VIRUS
+- Manufacturer: NORTHFIELD BIOLOGICS
+- Vaccine Serial (Lot) No.: H7719Q2
+- Licensed Duration: ☐ 1 YR ☒ 3 YR
+- Veterinarian's Name: DR. MARCUS WHITLOW, DVM
+- License Number: VM-TEST-0931
+- Veterinarian's Signature: M. Whitlow DVM
+- Certificate Number: TP-0048213
+
+Now the requested keys:
+- pet_name: LUNA
+- rabies_date_given: 12/23/2023 → 2023-12-23
+- rabies_next_due: 12/23/2026 → 2026-12-23
+- bordetella_date_given: not on document → null
+- bordetella_next_due: not on document → null
+
+The document only contains rabies vaccination info, no Bordetella. So those should be null.
+
+Let me format dates as YYYY-MM-DD.
+12/23/2023 → 2023-12-23
+12/23/2026 → 2026-12-23
+
+Pet name: LUNA (the document shows "LUNA"). Should I preserve case? The pet's name is LUNA. I'll use "LUNA".

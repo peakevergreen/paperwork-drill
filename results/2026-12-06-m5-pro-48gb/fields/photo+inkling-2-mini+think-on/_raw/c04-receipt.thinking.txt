@@ -1,0 +1,55 @@
+The user wants me to extract specific fields from a veterinary document. Let me examine the image carefully.
+
+The document is a "RABIES VACCINATION CERTIFICATE" from Sandbar Veterinary Care.
+
+Visible text:
+- CLIENT: Brandon Tran, PHONE: (239) 555-0193
+- 1290 Anhinga Ave Apt 12, Port Calusa, FL 33900
+- PATIENT: COOPER
+- SPECIES: CANINE
+- BREED: Golden Retriever
+- SEX: Male, neutered
+- COLOR: Golden
+- AGE: 2 years WT: 71 lb
+- VACCINE: RABIES (KILLED VIRUS)
+- DURATION: 1... (covered)
+- MFR: Calder Animal Health
+- TAG NO: 26-004418
+- VACCINATION DATE: (covered by receipt)
+- REVACCINATION DUE: (covered by receipt)
+- ADMINISTERED BY: Dr. Ele... (covered)
+- SIGNATURE: E. Sokolo... DVM (covered partially)
+
+The receipt covers the middle-right portion of the document. The VACCINATION DATE and REVACCINATION DUE lines are partially obscured by the receipt. I can see "VACCINATION DATE:" and "REVACCINATION DUE:" labels but the values are covered by the receipt.
+
+Also, there's no Bordetella information visible on the document at all. The document is a rabies vaccination certificate. There's no Bordetella date given or next due visible.
+
+Let me look more carefully. The receipt covers from about the middle to the right. Behind the receipt, I can see "DURATION: 1" and "9" maybe. The vaccination date and revaccination due values are hidden behind the receipt.
+
+The pet name is COOPER.
+
+For rabies_date_given: The value is covered by the receipt. I cannot see it. So null.
+For rabies_next_due: The value is covered by the receipt. So null.
+For bordetella_date_given: Not on document. null.
+For bordetella_next_due: Not on document. null.
+
+Wait, let me reconsider. The receipt is placed over the document. The "VACCINATION DATE:" line is at around y=0.48, and the receipt starts around y=0.41 and extends to y=0.62. So the vaccination date value would be to the right of "VACCINATION DATE:" which is around x=0.30-0.50, y=0.48. The receipt covers x=0.31 to x=0.66, y=0.41 to y=0.62. So yes, the vaccination date value is covered.
+
+Actually, looking at the image again, "VACCINATION DATE:" is at left around x=0.13-0.28, y=0.48. The value would be to the right, around x=0.30+, which is under the receipt. So it's covered.
+
+"REVACCINATION DUE:" is at left around x=0.12-0.29, y=0.50. The value would be to the right, under the receipt. Covered.
+
+So both rabies dates are null.
+
+The pet name is COOPER.
+
+Let me make sure about the pet name. "PATIENT: COOPER" - yes, pet name is COOPER.
+
+Final answer:
+{
+  "pet_name": "COOPER",
+  "rabies_date_given": null,
+  "rabies_next_due": null,
+  "bordetella_date_given": null,
+  "bordetella_next_due": null
+}

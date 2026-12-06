@@ -1,0 +1,36 @@
+The user wants me to extract specific fields from a rabies vaccination certificate. Let me examine the document carefully.
+
+The document shows:
+- SANDBAR VETERINARY CARE
+- Client: Brandon Tran
+- Patient: COOPER
+- Species: Canine
+- Breed: Golden Retriever
+- Sex: Male, neutered
+- Color: Golden
+- Age: 2 years WT: 71 lb
+- Vaccine: RABIES (KILLED VIRUS)
+- Duration: 1 YEAR
+- MFR: Calder Animal Health
+- LOT: B5530K
+- TAG NO: 26-004418
+- CERT NO: SV-26-00219
+- Vaccination date: 09-Feb-2026
+- Revaccination due: 09-Feb-2027
+- Administered by: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+- Signature: E. Sokolova DVM
+
+The document only contains rabies vaccine information. There is no Bordetella vaccine information on this document.
+
+So:
+- pet_name: COOPER
+- rabies_date_given: 2026-02-09
+- rabies_next_due: 2027-02-09
+- bordetella_date_given: null
+- bordetella_next_due: null
+
+Let me double check the date format. The document says "09-Feb-2026" and "09-Feb-2027". In US format, this is Feb 9, 2026 and Feb 9, 2027. So YYYY-MM-DD: 2026-02-09 and 2027-02-09.
+
+The pet name is "COOPER". Should I preserve case? The rules say "the pet's name, and nothing else." I'll use "COOPER" as printed. Actually, maybe "Cooper" is more natural but the rule says copy as printed. The pet name field - I'll use "COOPER" since that's how it's printed. Actually the rule about copying dates applies to dates. For pet name, "the pet's name" - I'll use Cooper or COOPER. Let me use "COOPER" to match the document. Hmm, either should be acceptable. I'll use "Cooper"? The instruction says "the pet's name, and nothing else." I'll keep it as printed: COOPER. Actually, let me think - typically these extraction tasks expect the value as it appears. I'll use "COOPER".
+
+No Bordetella info present, so null.

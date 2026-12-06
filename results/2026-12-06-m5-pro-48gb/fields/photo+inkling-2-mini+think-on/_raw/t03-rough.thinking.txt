@@ -1,0 +1,186 @@
+The user wants me to extract specific data from a veterinary vaccination document. Let me examine the image carefully.
+
+The document is from "Three Palms Pet Clinic". It says:
+- Nov 24, 2026
+- To whom it may concern,
+- This letter confirms the vaccination status of our patient Zoey, a 3 year old female, spayed French Bulldog owned by Kim Nguyen.
+
+Table columns: Vaccine | Most recent date | Due again
+
+Rows:
+- Rabies: 10/03/24 | 10/03/27
+- Distemper / parvo (DA2PP): 10/09/25 | 10/09/26
+- Bordetella (kennel cough): 04/11/26 | —
+- Canine influenza: — | —
+
+Wait, let me re-read. The table alignment:
+"Vaccine" column on left, "Most recent date" in middle, "Due again" on right.
+
+Looking at the image:
+- "Due again" header is on the right
+- "Most recent date" header is in the middle
+- "Rabies" row: "10/03/24" appears under Most recent date, "10/03/27" under Due again
+- "Distemper / parvo (DA2PP)" row: "10/09/25" under Most recent date, "10/09/26" under Due again
+- "Bordetella (kennel cough)" row: "04/11/26" under Most recent date, "10/11/26" under Due again
+- "Canine influenza" row: "—" under Most recent date, "—" under Due again
+
+Wait, let me look more carefully. The rows in the image:
+
+Header row: "Vaccine" (left), "Most recent date" (middle), "Due again" (right)
+
+Then:
+"Rabies" ... "10/03/24" ... "10/03/27"
+"Distemper / parvo (DA2PP)" ... "10/09/25" ... "10/09/26"
+"Bordetella (kennel cough)" ... "04/11/26" ... "10/11/26"
+"Canine influenza" ... "—" ... "—"
+
+Hmm, but the alignment in the image is a bit tricky due to rotation. Let me trace the lines.
+
+The table has horizontal lines. The first line under the header goes from left to right. Under it:
+- "Rabies" on left
+- "10/03/24" in middle-right area
+- "10/03/27" on right
+
+Second row:
+- "Distemper / parvo (DA2PP)" on left
+- "10/09/25" in middle
+- "10/09/26" on right
+
+Third row:
+- "Bordetella (kennel cough)" on left
+- "04/11/26" in middle
+- "10/11/26" on right
+
+Fourth row:
+- "Canine influenza" on left
+- "—" in middle
+- "—" on right
+
+Actually looking at the image text positions:
+"10/03/27" is at the right, around the same height as "10/03/24"? Let me check.
+
+In the image, I see:
+- "Due again" header at upper right
+- "Most recent date" header in middle
+- "10/03/27" on the right side
+- "10/03/24" in the middle
+- "10/09/26" on the right
+- "10/09/25" in the middle
+- "10/11/26" on the right
+- "04/11/26" in the middle
+- "—" on the right
+- "—" in the middle
+
+So:
+Rabies: most recent 10/03/24, due again 10/03/27
+Distemper/parvo: most recent 10/09/25, due again 10/09/26
+Bordetella: most recent 04/11/26, due again 10/11/26
+Canine influenza: —, —
+
+Wait, but the row labels: "Rabies" is at left around y=0.388, "Distemper / parvo (DA2PP)" at y=0.398, "Bordetella (kennel cough)" at y=0.425, "Canine influenza" at y=0.455.
+
+The dates:
+"10/03/24" at y=0.355 (middle), "10/03/27" at y=0.338 (right)
+"10/09/25" at y=0.378 (middle), "10/09/26" at y=0.358 (right)
+"04/11/26" at y=0.397 (middle), "10/11/26" at y=0.382 (right)
+"—" at y=0.415 (middle), "—" at y=0.405 (right)
+
+Hmm, the vertical positions are offset because the table is rotated. Let me think about the rotation. The document is rotated slightly counterclockwise (the top is tilted to the right? Actually the document's top edge goes from lower-left to upper-right? Let me see).
+
+The document appears rotated such that the top is toward the upper right. The text "Three Palms Pet Clinic" is angled. The left edge of the paper is lower-left and the right edge is upper-right? Actually looking at the image, the paper's top edge runs from left (around y=0.21) to right (around y=0.135), so it rises toward the right. The paper is rotated counterclockwise? No — if the top edge rises toward the right, the document is rotated clockwise? Let's think: a horizontal line rotated counterclockwise would have its right end higher (up). Yes, rotating a horizontal line counterclockwise makes the right end go up. So the document is rotated counterclockwise by a small angle.
+
+So in the image, a row of text that is horizontal in the document will appear with the right end higher. So for a given row, the left cell (Vaccine) is lower in the image, and the right cell (Due again) is higher in the image.
+
+So for the Rabies row: "Rabies" at left (lower in image, y≈0.388), "10/03/24" in middle (y≈0.355), "10/03/27" at right (y≈0.338). Yes, that's consistent — same row, right end higher. Good.
+
+Distemper row: "Distemper / parvo (DA2PP)" at left (y≈0.398), "10/09/25" in middle (y≈0.378), "10/09/26" at right (y≈0.358). Consistent.
+
+Bordetella row: "Bordetella (kennel cough)" at left (y≈0.425), "04/11/26" in middle (y≈0.397), "10/11/26" at right (y≈0.382). Consistent.
+
+Canine influenza row: "Canine influenza" at left (y≈0.455), "—" in middle (y≈0.415), "—" at right (y≈0.405). Consistent.
+
+So:
+- Rabies: given 10/03/24, next due 10/03/27
+- Bordetella: given 04/11/26, next due 10/11/26
+
+Wait, but 04/11/26 — is that April 11, 2026 or November 4, 2026? US format is MM/DD/YY. So 04/11/26 = April 11, 2026. And 10/11/26 = October 11, 2026. Hmm, but the letter is dated Nov 24, 2026. If Bordetella was given 04/11/26 (April 11, 2026) and is due again 10/11/26 (October 11, 2026), that's consistent (due before the letter date). Actually wait, the letter is dated Nov 24, 2026, and the Bordetella due date is 10/11/26 which is before the letter date. That's a bit odd but possible.
+
+Hold on. Let me reconsider. Maybe 04/11/26 means April 11, 2026? Or could it be 11/04/26? The document uses US format MM/DD/YY. Looking at other dates: "10/03/24" — that's October 3, 2024. "10/03/27" — October 3, 2027. "10/09/25" — October 9, 2025. "10/09/26" — October 9, 2026. "04/11/26" — April 11, 2026. "10/11/26" — October 11, 2026.
+
+Hmm, but wait. Let me reconsider the Bordetella row. The middle date "04/11/26" — could it be "04/11/26"? In the image it reads "04/11/26". And the right date "10/11/26". 
+
+Actually, wait. Let me reconsider whether the middle column date for Bordetella is "04/11/26" or "04/11/26". The image shows "04/11/26". Given US format, that's April 11, 2026. But hold on — maybe it's "04/11/26" where 04 could be... no, US format MM/DD/YY, so 04 = April, 11 = day. April 11, 2026.
+
+Hmm, but actually, let me reconsider. The letter date is Nov 24, 2026. The rabies was given 10/03/24 (Oct 3, 2024) and due 10/03/27 (Oct 3, 2027). That's a 3-year rabies vaccine, consistent. Distemper given 10/09/25, due 10/09/26 (1 year). Bordetella given 04/11/26, due 10/11/26 (6 months). That's consistent with kennel cough being every 6 months. Canine influenza: no dates.
+
+So:
+- pet_name: Zoey
+- rabies_date_given: 2024-10-03
+- rabies_next_due: 2027-10-03
+- bordetella_date_given: 2026-04-11
+- bordetella_next_due: 2026-10-11
+
+Wait, I need to double check the bordetella date. Looking at the image again: "04/11/26". Hmm, but the row alignment — let me reconsider. The middle column shows "04/11/26" and the right column shows "10/11/26". But wait, could the middle be "04/11/26" and right be "10/11/26"? 
+
+Actually, I realize I should reconsider. Looking at the image text in the prompt:
+"Distemper / parvo (DA2PP)" ... "10/09/25" ... "10/09/26"
+"Bordetella (kennel cough)" ... "04/11/26" ... "10/11/26"
+
+Hmm, but in the image, I see "04/11/26" positioned in the middle column and "10/11/26" in the right column. Let me verify by the y-coordinates in the image description.
+
+From the image, reading the OCR-like text:
+- "Due again" (right header)
+- "Most recent date" (middle header)
+- "10/03/27" (right)
+- "10/03/24" (middle)
+- "10/09/26" (right)
+- "10/09/25" (middle)
+- "10/11/26" (right)
+- "04/11/26" (middle)
+- "—" (right)
+- "—" (middle)
+
+And left column:
+- "Vaccine"
+- "Rabies"
+- "Distemper / parvo (DA2PP)"
+- "Bordetella (kennel cough)"
+- "Canine influenza"
+
+So pairing by row (accounting for rotation):
+Row 1 (Rabies): left "Rabies", middle "10/03/24", right "10/03/27"
+Row 2 (Distemper): left "Distemper / parvo (DA2PP)", middle "10/09/25", right "10/09/26"
+Row 3 (Bordetella): left "Bordetella (kennel cough)", middle "04/11/26", right "10/11/26"
+Row 4 (Canine influenza): left "Canine influenza", middle "—", right "—"
+
+Yes, this is consistent.
+
+So final answer:
+- pet_name: "Zoey"
+- rabies_date_given: "2024-10-03"
+- rabies_next_due: "2027-10-03"
+- bordetella_date_given: "2026-04-11"
+- bordetella_next_due: "2026-10-11"
+
+Wait, I want to reconsider the bordetella date once more. The image shows "04/11/26". But hold on — could it be "04/11/26" or "04/11/26"? The slash positions: "04/11/26". In US format MM/DD/YY: month=04 (April), day=11, year=26. So April 11, 2026. Yes.
+
+But wait — there's a subtlety. The letter is dated Nov 24, 2026. If Bordetella was given 04/11/26 (April 11, 2026) and due 10/11/26 (October 11, 2026), then as of Nov 24, 2026, it would be overdue. That's fine; the document just confirms status.
+
+Actually, hold on. Let me reconsider whether it might be "04/11/26" vs "11/04/26". The image text in the user's image — I see "04/11/26". Given the pattern of the other dates (MM/DD/YY), and that 04 is a valid month and 11 is a valid day, April 11, 2026 is the natural reading. If it were November 4, it would be "11/04/26". The image clearly shows "04/11/26" (04 first). So April 11, 2026.
+
+Hmm, but actually, wait. Let me reconsider. Looking very carefully at the image, the middle column third row reads "04/11/26". But could it be "04/11/26" where the day is 11? Yes. OK.
+
+Actually, I realize there might be ambiguity. Let me reconsider the right column third row: "10/11/26". That's October 11, 2026. And the middle "04/11/26" = April 11, 2026. The difference is 6 months, which matches kennel cough (Bordetella) booster every 6 months. Good, consistent.
+
+So my final answer stands.
+
+Let me also double check the pet name. The letter says "our patient Zoey". Yes, "Zoey". The signature is "M. Whitlow DVM" and "Dr. Marcus Whitlow, DVM". The pet is Zoey.
+
+Final JSON:
+{
+  "pet_name": "Zoey",
+  "rabies_date_given": "2024-10-03",
+  "rabies_next_due": "2027-10-03",
+  "bordetella_date_given": "2026-04-11",
+  "bordetella_next_due": "2026-10-11"
+}

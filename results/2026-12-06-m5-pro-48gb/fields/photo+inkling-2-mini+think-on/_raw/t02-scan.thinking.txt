@@ -1,0 +1,32 @@
+The user wants me to extract specific data from a veterinary vaccination summary document. Let me read the document carefully.
+
+From the image:
+- SANDBAR VETERINARY CARE
+- PATIENT VACCINE SUMMARY
+- PRINTED: 12/01/2026
+- CLIENT: Leila Haddad
+- PHONE: (239) 555-0166
+- PATIENT: SADIE
+- SPECIES: CANINE
+- BREED: Australian Shepherd
+- SEX: Female, spayed
+- DOB: 05/14/2019
+- WEIGHT: 44 lb
+
+Vaccine table:
+VACCINE | GIVEN | DUE | LOT | BY
+DA2PP (3 YR) | 01/15/2024 | 01/15/2027 | D33190 | ES
+RABIES (1 YR) | 01/15/2025 | 01/15/2026 | B4417J | ES
+BORDETELLA INTRANASAL | 07/20/2026 | 07/20/2027 | K6120A | MC
+LEPTOSPIROSIS | 07/20/2026 | 07/20/2027 | L19975 | MC
+
+So:
+- pet_name: SADIE
+- rabies_date_given: 01/15/2025 → 2025-01-15
+- rabies_next_due: 01/15/2026 → 2026-01-15
+- bordetella_date_given: 07/20/2026 → 2026-07-20
+- bordetella_next_due: 07/20/2027 → 2027-07-20
+
+The pet name should be "SADIE" - the rules say "the pet's name, and nothing else." I'll use SADIE as printed. Could also be "Sadie" but copy as printed. The document prints "SADIE". I'll use "SADIE".
+
+Return only JSON object.

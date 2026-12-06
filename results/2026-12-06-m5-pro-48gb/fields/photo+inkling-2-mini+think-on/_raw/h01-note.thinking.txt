@@ -1,0 +1,65 @@
+The user wants me to extract specific fields from a pet health record document. Let me examine the image carefully.
+
+Pet's name: "Penny" (written in blue)
+Owner: Marco Delgado
+Born/Age: 6 yrs
+Sex: F spayed
+Breed: Dachshund
+Color: Red
+
+Table columns: VACCINE | DATE GIVEN | NEXT DUE | VET / CLINIC INITIALS
+
+Rows:
+- Distemper / Parvo (DHPP): 4/18/25 | (next due covered by sticky note) | MW
+- Rabies: 4/18/25 | (covered) | MW
+- Bordetella: 10/2/26 | (covered) | MW
+- Leptospirosis: 10/2/26 | (covered) | MW
+- Other: (blank) | (blank) | (blank)
+
+The yellow sticky note covers the NEXT DUE column for the rows. I can see some text peeking out:
+- For Distemper row: "4/18/28" maybe? It looks like "4/18/28" partially visible above the sticky note. Actually I see "4/18/28" or similar near the top of the sticky note.
+- For Leptospirosis row: "10/2/27" partially visible below the sticky note.
+
+But for Rabies and Bordetella next due, the sticky note covers them. Let me look more carefully.
+
+The sticky note is positioned over the NEXT DUE column. It covers:
+- Distemper next due (partially visible above: looks like "4/18/28")
+- Rabies next due (covered)
+- Bordetella next due (covered)
+- Leptospirosis next due (partially visible below: "10/2/27")
+
+So rabies_next_due and bordetella_next_due are covered by the sticky note. I should use null for those.
+
+Wait, let me reconsider. The sticky note spans roughly from y=1000 to y=1400 in the image. The table rows:
+- Header row around y=900-1000
+- Distemper row around y=1000-1100
+- Rabies row around y=1100-1200
+- Bordetella row around y=1200-1330
+- Leptospirosis row around y=1330-1450
+- Other row around y=1450-1600
+
+The sticky note covers from about y=1000 to y=1400. So it covers the NEXT DUE column for Distemper, Rabies, Bordetella, and part of Leptospirosis.
+
+Above the sticky note, I can see "4/18/28" (or similar) in the NEXT DUE column for the Distemper row. Below the sticky note, I can see "10/2/27" for the Leptospirosis row.
+
+For Rabies: date given 4/18/25, next due is covered by sticky note → null
+For Bordetella: date given 10/2/26, next due is covered by sticky note → null
+
+Actually, let me look again at the image. The visible text above the sticky note in the NEXT DUE column appears to be "4/18/28" — but that's for the Distemper row. The sticky note starts around the middle of the Distemper row.
+
+The rabies row: "Rabies" | "4/18/25" | [covered] | "MW". The next due for rabies is behind the sticky note. So null.
+
+The bordetella row: "Bordetella" | "10/2/26" | [covered] | "MW". The next due is behind the sticky note. So null.
+
+So:
+- pet_name: "Penny"
+- rabies_date_given: "2025-04-18"
+- rabies_next_due: null
+- bordetella_date_given: "2026-10-02"
+- bordetella_next_due: null
+
+Let me double check the date formats. The document shows "4/18/25" which is April 18, 2025 → 2025-04-18. "10/2/26" → October 2, 2026 → 2026-10-02.
+
+The pet name is "Penny".
+
+Final answer JSON.

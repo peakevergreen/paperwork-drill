@@ -1,0 +1,38 @@
+The user wants me to extract specific data from a veterinary document. Let me examine the image carefully.
+
+The document is from Osprey Landing Veterinary Clinic. There's a finger covering part of the title "Vaccination History" and the pet name area.
+
+I can see:
+- SPECIES: Canine
+- BREED: Miniature Schnauzer
+- SEX: Male, neutered
+- PHONE: (239) 555-0151
+- BORN: 03/2021
+- WEIGHT: 17 lb
+
+The pet name is covered by the finger. The title appears to be "V... History" with the pet name obscured. I cannot see the pet name.
+
+Table:
+- Rabies (3 year): 03/22/2025 | 03/22/2028 | N18802A | PR
+- DA2PP: 03/22/2025 | 03/22/2028 | D40117 | PR
+- Bordetella (oral): 09/05/2026 | 09/05/2027 | K7731B | LT
+- Leptospirosis 4-way: 09/05/2026 | 09/05/2027 | L22094 | LT
+
+So:
+- pet_name: covered by finger - null
+- rabies_date_given: 2025-03-22
+- rabies_next_due: 2028-03-22
+- bordetella_date_given: 2026-09-05
+- bordetella_next_due: 2027-09-05
+
+The pet name is obscured by the finger. The heading shows "V... History" - likely "Vaccination History" but the pet name would be above or in the title. Actually looking at the image, the finger covers the area where the pet name would be. The visible text shows "V" then finger then "History". It might say "Vaccination History" as the title, and the pet name might be missing/covered. Either way, the pet name is not visible, so null.
+
+Let me double check the dates. Rabies row: "03/22/2025" and "03/22/2028". Yes. Bordetella row: "09/05/2026" and "09/05/2027". Yes.
+
+Date format YYYY-MM-DD:
+- rabies_date_given: 2025-03-22
+- rabies_next_due: 2028-03-22
+- bordetella_date_given: 2026-09-05
+- bordetella_next_due: 2027-09-05
+
+Pet name: null (covered by finger).

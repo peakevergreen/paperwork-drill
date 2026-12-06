@@ -1,0 +1,31 @@
+The user wants me to extract specific data from a veterinary vaccination document. Let me read the image carefully.
+
+The document is "Osprey Landing Veterinary Clinic" - Vaccination History.
+
+Patient info:
+- PATIENT: Milo
+- SPECIES: Canine
+- BREED: Miniature Schnauzer
+- SEX: Male, neutered
+- CLIENT: Tom Abernathy
+- PHONE: (239) 555-0151
+- BORN: 03/2021
+- WEIGHT: 17 lb
+
+Table:
+VACCINE | DATE GIVEN | NEXT DUE | LOT | BY
+Rabies (3 year) | 03/22/2025 | 03/22/2028 | N18802A | PR
+DA2PP | 03/22/2025 | 03/22/2028 | D40117 | PR
+Bordetella (oral) | 09/05/2026 | 09/05/2027 | K7731B | LT
+Leptospirosis 4-way | 09/05/2026 | 09/05/2027 | L22094 | LT
+
+So:
+- pet_name: Milo
+- rabies_date_given: 2025-03-22
+- rabies_next_due: 2028-03-22
+- bordetella_date_given: 2026-09-05
+- bordetella_next_due: 2027-09-05
+
+Note the printed date is 12/02/2026 but Bordetella date given is 09/05/2026 which is in the past relative to printed date. That's fine, just copy as printed.
+
+Return only JSON object.

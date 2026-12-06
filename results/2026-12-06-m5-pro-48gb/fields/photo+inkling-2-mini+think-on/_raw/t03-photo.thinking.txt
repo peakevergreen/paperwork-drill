@@ -1,0 +1,26 @@
+The user wants me to extract specific data from the document. Let me read the image carefully.
+
+The document is from Three Palms Pet Clinic. It says:
+- Nov 24, 2026
+- To whom it may concern,
+- This letter confirms the vaccination status of our patient Zoey, a 3 year old female, spayed French Bulldog owned by Kim Nguyen.
+
+Table:
+Vaccine | Most recent date | Due again
+Rabies | 10/03/24 | 10/03/27
+Distemper / parvo (DA2PP) | 10/09/25 | 10/09/26
+Bordetella (kennel cough) | 04/11/26 | 10/11/26
+Canine influenza | — | —
+
+So:
+pet_name: Zoey
+rabies_date_given: 2024-10-03
+rabies_next_due: 2027-10-03
+bordetella_date_given: 2026-04-11
+bordetella_next_due: 2026-10-11
+
+Let me double check the Bordetella date. It says "04/11/26". In US format, that's April 11, 2026. Due again "10/11/26" = October 11, 2026. Yes.
+
+Rabies: "10/03/24" = October 3, 2024. Due "10/03/27" = October 3, 2027.
+
+Return only JSON object.

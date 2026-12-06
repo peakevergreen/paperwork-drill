@@ -1,0 +1,48 @@
+The user wants me to extract specific fields from a veterinary certificate image. Let me examine the image carefully.
+
+The document is a "Certificate of Rabies Vaccination" from Osprey Landing Veterinary Clinic.
+
+Patient section:
+- Name: Max
+- Species: Dog
+- Breed: Beagle
+- Sex: Male, neutered
+- Age: 6 years
+- Color: Tricolor
+
+Client section:
+- Name: Chidi Okafor
+- Address: 6021 Spoonbill Terrace
+- City: Coral Hammock, FL 33900
+- Phone: (239) 555-0175
+
+Vaccine section:
+- Type: Rabies, killed virus, 1-year
+- Made by: Calder Animal Health
+- Lot: N20771C
+- Tag number: 25-331207
+
+Administered by:
+- Veterinarian: Dr. Priya Raman, DVM
+- License: VM-TEST-0288
+- Route: Subcutaneous, right hind
+- Certificate: OL-25-11877
+
+Date given: Nov 18, 2025
+Expires: Nov 18, 2026
+
+Signature: P. Raman DVM
+
+There is no Bordetella information on this document. The document is specifically a Rabies Vaccination certificate. So bordetella_date_given and bordetella_next_due should be null.
+
+Dates:
+- rabies_date_given: Nov 18, 2025 → 2025-11-18
+- rabies_next_due: Nov 18, 2026 → 2026-11-18
+
+pet_name: Max
+
+Let me double check the date given. It says "Nov 18, 2025" and expires "Nov 18, 2026". Yes.
+
+The footer says "Made-up record for software testing. Not a real veterinary document." That's fine, still extract values.
+
+Return only JSON object.

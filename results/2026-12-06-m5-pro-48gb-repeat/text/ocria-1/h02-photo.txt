@@ -1,0 +1,17 @@
+# PET HEALTH RECORD
+
+Keep this card with your pet's papers
+
+**PET'S NAME:** Gus
+**OWNER:** Hana Sato
+**BREED:** Pug
+**BORN / AGE:** 9 yrs
+**COLOR:** Fawn
+**SEX:** M neutered
+<table><tr><th>VACCINE</th><th>DATE GIVEN</th><th>NEXT DUE</th><th>VET / CLINIC INITIALS</th></tr><tr><td>Rabies</td><td>12/1/25</td><td>12/1/26</td><td>ES</td></tr><tr><td>Distemper / Parvo (DHPP)</td><td>12/3/24</td><td>12/3/27</td><td>ES</td></tr><tr><td>Bordetella</td><td>6/15/26</td><td>6/15/27</td><td>MC</td></tr><tr><td>Leptospirosis</td><td></td><td></td><td></td></tr><tr><td>Other</td><td></td><td></td><td></td></tr></table>
+
+![seal: SANDBAR VETERINARY CARE (239) 555-0187]
+
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>

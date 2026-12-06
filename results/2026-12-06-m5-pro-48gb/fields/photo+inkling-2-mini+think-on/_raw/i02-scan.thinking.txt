@@ -1,0 +1,22 @@
+The user wants me to extract vaccination paperwork details from the invoice image. Let me examine the document carefully.
+
+The document is an invoice from Osprey Landing Veterinary Clinic. It shows:
+- Bill to: Grace Bishop
+- Patient: Ollie, Canine, Goldendoodle, Male, neutered, 2 years, 54 lb
+- Invoice no. 093317, Date: 11/30/2026
+- Line items: Office visit ear recheck, Ear cytology, Ear cleaning solution, Nail trim
+- Subtotal 129.75, Tax 8.43, Paid 138.18, Balance due 0.00
+- Upcoming for Ollie: Ear recheck appointment 01/14/2027, Annual wellness exam 04/20/2027
+
+There is NO vaccination information on this document. No rabies date given, no rabies next due, no bordetella date given, no bordetella next due.
+
+The pet name is Ollie.
+
+So:
+- pet_name: "Ollie"
+- rabies_date_given: null
+- rabies_next_due: null
+- bordetella_date_given: null
+- bordetella_next_due: null
+
+I must return only the JSON object.

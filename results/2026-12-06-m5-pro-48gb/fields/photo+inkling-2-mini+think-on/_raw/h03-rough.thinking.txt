@@ -1,0 +1,255 @@
+The user wants me to extract specific fields from a pet health record document. Let me examine the image carefully.
+
+The document is a "PET HEALTH RECORD" card. It's rotated/angled. Let me read the fields:
+
+- PET'S NAME: Nala
+- OWNER: Denise Walker
+- BREED: Border Collie mix
+- BORN / AGE: 4 yrs
+- COLOR: Black / white
+- SEX: F spayed
+
+Table columns: VACCINE | DATE GIVEN | NEXT DUE | VET / CLINIC INITIALS
+
+Rows:
+- Distemper / Parvo (DHPP): Jan 9 2026 | Jan 9 2029 | JA
+- Bordetella: Jul 10 2026 | Jan 10 2027 | JA
+- Rabies: Jan 9 2026 | Jan 9 2027 | JA
+- (blank row)
+- Leptospirosis: (blank)
+- Other: (blank)
+
+Wait, let me re-check the alignment. Looking at the image:
+
+The table has rows. Let me trace carefully.
+
+Header row: VACCINE | DATE GIVEN | NEXT DUE | VET/CLINIC INITIALS
+
+First data row: "Distemper / Parvo (DHPP)" | "Jan 9 2026" | "Jan 9 2029" | "JA"
+Second data row: "Bordetella" | "Jul 10 2026" | "Jan 10 2027" | "JA"
+Third data row: "Rabies" | "Jan 9 2026" | "Jan 9 2027" | "JA"
+Fourth data row: (blank vaccine) | (blank) | (blank) | (blank)
+Fifth data row: "Leptospirosis" | (blank) | (blank) | (blank)
+Sixth data row: "Other" | (blank) | (blank) | (blank)
+
+Hmm, let me look more carefully at the alignment of dates with vaccine names.
+
+Looking at the image:
+- "Distemper / Parvo (DHPP)" is on the left, and to its right "Jan 9 2026", "Jan 9 2029", "JA"
+- "Bordetella" is on the left, and to its right "Jul 10 2026", "Jan 10 2027", "JA"
+- "Rabies" is on the left, and to its right "Jan 9 2026", "Jan 9 2027", "JA"
+
+Wait, the rows might be offset. Let me look again.
+
+In the image, I see:
+- "Distemper / Parvo (DHPP)" text is at around y=0.378
+- "Jan 9 2026" is at around y=0.358
+- "Jan 9 2029" is at around y=0.348
+- "JA" is at around y=0.338
+
+- "Bordetella" text is at around y=0.415
+- "Jul 10 2026" is at around y=0.392
+- "Jan 10 2027" is at around y=0.378
+- "JA" is at around y=0.372
+
+- "Rabies" text is at around y=0.448
+- "Jan 9 2026" is at around y=0.425
+- "Jan 9 2027" is at around y=0.408
+- "JA" is at around y=0.402
+
+- "Leptospirosis" text is at around y=0.482
+- "Other" text is at around y=0.518
+
+So the alignment: The vaccine names appear to be vertically centered in their rows, but the dates are written in the cells. Let me think about the row boundaries.
+
+The table has horizontal lines. Let me trace:
+- Header row (dark green): y around 0.30-0.37
+- Row 1: y around 0.325-0.395 (Distemper/Parvo)
+- Row 2: y around 0.375-0.435 (Bordetella)
+- Row 3: y around 0.405-0.465 (Rabies)
+- Row 4: y around 0.435-0.495 (blank)
+- Row 5: y around 0.465-0.505 (Leptospirosis)
+- Row 6: y around 0.495-0.535 (Other)
+
+Hmm, this is getting confusing. Let me reconsider.
+
+Actually, looking at the image more carefully:
+
+The dark green header row contains: "VACCINE" (left), "DATE GIVEN" (middle-left), "NEXT DUE" (middle-right), "VET / CLINIC INITIALS" (right).
+
+Below the header, the first row of the table:
+- Left cell: "Distemper / Parvo (DHPP)"
+- Date given: "Jan 9 2026"
+- Next due: "Jan 9 2029"
+- Initials: "JA"
+
+Second row:
+- Left cell: "Bordetella"
+- Date given: "Jul 10 2026"
+- Next due: "Jan 10 2027"
+- Initials: "JA"
+
+Third row:
+- Left cell: "Rabies"
+- Date given: "Jan 9 2026"
+- Next due: "Jan 9 2027"
+- Initials: "JA"
+
+Fourth row:
+- Left cell: (blank)
+- (blank)
+
+Fifth row:
+- Left cell: "Leptospirosis"
+- (blank)
+
+Sixth row:
+- Left cell: "Other"
+- (blank)
+
+Wait, but the vertical positions don't quite match. Let me reconsider.
+
+Looking at the image again: The text "Distemper / Parvo (DHPP)" appears at left around the same height as "Jan 9 2026" / "Jan 9 2029" / "JA". Actually "Distemper / Parvo (DHPP)" is slightly lower than "Jan 9 2026". But that's because the text is rotated with the document.
+
+The document is rotated counterclockwise (the top is tilted to the right). So lines of text slope upward to the right. This means a single row of the table slopes upward to the right. So "Distemper / Parvo (DHPP)" on the left would be lower, and "JA" on the right would be higher. That matches: "Distemper / Parvo (DHPP)" at y≈0.378 (left), "Jan 9 2026" at y≈0.358 (middle), "Jan 9 2029" at y≈0.348 (right-middle), "JA" at y≈0.338 (right). Yes! That's consistent with a row sloping upward to the right.
+
+Similarly, "Bordetella" at y≈0.415 (left), "Jul 10 2026" at y≈0.392 (middle), "Jan 10 2027" at y≈0.378 (right-middle), "JA" at y≈0.372 (right). Consistent.
+
+"Rabies" at y≈0.448 (left), "Jan 9 2026" at y≈0.425 (middle), "Jan 9 2027" at y≈0.408 (right-middle), "JA" at y≈0.402 (right). Consistent.
+
+So:
+- Distemper/Parvo: Jan 9 2026 given, Jan 9 2029 due, JA
+- Bordetella: Jul 10 2026 given, Jan 10 2027 due, JA
+- Rabies: Jan 9 2026 given, Jan 9 2027 due, JA
+
+Wait, but that gives Bordetella next due as Jan 10 2027, which is only ~6 months after Jul 10 2026. That's plausible for Bordetella (kennel cough) which is often given every 6-12 months. And Rabies Jan 9 2026 given, Jan 9 2027 due (1 year). Hmm, but rabies is usually 1-3 years. But we just copy what's written.
+
+Actually wait. Let me reconsider. The "Jan 9 2029" next due for Distemper makes sense (3 years). "Jan 10 2027" for Bordetella — given Jul 10 2026, due Jan 10 2027? That's only 6 months. Hmm.
+
+Actually, maybe I have the rows misaligned. Let me reconsider.
+
+Looking at the image once more. The handwriting:
+- "Jan 9 2026" appears twice (once in the date given column for the first row, once for the third row)
+- "Jan 9 2029" appears once (next due for first row)
+- "Jul 10 2026" appears once (date given for second row)
+- "Jan 10 2027" appears once (next due for second row)
+- "Jan 9 2027" appears once (next due for third row)
+
+And the initials "JA" appear three times.
+
+The vaccine names:
+- "Distemper / Parvo (DHPP)"
+- "Bordetella"
+- "Rabies"
+- "Leptospirosis"
+- "Other"
+
+That's 5 vaccine names but only 3 rows have data. The blank row is between Rabies and Leptospirosis.
+
+So the data rows are:
+Row 1: Distemper/Parvo — Jan 9 2026 — Jan 9 2029 — JA
+Row 2: Bordetella — Jul 10 2026 — Jan 10 2027 — JA
+Row 3: Rabies — Jan 9 2026 — Jan 9 2027 — JA
+Row 4: (blank) — (blank) — (blank) — (blank)
+Row 5: Leptospirosis — (blank) — (blank) — (blank)
+Row 6: Other — (blank) — (blank) — (blank)
+
+Hmm, but wait. Let me reconsider whether "Rabies" aligns with "Jan 9 2026 / Jan 9 2027" or with something else.
+
+Actually, I realize I should look at the horizontal grid lines more carefully. The table has horizontal lines separating rows. Let me trace them:
+
+Starting from the dark green header bottom edge (around y=0.335 on the left, y=0.295 on the right), there's a line. Then:
+- Line below first data row: around y=0.395 left, y=0.345 right
+- Line below second data row: around y=0.435 left, y=0.375 right
+- Line below third data row: around y=0.465 left, y=0.405 right
+- Line below fourth data row: around y=0.495 left, y=0.445 right
+- Line below fifth data row: around y=0.505 left, y=0.465 right
+- Line below sixth data row: around y=0.535 left, y=0.475 right
+
+Hmm, this is hard to trace precisely from the image. But the vertical positions of the text are clear enough.
+
+The key question: which date given/next due belongs to Rabies and which to Bordetella?
+
+Given the sloping, the left-side vaccine name is lower in the image than the right-side initials for the same row. So:
+
+For the row containing "Rabies" (left, y≈0.448): the same row extends to the right and up. At the "DATE GIVEN" column (x≈0.44), the same row would be at y≈0.425. At the "NEXT DUE" column (x≈0.55), y≈0.408. At the "INITIALS" column (x≈0.635), y≈0.402. Indeed we see "Jan 9 2026" at y≈0.425, "Jan 9 2027" at y≈0.408, "JA" at y≈0.402. So Rabies: given Jan 9 2026, next due Jan 9 2027.
+
+For the row containing "Bordetella" (left, y≈0.415): same row at DATE GIVEN (x≈0.44) y≈0.392, NEXT DUE (x≈0.55) y≈0.378, INITIALS (x≈0.635) y≈0.372. We see "Jul 10 2026" at y≈0.392, "Jan 10 2027" at y≈0.378, "JA" at y≈0.372. So Bordetella: given Jul 10 2026, next due Jan 10 2027.
+
+For the row containing "Distemper / Parvo (DHPP)" (left, y≈0.378): same row at DATE GIVEN y≈0.358, NEXT DUE y≈0.348, INITIALS y≈0.338. We see "Jan 9 2026" at y≈0.358, "Jan 9 2029" at y≈0.348, "JA" at y≈0.338. So Distemper: given Jan 9 2026, next due Jan 9 2029.
+
+Great, this is consistent.
+
+So:
+- pet_name: Nala
+- rabies_date_given: 2026-01-09
+- rabies_next_due: 2027-01-09
+- bordetella_date_given: 2026-07-10
+- bordetella_next_due: 2027-01-10
+
+Let me double check the date formats. "Jan 9 2026" = 2026-01-09. "Jan 9 2027" = 2027-01-09. "Jul 10 2026" = 2026-07-10. "Jan 10 2027" = 2027-01-10.
+
+The pet name is "Nala".
+
+Now, one concern: the rabies row. In the image, "Rabies" is at left, and the date "Jan 9 2026" appears in the date given column. But there's also "Jan 9 2026" in the Distemper row. Both are "Jan 9 2026". That's fine.
+
+Actually, wait. Let me reconsider the possibility that the rows are shifted. What if "Rabies" aligns with "Jul 10 2026 / Jan 10 2027" and "Bordetella" aligns with "Jan 9 2026 / Jan 9 2027"? Let me check the vertical positions again.
+
+The vaccine names on the left:
+- "Distemper / Parvo (DHPP)" — this is a long text, located at left side. Its baseline is around y=0.378 (left edge) to y=0.365 (right edge of the text).
+- "Bordetella" — located at left, baseline around y=0.415.
+- "Rabies" — located at left, baseline around y=0.448.
+- "Leptospirosis" — located at left, baseline around y=0.482.
+- "Other" — located at left, baseline around y=0.518.
+
+The date given column (x≈0.40-0.49):
+- "Jan 9 2026" — baseline around y=0.358 (this is the upper one)
+- "Jul 10 2026" — baseline around y=0.392
+- "Jan 9 2026" — baseline around y=0.425 (this is the lower one)
+
+The next due column (x≈0.51-0.60):
+- "Jan 9 2029" — baseline around y=0.348
+- "Jan 10 2027" — baseline around y=0.378
+- "Jan 9 2027" — baseline around y=0.408
+
+The initials column (x≈0.625-0.645):
+- "JA" — baseline around y=0.338
+- "JA" — baseline around y=0.372
+- "JA" — baseline around y=0.402
+
+Now, the document is rotated. The rotation angle: the top edge of the card goes from lower-left to upper-right? Let me check. The card's top edge: left side is at around y=0.185 (left), right side is at around y=0.125 (right). So the top edge slopes upward to the right (right side is higher in the image, meaning smaller y). Wait, y=0.125 is higher up in the image than y=0.185. So the right side of the top edge is higher (smaller y). Yes, the card is rotated counterclockwise? No.
+
+If the right side is higher in the image (smaller y), then the card is rotated clockwise? Let's think: a horizontal line, when rotated clockwise (top goes to the right), the right end goes down (larger y). When rotated counterclockwise (top goes to the left), the right end goes up (smaller y). Here the right end of the top edge is up (smaller y), so the card is rotated counterclockwise. Hmm, but actually the card's left edge: top-left corner is around (0.105, 0.185), bottom-left corner is around (0.215, 0.905). The right edge: top-right corner is around (0.725, 0.125), bottom-right corner is around (0.925, 0.805). 
+
+The top edge from (0.105, 0.185) to (0.725, 0.125): as x increases, y decreases. So the line slopes upward to the right. This means the card is rotated counterclockwise (the left side is lower, right side is higher). Wait, if a line slopes upward to the right, that's a negative slope in image coordinates (y decreases as x increases). In standard math coordinates (y up), that's a positive slope. In image coordinates, the line has negative slope. A horizontal line rotated by angle θ (counterclockwise in standard math, which is... ugh).
+
+Regardless, the key point: within a row of the table, as x increases (moving right), y decreases (the text goes up). So for a given row, the leftmost text (vaccine name) has the largest y (lowest in image), and the rightmost text (initials) has the smallest y (highest in image).
+
+For the "Rabies" row: vaccine name at y≈0.448 (left). Moving right, y should decrease. At x≈0.44 (date given), y should be around 0.448 - (0.44-0.22)*slope. The slope of the table rows: from the top edge, slope = (0.125-0.185)/(0.725-0.105) = (-0.060)/(0.620) = -0.0968 per unit x. So over Δx = 0.44-0.22 = 0.22, y decreases by 0.22*0.0968 = 0.0213. So at date given column, y ≈ 0.448 - 0.021 = 0.427. That matches "Jan 9 2026" at y≈0.425. At next due column (x≈0.55), y ≈ 0.448 - (0.55-0.22)*0.0968 = 0.448 - 0.032 = 0.416. Hmm, that's a bit higher than 0.408 but close. At initials column (x≈0.635), y ≈ 0.448 - (0.635-0.22)*0.0968 = 0.448 - 0.040 = 0.408. Hmm, that matches "JA" at y≈0.402 reasonably.
+
+OK so Rabies: given Jan 9 2026, next due Jan 9 2027. Good.
+
+For the "Bordetella" row: vaccine name at y≈0.415 (left). At date given (x≈0.44), y ≈ 0.415 - 0.021 = 0.394. Matches "Jul 10 2026" at y≈0.392. At next due (x≈0.55), y ≈ 0.415 - 0.032 = 0.383. Matches "Jan 10 2027" at y≈0.378. At initials (x≈0.635), y ≈ 0.415 - 0.040 = 0.375. Matches "JA" at y≈0.372. Good.
+
+For the "Distemper" row: vaccine name at y≈0.378 (left). At date given, y ≈ 0.378 - 0.021 = 0.357. Matches "Jan 9 2026" at y≈0.358. At next due, y ≈ 0.378 - 0.032 = 0.346. Matches "Jan 9 2029" at y≈0.348. At initials, y ≈ 0.378 - 0.040 = 0.338. Matches "JA" at y≈0.338. Good.
+
+So my extraction is correct.
+
+Final answer:
+{
+  "pet_name": "Nala",
+  "rabies_date_given": "2026-01-09",
+  "rabies_next_due": "2027-01-09",
+  "bordetella_date_given": "2026-07-10",
+  "bordetella_next_due": "2027-01-10"
+}
+
+Wait, I should double-check the Bordetella next due. It says "Jan 10 2027". Given Jul 10 2026, next due Jan 10 2027 — that's 6 months. Hmm, but actually maybe it's "Jan 10 2027" or "Jan 10 2026"? Looking at the image, the text reads "Jan 10 2027". Yes, 2027.
+
+And the rabies next due "Jan 9 2027". Yes.
+
+Let me also double check the pet name. It says "Nala". Yes.
+
+One more consideration: the document says "Made-up record for software testing. Not a real veterinary document." at the bottom. That's fine; we still extract the values.
+
+The user wants only the JSON object. I'll return it.

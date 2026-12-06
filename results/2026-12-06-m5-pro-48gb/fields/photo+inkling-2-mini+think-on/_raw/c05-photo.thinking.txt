@@ -1,0 +1,24 @@
+The user wants me to extract specific fields from the document. Let me examine the image carefully.
+
+The document is a "RABIES CERTIFICATE — CLIENT COPY" from Mangrove Key Animal Hospital.
+
+Fields visible:
+- PET: Duke
+- SPECIES / BREED: Dog / Boxer
+- OWNER: Rosa Castellano
+- VACCINE: Rabies, 3 yr, killed
+- LOT: R51907D
+- TAG #: 25-118604
+- VACCINATED: 08/30/2025
+- DUE BY: 08/30/2028
+- VETERINARIAN: Dr. Jordan Alvarez, DVM
+
+There is no Bordetella information on this document. The document only shows rabies vaccine details. So bordetella_date_given and bordetella_next_due should be null.
+
+Dates:
+- rabies_date_given: 08/30/2025 → 2025-08-30
+- rabies_next_due: 08/30/2028 → 2028-08-30
+
+pet_name: Duke
+
+Let me format as YYYY-MM-DD.

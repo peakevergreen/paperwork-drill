@@ -1,0 +1,38 @@
+{
+ "c01-glare": {
+  "seconds": 0.558
+ },
+ "c01-scan": {
+  "seconds": 0.633
+ },
+ "c03-rough": {
+  "seconds": 0.202
+ },
+ "h01-note": {
+  "seconds": 0.486
+ },
+ "h01-scan": {
+  "seconds": 0.482
+ },
+ "h02-photo": {
+  "seconds": 0.548
+ },
+ "h03-rough": {
+  "seconds": 0.219
+ },
+ "i01-cut": {
+  "seconds": 0.581
+ },
+ "i01-photo": {
+  "seconds": 0.73
+ },
+ "i02-rough": {
+  "seconds": 0.173
+ },
+ "t02-photo": {
+  "seconds": 0.591
+ },
+ "t02-rough": {
+  "seconds": 0.3
+ }
+}

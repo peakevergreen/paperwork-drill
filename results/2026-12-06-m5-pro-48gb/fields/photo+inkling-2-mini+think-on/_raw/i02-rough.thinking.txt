@@ -1,0 +1,27 @@
+The user wants me to extract vaccination paperwork details from a photo of an invoice. Let me examine the image carefully.
+
+The document is an invoice from Osprey Landing Veterinary Clinic. It shows:
+- Invoice no. 093317
+- Date: 11/30/2026
+- Bill to: Grace Bishop, 930 Sandhill Crane Rd, Coral Hammock, FL 33900, (239) 555-0171
+- Patient: Ollie, Canine, Goldendoodle, Male, neutered, 2 years, 54 lb
+- Table with dates 11/30/2026, descriptions: Office visit ear recheck, Ear cytology, Ear cleaning solution 4 oz, Nail trim
+- Amounts: 54.00, 36.00, 21.75, 18.00
+- Subtotal 129.75, Tax 8.43, Paid card ending 0000 138.18, Balance due 0.00
+- Upcoming for Ollie: Ear recheck appointment 01/14/2027, Annual wellness exam 04/20/2027
+- Thank you for trusting us with Ollie.
+- Footer: Made-up record for software testing. Not a real veterinary document.
+
+I do NOT see any rabies or Bordetella vaccination dates on this document. The document is an invoice, not vaccination paperwork. The "Upcoming" section lists ear recheck and annual wellness exam, not vaccinations.
+
+So pet_name is "Ollie". The rabies and bordetella dates are not on the document, so they should be null.
+
+Let me double check the image for any vaccination info. The visible text doesn't mention rabies or bordetella. The footer says "Made-up record for software testing. Not a real veterinary document." So no vaccination data.
+
+pet_name: "Ollie"
+rabies_date_given: null
+rabies_next_due: null
+bordetella_date_given: null
+bordetella_next_due: null
+
+Return only JSON object.

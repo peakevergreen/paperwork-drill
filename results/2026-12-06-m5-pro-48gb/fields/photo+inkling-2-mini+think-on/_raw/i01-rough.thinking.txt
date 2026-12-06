@@ -1,0 +1,62 @@
+The user wants me to extract specific information from a veterinary invoice. Let me examine the image carefully.
+
+The image is rotated sideways. Let me read it:
+
+INVOICE
+Invoice no. 113204
+Date: 08/12/2026
+
+Sandbar Veterinary Care
+2506 Tarpon Bend Pkwy
+Port Calhoun, FL 33900
+(239) 555-0197
+
+BILL TO
+Sofia Morales
+64 Cocoana Shell Cir
+Port Calhoun, FL 33900
+(239) 555-0148
+
+PATIENT
+Ruby
+Canine, Cavalier King Charles Spaniel
+Female, spayed, 8 years
+19 lb
+
+Table:
+DATE | DESCRIPTION | STAFF | QTY | AMOUNT
+08/12/2026 | Annual wellness exam | ES | 1 | 68.00
+08/12/2026 | Rabies vaccine, 1 year | ES | 1 | 32.00
+08/12/2026 | Bordetella vaccine, oral | MC | 1 | 29.50
+08/12/2026 | Heartworm test | MC | 1 | 49.00
+08/12/2026 | Nail trim | MC | 1 | 18.00
+
+Subtotal 195.50
+Tax 0.00
+Paid, card ending 0000 195.50
+Balance due 0.00
+
+REMINDERS FOR RUBY
+DA2PP booster 02/10/2027
+Rabies vaccine 08/12/2027
+Bordetella vaccine 08/12/2027
+Heartworm test 08/12/2027
+
+Thank you for trusting us with Ruby.
+
+So:
+pet_name: Ruby
+rabies_date_given: 2026-08-12
+rabies_next_due: 2027-08-12
+bordetella_date_given: 2026-08-12
+bordetella_next_due: 2027-08-12
+
+Let me double check the dates. The invoice date is 08/12/2026. The reminder says "Rabies vaccine 08/12/2027" and "Bordetella vaccine 08/12/2027". Yes.
+
+The date format: US documents, 03/04/2026 means March 4, 2026. So 08/12/2026 = August 12, 2026. YYYY-MM-DD = 2026-08-12.
+
+The reminder dates: DA2PP booster 02/10/2027, Rabies vaccine 08/12/2027, Bordetella vaccine 08/12/2027, Heartworm test 08/12/2027.
+
+So rabies_next_due = 2027-08-12, bordetella_next_due = 2027-08-12.
+
+All values are on the document. Return JSON only.

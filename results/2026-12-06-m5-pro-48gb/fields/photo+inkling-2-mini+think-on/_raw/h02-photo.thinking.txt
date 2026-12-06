@@ -1,0 +1,19 @@
+The user wants me to extract specific fields from the document. Let me examine the image carefully.
+
+Pet's name: "Gus" (handwritten next to PET'S NAME)
+Rabies row: Date given "12/1/25", Next due "12/1/26"
+Bordetella row: Date given "6/15/26", Next due "6/15/27"
+
+Convert to YYYY-MM-DD:
+- 12/1/25 → 2025-12-01
+- 12/1/26 → 2026-12-01
+- 6/15/26 → 2026-06-15
+- 6/15/27 → 2027-06-15
+
+Let me double check the rabies date. The image shows "12/1/25" for date given and "12/1/26" for next due. Yes.
+
+Bordetella: "6/15/26" and "6/15/27". Yes.
+
+Pet name: Gus.
+
+Return only JSON.
