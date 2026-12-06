@@ -81,6 +81,7 @@ def command_read(args):
             continue
         target.write_text(text, encoding="utf-8")
         numbers[case["image"]] = measured
+        _save_numbers(folder, {case["image"]: measured})  # after every image, so a stopped step keeps its timings
         _progress(count, len(cases), case["image"], f"{measured['seconds']} s, {len(text)} characters")
     _save_numbers(folder, numbers)
     step = {"step": "read", "reader": args.reader, "started": started, "images_done": len(numbers), "failed": failed}
@@ -128,6 +129,7 @@ def command_ask(args, source):
             (folder / "_raw" / f"{image_id}.thinking.txt").write_text(thinking, encoding="utf-8")
         measured["usable_answer"] = fields is not None
         numbers[image_id] = measured
+        _save_numbers(folder, {image_id: measured})
         # An answer with no usable JSON is saved as null: the grader counts it as five empty fields.
         target.write_text(json.dumps(fields, indent=1) + "\n", encoding="utf-8")
         _progress(count, len(cases), image_id, f"{measured['seconds']} s" + ("" if fields else ", no usable JSON"))
