@@ -1,0 +1,40 @@
+
+--- Page 1 ---
+           SANDBAR VETERINARY CARE
+2506 Tarpo n Bend Pkwy, Port Calusa, FL 33900
+             (239) 555.9187
+
+
+
+
+    CLIENT:  Brandon     Tran
+             1290 Anhinga    Ave  Apt 12
+            Port  Calusa,    FL  33900
+PATIENT:     COOPER
+BREED:       Golden                     SPECIES:  CANINE
+COLOR:      Golden     Retriever        SEX"  Male,  neutered
+                                        AGE:  2   years WT: 71 1b
+
+VACCINE:    RABIES     (KILLED
+MFR:        Calder            VIRUS)    DURATION:  1 YEAR
+TAG   NO:        Animal      Health     LOT:  B553pk
+            26-004418                   CERT  NO: SV-26-00219
+VACCINATION  DATE:
+REVACCINATION DUE:              09-Feb-2026
+                                09-Feb-2027
+
+
+
+ADMINISTERED BY: Dr. Elena       Sokolova, pvM VM-TEST-0655
+SIGNATURE :  €.                 DIM
+
+
+
+
+
+
+
+
+
+
+             Made-up record for software testing. Not a real veterinary document,

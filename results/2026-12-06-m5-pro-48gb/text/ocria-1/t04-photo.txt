@@ -1,0 +1,41 @@
+<page_header>Printed 12/03/2026 | Page <page_number>1</page_number> of 1</page_header>
+
+# Mangrove Key Animal Hospital
+
+4180 Heron Landing Rd
+Port Calusa, FL 33900
+(239) 555-0114
+
+## Vaccination History
+
+**PATIENT**
+**Rocky**
+
+**SPECIES**
+Canine
+
+**BREED**
+American Staffordshire mix
+
+**SEX**
+Male, neutered
+
+**CLIENT**
+Alexei Petrov
+
+**PHONE**
+(239) 555-0133
+
+**BORN**
+11/2025
+
+**WEIGHT**
+58 lb
+
+<table><tr><th>VACCINE</th><th>DATE GIVEN</th><th>NEXT DUE</th><th>LOT</th><th>BY</th></tr><tr><td>Canine influenza (H3N2)</td><td>05/02/2026</td><td>05/23/2026</td><td>F10442</td><td>JA</td></tr><tr><td>Rabies (3 year)</td><td>05/02/2026</td><td>05/02/2029</td><td>R53310C</td><td>JA</td></tr><tr><td>Bordetella (injectable)</td><td>05/02/2026</td><td>05/02/2027</td><td>K8105D</td><td>JA</td></tr><tr><td>DA2PP</td><td>05/02/2026</td><td>05/02/2027</td><td>D45530</td><td>JA</td></tr></table>
+
+This summary lists vaccines given at Mangrove Key Animal Hospital. Records from other clinics are not shown.
+
+![signature: J. Alvarez DVM]
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>

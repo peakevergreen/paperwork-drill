@@ -1,0 +1,47 @@
+
+--- Page 1 ---
+    Three Palms Pet Clinic
+
+    910 Old Cistern Way - Sable Point, FL 33900 - (239) 555-0139
+
+
+    Nov 24, 2026
+
+    To whom it may concern,
+
+This letter confirms the vaccination status of our patient Zoey, a 3 year old female, spayed French Bulldog
+owned by Kim Nguyen.
+
+
+    Vaccine                         Most recent date     Due again
+
+    Rabies                          10/03/24             10/03/27
+
+    Distemper / parvo   (DA2PP)     10/09/25             10/09/26
+
+    Bordetella (kennel cough)       04/11/26             10/11/26
+
+    Canine influenza                _                    —
+
+
+Zoey was examined on the most recent visit and found healthy enough to be vaccinated. Please call our
+office with any questions about this record.
+
+    Sincerely,
+
+    M.        DIM
+
+    Dr. Marcus Whitlow, DVM
+
+    License VM-TEST-0931
+
+
+
+
+
+
+
+
+
+
+    Made-up record for software testing. Not a real veterinary document.

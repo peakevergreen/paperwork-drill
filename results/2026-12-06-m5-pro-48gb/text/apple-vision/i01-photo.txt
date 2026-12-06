@@ -1,0 +1,65 @@
+Sandbar Veterinary Care
+2506 Tarpon Bend Pkwy
+Port Calusa, FL 33900
+(239) 555-0187
+BILL TO
+Sofia Morales
+64 Coquina Shell Ct
+Port Calusa, FL 33900
+(239) 555-0148
+INVOICE
+Invoice no. 118204
+Date: 08/12/2026
+PATIENT
+Ruby
+Canine, Cavalier King Charles Spaniel
+Female, spayed, 8 years
+18 lb
+DATE
+08/12/202ćł
+08/12/2026
+08/12/2026
+08/12/2026
+08/12/2026
+DESCRIPTION
+Annual wellness exam
+Rabies vaccine, 1 year
+Bordetella vaccine, oral
+Heartworm test
+Nail trim
+STAFF
+ES
+ES
+MC
+MC
+MC
+QTY
+1
+1
+1
+1
+Subtotal
+Tax
+Paid, card ending 0000
+Balance due
+AMOUNT
+68.00
+32.00
+29.50
+48.00
+18.00
+195.50
+0.00
+195.50
+0.00
+REMINDERS FOR RUBY
+DA2PP booster
+Rabies vaccine
+Bordetella vaccine
+Heartworm test
+02/10/2027
+08/12/2027
+08/12/2027
+08/12/2027
+Thank you for trusting us with Ruby.
+Made-up record for software testing. Not a real veterinary document.

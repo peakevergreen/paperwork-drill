@@ -1,0 +1,45 @@
+
+--- Page 1 ---
+SANDBAR VETERINARY CARE
+2506 Tarpon Bend Pkwy, Port Calusa, FL 33900
+    (239)     555-0187
+
+
+
+
+
+
+CLIENT:   Brandon   Tran        PHONE: (239) 555-0193
+          1290  Anhinga     Ave Apt 12
+          Port  Calusa,     FL  33900
+
+PATIENT:  COOPER                SPECIES: CANINE
+BREED:   Golden     Retriever      SEX: Male, neutered
+COLOR:   Golden                 AGE:    2 years WT: 71 lb
+
+VACCINE:  RABIES    (KILLED    VIRUS) DURATION:
+MFR:      Calder    Animal  Health    ors
+TAG NO:   26-004418
+
+VACCINATION DATE:
+REVACCINATION  DUE:
+
+
+
+
+
+
+                            ~VM-TEST-0655
+
+SIGNATURE: _   €. Solcolo
+
+
+
+
+
+
+
+
+
+
+                Made-up     record for software testing. Not a real veterinary document.

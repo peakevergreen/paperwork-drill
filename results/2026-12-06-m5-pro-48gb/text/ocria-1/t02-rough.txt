@@ -1,0 +1,23 @@
+# SANDBAR VETERINARY CARE
+
+2506 Tarporn Bend Pkwy, Port Calusa, FL 33900 (239) 555-0187
+
+## PATIENT VACCINE SUMMARY
+
+**CLIENT :** Leila Haddad
+**PATIENT:** SADIE
+**BREED :** Australian Shepherd
+**DOB :** 05/14/2019
+
+**PHONE :** (239) 555-0166
+**SPECIES:** CANINE
+**SEX :** Female, spayed
+**WEIGHT:** 44 lb
+
+<table><tr><th>VACCINE</th><th>GIVEN</th><th>DUE</th><th>LOT</th><th>BY</th></tr><tr><td>DA2PP (3 yr)</td><td>01/15/2024</td><td>01/15/2027</td><td>033190</td><td>ES</td></tr><tr><td>RABIES (1 yr)</td><td>01/15/2025</td><td>01/15/2026</td><td>B4417J</td><td>ES</td></tr><tr><td>BORDETELLA INTRANASAL</td><td>07/20/2026</td><td>07/20/2027</td><td>K6120A</td><td>MC</td></tr><tr><td>LEPTOSPIROSIS</td><td>07/20/2026</td><td>07/20/2027</td><td>L19975</td><td>MC</td></tr></table>
+
+**PRINTED:** 12/01/2026
+
+REVIEWED BY: Dr. Elena Sokolova, DVM LIC VM-TEST-0655
+
+<page_footer>Make-up record for software testing. Not a real veterinary document.</page_footer>

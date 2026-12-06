@@ -1,0 +1,43 @@
+
+--- Page 1 ---
+    Osprey     Landing Veterinary Clinic
+
+    Certificate of Rabies Vaccination
+
+    PATIENT
+   |
+    Name
+    Species        Max        Chidi
+    Breed        Dog        6021     Spoonbill Okafor
+    Sex        Beagle        Coral        Terrace
+        Male,     neutered        Hammock, FL  33900
+    Age        6     years        (239)    555-0175
+    Color        Tricolor
+
+
+   VACCINE
+ Type     Rabies, killed virus, 1-year    ADMINISTERED    BY
+ Made    by    Calder Animal              Veterinarian      Dr. Priya Raman, bvm
+Lot        Health                         License
+Tag    number        N20771C              Route        VM-TEST-0288
+        25-331207                         Certificate       Subcutaneous, right hind
+                                              OL-25-11877
+
+
+   DATE GIVEN
+                                          EXPIRES
+
+   Nov  18,  2025                         Nov 18, 2026
+
+   Qaman     DIM
+   Signed electronically by Dr. Priya Raman, Dvm
+
+
+
+
+
+
+
+
+
+    Made-up record for software testing. Not a real veterinary document

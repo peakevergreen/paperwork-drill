@@ -1,0 +1,37 @@
+
+--- Page 1 ---
+               Key     Animal           Hospital                                                         9
+Mangrove       Rd
+     4180 Heron    Landing
+Port Calusa,       FL 33900
+(239)        555-0114
+
+Vaccination     History                                                                              SEX
+|                                                             BREED                Staffordshire     Male, neutered
+                   SPECIES                                    American
+        PATIENT    Canine                                     mix
+     Rocky                                                                                           WEIGHT
+                                                                        BORN                         58 Ib
+                    PHONE                                               11/2025
+     CLIENT         (239)               555-0133
+     Alexei Petrov
+
+                                            DATE GIVEN
+               influenza   (H3N2)           05/02/2026                      05/23/2026                   F10442
+         Canine                             05/02/2026                      05/02/2029                   R53310C
+         Rabies    3  year)                               05/02/2026                   05/02/2027        K8105D
+     Bordetella     (injectable)                          05/02/2026               05/02/2027            D45530
+     DA2PP
+     This  summary    lists    vaccines given at Mangrove Key Animal    Hospital.  Records from     other clinics are not shown.
+     5.    Alvarez     DIM
+
+
+
+
+
+
+
+
+
+
+                                        Made-up record for software     testing. Nota real veterinary document.

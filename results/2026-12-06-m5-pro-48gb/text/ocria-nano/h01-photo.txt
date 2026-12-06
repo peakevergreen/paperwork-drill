@@ -1,0 +1,32 @@
+
+--- Page 1 ---
+PET HEALTH RECORD                                   Keep this card with your pet's papers
+
+PETS NAME Penny                  owEr Marco Delgado
+BREED Dachshund                                BORN / AGE 6 yrs
+COLOR Red                                      sEx F spayed
+VACCINE                      DATE GIVEN        NEXT DUE        VET / CLINIC
+                                                               INITIALS
+Distemper / Parvo (DHPP)     4/18/25            4/18/28        MW
+Rabies                       4/18/25            4/18/28        MW
+Bordetella                          10/2/26     10/2/27        MW
+Leptospirosis                       10/2/26     10/2/27        MW
+
+Other
+
+
+
+
+
+                                                THREE PALMS PET CLINIC
+                                                (239) 555-0139
+
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+
+
+
+
+
+
+Made-up record for software testing. Not a real veterinary document.

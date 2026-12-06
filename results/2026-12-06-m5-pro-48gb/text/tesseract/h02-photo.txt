@@ -1,0 +1,50 @@
+
+--- Page 1 ---
+    PET   HEALTH RECORD                    Keep    this card with your pet's papers
+    PET'S NAME Gus               OWNER   Hana Sato
+        P                        BORN  / AGE g     yrs
+    BREED     ug
+    COLOR Fawn    SEX                  M     neutered
+
+                                                      VET |     CLINIC
+    VACCINE        DATE GIVEN          NEXT DUE       INITIALS
+
+
+    Rabies
+
+
+    / (DHPP)
+    Distemper Parvo
+
+
+    Bordetella
+
+
+
+    Leptospirosis
+
+
+
+    Other
+
+
+
+
+
+
+
+
+
+
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+
+
+
+
+
+
+
+
+
+    Made-up record for software testing. Not a real veterinary document.

@@ -1,0 +1,42 @@
+
+--- Page 1 ---
+    Printed 12/02/2026
+Osprey Landing Veterinary Clinic    Page 10f1
+77 Sawgrass Commons Blvd, Suite 3
+Coral Hammock, FL 33900
+(239) 555-0162
+
+
+Vaccination History
+
+
+PATIENT           SPECIES            BREED                   SEX
+Milo              Canine             Miniature Schnauzer     Male, neutered
+CLIENT            PHONE              BORN                    WEIGHT
+Tom Abernathy     (239) 555-0151     03/2021                 17 Ib
+
+
+
+VACCINE                 DATE GIVEN     NEXT DUE                                 LOT                        BY
+
+Rabies 3 year)          03/22/2025     03/22/2028                               N18802A                    PR
+
+DA2PP                   03/22/2025     03/22/2028                                                          PR
+
+Bordetella (oral)       09/05/2026     09/05/2027                               K7731B                     LT
+
+Leptospirosis 4-way     09/05/2026     09/05/2027                               L22094                     LT
+
+This  summary lists vaccines given at Osprey Landing Veterinary Clinic. Records from other clinics are not shown.
+      Cawman  DIM
+
+
+
+
+
+
+
+
+
+
+                  Made-up record for software testing. Not a real veterinary document.

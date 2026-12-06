@@ -1,0 +1,189 @@
+{
+ "c01-photo": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 865919792,
+  "load_duration": 591958,
+  "prompt_eval_count": 667,
+  "prompt_eval_duration": 566756666,
+  "seconds": 1.435,
+  "total_duration": 1434240000,
+  "usable_answer": true
+ },
+ "c01-rough": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 771407708,
+  "load_duration": 413125,
+  "prompt_eval_count": 697,
+  "prompt_eval_duration": 579418750,
+  "seconds": 1.359,
+  "total_duration": 1358501375,
+  "usable_answer": true
+ },
+ "c01-scan": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 846639875,
+  "load_duration": 305625,
+  "prompt_eval_count": 673,
+  "prompt_eval_duration": 575355542,
+  "seconds": 1.436,
+  "total_duration": 1423613625,
+  "usable_answer": true
+ },
+ "c02-photo": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 768847958,
+  "load_duration": 316542,
+  "prompt_eval_count": 667,
+  "prompt_eval_duration": 37937792,
+  "seconds": 0.818,
+  "total_duration": 817129542,
+  "usable_answer": true
+ },
+ "c02-rough": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 790946667,
+  "load_duration": 450667,
+  "prompt_eval_count": 1075,
+  "prompt_eval_duration": 752905583,
+  "seconds": 1.547,
+  "total_duration": 1546130708,
+  "usable_answer": true
+ },
+ "c02-scan": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 777469417,
+  "load_duration": 329792,
+  "prompt_eval_count": 667,
+  "prompt_eval_duration": 563228959,
+  "seconds": 1.349,
+  "total_duration": 1348410542,
+  "usable_answer": true
+ },
+ "c03-photo": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 869746542,
+  "load_duration": 418583,
+  "prompt_eval_count": 749,
+  "prompt_eval_duration": 609375499,
+  "seconds": 1.488,
+  "total_duration": 1487124292,
+  "usable_answer": true
+ },
+ "c03-rough": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 871292917,
+  "load_duration": 291041,
+  "prompt_eval_count": 708,
+  "prompt_eval_duration": 580232875,
+  "seconds": 1.46,
+  "total_duration": 1459254875,
+  "usable_answer": true
+ },
+ "c03-scan": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 864192209,
+  "load_duration": 387167,
+  "prompt_eval_count": 751,
+  "prompt_eval_duration": 610239292,
+  "seconds": 1.478,
+  "total_duration": 1477233083,
+  "usable_answer": true
+ },
+ "c04-photo": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 938103166,
+  "load_duration": 422750,
+  "prompt_eval_count": 685,
+  "prompt_eval_duration": 573761584,
+  "seconds": 1.52,
+  "total_duration": 1519589375,
+  "usable_answer": true
+ },
+ "c04-rough": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 798139708,
+  "load_duration": 284041,
+  "prompt_eval_count": 683,
+  "prompt_eval_duration": 573373417,
+  "seconds": 1.381,
+  "total_duration": 1379704291,
+  "usable_answer": true
+ },
+ "c04-scan": {
+  "done_reason": "stop",
+  "eval_count": 74,
+  "eval_duration": 868502125,
+  "load_duration": 341125,
+  "prompt_eval_count": 687,
+  "prompt_eval_duration": 571172000,
+  "seconds": 1.449,
+  "total_duration": 1448108833,
+  "usable_answer": true
+ },
+ "c05-photo": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 846627292,
+  "load_duration": 428500,
+  "prompt_eval_count": 646,
+  "prompt_eval_duration": 559051417,
+  "seconds": 1.415,
+  "total_duration": 1413857375,
+  "usable_answer": true
+ },
+ "c05-rough": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 852578375,
+  "load_duration": 394083,
+  "prompt_eval_count": 653,
+  "prompt_eval_duration": 554032208,
+  "seconds": 1.415,
+  "total_duration": 1414526292,
+  "usable_answer": true
+ },
+ "c05-scan": {
+  "done_reason": "stop",
+  "eval_count": 73,
+  "eval_duration": 941572875,
+  "load_duration": 320000,
+  "prompt_eval_count": 771,
+  "prompt_eval_duration": 617142792,
+  "seconds": 1.568,
+  "total_duration": 1567431042,
+  "usable_answer": true
+ },
+ "t01-photo": {
+  "done_reason": "stop",
+  "eval_count": 87,
+  "eval_duration": 1038069417,
+  "load_duration": 477208,
+  "prompt_eval_count": 854,
+  "prompt_eval_duration": 677291001,
+  "seconds": 1.731,
+  "total_duration": 1729808500,
+  "usable_answer": true
+ },
+ "t01-scan": {
+  "done_reason": "stop",
+  "eval_count": 87,
+  "eval_duration": 908306500,
+  "load_duration": 276000,
+  "prompt_eval_count": 873,
+  "prompt_eval_duration": 683569458,
+  "seconds": 1.601,
+  "total_duration": 1599839459,
+  "usable_answer": true
+ }
+}

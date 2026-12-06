@@ -1,0 +1,284 @@
+{
+ "kit_version": "0.1.0",
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.8",
+  "chip": "Apple M5 Pro",
+  "memory_bytes": 51539607552
+ },
+ "steps": [
+  {
+   "step": "read",
+   "reader": "tesseract",
+   "started": "2026-12-05T22:39:19-0500",
+   "images_done": 48,
+   "failed": {},
+   "liteparse": "lit 2.22.0",
+   "dpi": "LiteParse default"
+  },
+  {
+   "step": "read",
+   "reader": "ocria-nano",
+   "started": "2026-12-05T22:39:44-0500",
+   "images_done": 48,
+   "failed": {},
+   "liteparse": "lit 2.22.0",
+   "dpi": "LiteParse default"
+  },
+  {
+   "step": "read",
+   "reader": "apple-vision",
+   "started": "2026-12-05T22:40:00-0500",
+   "images_done": 48,
+   "failed": {}
+  },
+  {
+   "step": "read",
+   "reader": "ocria-1",
+   "started": "2026-12-05T22:40:37-0500",
+   "images_done": 48,
+   "failed": {},
+   "model": {
+    "name": "llamaindex/ocria-1:latest",
+    "digest": "ca4b646e33e3",
+    "disk_bytes": 5830276491,
+    "parameters": "4.8B",
+    "quantization": "Q8_0"
+   },
+   "ollama": "0.40.21",
+   "in_memory": [
+    {
+     "name": "llamaindex/ocria-1:latest",
+     "memory_bytes": 5485142997,
+     "gpu_bytes": 5485142997,
+     "context": 32768
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+lfm3-1.7b",
+   "source": "tesseract",
+   "started": "2026-12-05T23:05:53-0500",
+   "model": {
+    "name": "lfm3:1.7b",
+    "digest": "f609fc0ab12a",
+    "disk_bytes": 1681354921,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "lfm3:1.7b",
+     "memory_bytes": 2153576876,
+     "gpu_bytes": 2153576876,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-nano+lfm3-1.7b",
+   "source": "ocria-nano",
+   "started": "2026-12-05T23:06:18-0500",
+   "model": {
+    "name": "lfm3:1.7b",
+    "digest": "f609fc0ab12a",
+    "disk_bytes": 1681354921,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "lfm3:1.7b",
+     "memory_bytes": 2736474540,
+     "gpu_bytes": 2736474540,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-1+lfm3-1.7b",
+   "source": "ocria-1",
+   "started": "2026-12-05T23:06:44-0500",
+   "model": {
+    "name": "lfm3:1.7b",
+    "digest": "f609fc0ab12a",
+    "disk_bytes": 1681354921,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "lfm3:1.7b",
+     "memory_bytes": 3318750696,
+     "gpu_bytes": 3318750696,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "apple-vision+lfm3-1.7b",
+   "source": "apple-vision",
+   "started": "2026-12-05T23:07:09-0500",
+   "model": {
+    "name": "lfm3:1.7b",
+    "digest": "f609fc0ab12a",
+    "disk_bytes": 1681354921,
+    "parameters": "",
+    "quantization": "nvfp4"
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "lfm3:1.7b",
+     "memory_bytes": 3896348136,
+     "gpu_bytes": 3896348136,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "tesseract+inkling-2-mini",
+   "source": "tesseract",
+   "started": "2026-12-05T23:07:39-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 27761843108,
+     "gpu_bytes": 27761843108,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "ocria-nano+inkling-2-mini",
+   "source": "ocria-nano",
+   "started": "2026-12-05T23:08:47-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 39135883636,
+     "gpu_bytes": 39135883636,
+     "context": 8192
+    }
+   ]
+  },
+  {
+   "step": "extract",
+   "pipeline": "apple-vision+inkling-2-mini",
+   "source": "apple-vision",
+   "started": "2026-12-05T23:10:23-0500",
+   "model": {
+    "name": "inkling-2-mini:latest",
+    "digest": "4645c417ab0f",
+    "disk_bytes": 20188097680,
+    "parameters": "",
+    "quantization": ""
+   },
+   "ollama": "0.40.21",
+   "think": "off",
+   "answer_format": "schema",
+   "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 1024
+   },
+   "images_done": 48,
+   "failed": {},
+   "in_memory": [
+    {
+     "name": "inkling-2-mini:latest",
+     "memory_bytes": 30949585412,
+     "gpu_bytes": 30949585412,
+     "context": 8192
+    }
+   ]
+  }
+ ]
+}

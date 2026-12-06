@@ -1,0 +1,43 @@
+
+--- Page 1 ---
+    P ET H E A LT H   R E C(0)     R D                           Keep     this  card with your pet's papers
+
+    PET'S NAME     Gue                             OWNER     Hana     Sato
+    BREED  Pug                                     BORN    / AGE  7    yrs
+    COLOR     Fawn                                 SEX     M     neutered
+
+    VACCINE                        DATE GIVEN              NEXT DUE             VET | CLINIC
+                                                                                INITIALS
+
+    Rabies                         12/9/25                   12/1/26            ES
+    Distemper    / Parvo (DHPP)    12/3/2     q                        7       EC
+    Bordetella                     6/15/26                   6/15/27           MC
+
+
+    Leptospirosis
+
+
+
+    Other
+
+
+
+
+
+
+
+
+
+
+Bring this card to every visit so we can keep it up to date. Boarding and grooming businesses may ask to see it.
+
+
+
+
+
+
+
+
+
+
+    Made-up record for software testing. Not       a real veterinary document.

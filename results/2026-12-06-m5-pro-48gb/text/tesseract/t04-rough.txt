@@ -1,0 +1,22 @@
+
+--- Page 1 ---
+ Mangrove           Key     Animal
+ 4180   Heron     Landing Rd      Hospital
+ Port   Calusa,   FL
+239     555-0114
+
+ Vaccination        History
+
+ Rocky                Canine
+ Alexei Petroy        Male,     neutered
+                      139     558
+                      S58
+
+
+ Canine influenza      DATE Given
+                      05/02/2026
+ Rabies 3  year)
+
+           (injectable)
+
+ DA2pp

@@ -1,0 +1,42 @@
+# Mangrove Key Animal Hospital
+
+4180 Heron Landing Rd · Port Calusa, FL 33900
+
+(239) 555-0114
+
+# RABIES VACCINATION CERTIFICATE
+
+## OWNER
+
+**Name:** Dana Reyes
+**Address:** 318 Limpkin Ct
+**Telephone:** (239) 555-0142
+**City / State:** Port Calusa, FL 33900
+
+## ANIMAL
+
+**Name:** Bella
+**Breed:** Labrador Retriever mix
+**Age:** 4 years
+**Color:** Yellow
+**Species:** Canine
+**Sex:** Female, spayed
+**Weight:** 62 lb
+**Rabies tag no.:** 24-018842
+
+## VACCINE
+
+**Product:** Rabies vaccine, killed vi
+**Manufacturer:** Virbac Biologics
+**Serial / lot no.:** R48213A
+**Duration:** 1 year
+
+**DATE VACCINATED:** 06/14/2024
+
+**Signature:** J. Alvarez DVM
+
+**Printed name and title:** Dr. Jordan Alvarez, DVM
+**License no.:** VM-TEST-0417
+**Clinic no.:** MK-2024-03391
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>

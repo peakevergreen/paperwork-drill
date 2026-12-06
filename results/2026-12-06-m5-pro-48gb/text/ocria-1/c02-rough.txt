@@ -1,0 +1,25 @@
+# Osprey Landing Veterinary Clinic
+
+77 Sawgrass Commons Blvd, Suite 3, Coral Hammock, FL 33900 | (239) 555-0162
+
+## Certificate of Rabies Vaccination
+
+<table><tr><th colspan="2">PATIENT</th></tr><tr><td>Name</td><td>Max</td></tr><tr><td>Species</td><td>Dog</td></tr><tr><td>Breed</td><td>Beagle</td></tr><tr><td>Sex</td><td>Male, neutered</td></tr><tr><td>Age</td><td>6 years</td></tr><tr><td>Color</td><td>Tricolor</td></tr></table>
+
+<table><tr><th colspan="2">CLIENT</th></tr><tr><td>Name</td><td>Chidi Okafor</td></tr><tr><td>Address</td><td>6021 Spoonbill Terrace</td></tr><tr><td>City</td><td>Coral Hammock, FL 33900</td></tr><tr><td>Phone</td><td>(239) 555-0175</td></tr></table>
+
+<table><tr><th colspan="2">VACCINE</th></tr><tr><td>Type</td><td>Rabies, killed virus, 1-year</td></tr><tr><td>Made by</td><td>Calder Animal Health</td></tr><tr><td>Lot</td><td>N20771C</td></tr><tr><td>Tag number</td><td>25-331207</td></tr></table>
+
+<table><tr><th colspan="2">ADMINISTERED BY</th></tr><tr><td>Veterinarian</td><td>Dr. Priya Raman, DVM</td></tr><tr><td>License</td><td>VM-TEST-0288</td></tr><tr><td>Route</td><td>Subcutaneous, right hind</td></tr><tr><td>Certificate</td><td>OL-25-11877</td></tr></table>
+
+**DATE GIVEN**
+**Nov 18, 2025**
+
+**EXPIRES**
+**Nov 18, 2026**
+
+![signature: P. Raman DVM]
+
+Signed electronically by Dr. Priya Raman, DVM
+
+<page_footer>Made-up record for software testing. Not a real veterinary document.</page_footer>
